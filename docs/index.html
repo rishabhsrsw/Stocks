@@ -168,9 +168,9 @@ textarea { width: 100%; box-sizing: border-box; font: 12px ui-monospace, monospa
   <p class="muted" style="margin-top:-4px">Add what you own. Each stock gets a verdict from the same model, based on its outlook from today. Your buy price is used for profit/loss and tax timing only: what you paid doesn't change what the stock does next. <span id="h-scope"></span> Holdings are saved on this device only.</p>
   <div class="card">
     <form id="h-form" class="hform" autocomplete="off">
-      <label><span id="h-label">Stock or ETF</span> (symbol or name)<input id="h-sym" list="h-list" required></label>
+      <label><span><span id="h-label">Stock or ETF</span> (symbol or name)</span><input id="h-sym" list="h-list" required></label>
       <label>Quantity<input id="h-qty" type="number" min="0" step="any" inputmode="decimal" required></label>
-      <label>Avg buy price <span class="cur"></span><input id="h-price" type="number" min="0" step="any" inputmode="decimal" required></label>
+      <label><span>Avg buy price (<span class="cur"></span>)</span><input id="h-price" type="number" min="0" step="any" inputmode="decimal" required></label>
       <label>Buy date (optional)<input id="h-date" type="date"></label>
       <button class="btn primary" type="submit">Add</button>
     </form>
@@ -783,6 +783,9 @@ function setupHoldings(payload) {
   };
   const msg = document.getElementById("h-msg");
   document.getElementById("h-form").onsubmit = e => {
+    try { addHolding(e); } catch (err) { e.preventDefault(); msg.textContent = "Couldn't add that: " + err.message; }
+  };
+  const addHolding = e => {
     e.preventDefault();
     const s = find(document.getElementById("h-sym").value);
     const qty = parseFloat(document.getElementById("h-qty").value);
@@ -800,7 +803,7 @@ function setupHoldings(payload) {
       msg.textContent = `Added to your existing ${s.symbol} holding (new average ${money(existing.price, 2)}).`;
     } else {
       h.push({symbol: s.symbol, qty, price, date});
-      msg.textContent = `Added ${s.name}.`;
+      msg.textContent = `Added ${s.name.replace(/\.$/, "")}.`;
     }
     if (!saveHoldings(h)) msg.textContent = "This device blocked saving. Your holdings will be lost when the app closes.";
     e.target.reset();
