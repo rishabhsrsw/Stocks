@@ -167,7 +167,7 @@ textarea { width: 100%; box-sizing: border-box; font: 12px ui-monospace, monospa
   <h2>Should I hold or sell?</h2>
   <p class="muted" style="margin-top:-4px">Add what you own. Each stock gets a verdict from the same model, based on its outlook from today. Your buy price is used for profit/loss and tax timing only: what you paid doesn't change what the stock does next. <span id="h-scope"></span> Holdings are saved on this device only.</p>
   <div class="card">
-    <form id="h-form" class="hform" autocomplete="off">
+    <form id="h-form" class="hform" autocomplete="off" novalidate>  <!-- checked in addHolding: Electron shows no built-in validation pop-ups -->
       <label><span><span id="h-label">Stock or ETF</span> (symbol or name)</span><input id="h-sym" list="h-list" required></label>
       <label>Quantity<input id="h-qty" type="number" min="0" step="any" inputmode="decimal" required></label>
       <label><span>Avg buy price (<span class="cur"></span>)</span><input id="h-price" type="number" min="0" step="any" inputmode="decimal" required></label>
@@ -217,6 +217,15 @@ try {
 } catch (_) {}
 const money = (x, d = 0) => MK.cur + Number(x).toLocaleString(MK.locale, {maximumFractionDigits: d, minimumFractionDigits: d});
 const num = x => Number(x).toLocaleString(MK.locale);
+// Any uncaught error is shown on the page, so a failure is never silent (the Windows app has no console).
+function showError(msg) {
+  const b = document.getElementById("err");
+  if (!b) return;
+  b.style.display = "block";
+  b.textContent = "Something went wrong: " + msg;
+}
+window.addEventListener("error", e => showError(e.message + (e.lineno ? ` (line ${e.lineno})` : "")));
+window.addEventListener("unhandledrejection", e => showError(String((e.reason && e.reason.message) || e.reason)));
 const pct = (x, d = 1) => x == null ? "–" : (x > 0 ? "+" : "") + (x * 100).toFixed(d) + "%";
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const cls = x => x == null ? "" : x >= 0 ? "up" : "down";
@@ -783,6 +792,7 @@ function setupHoldings(payload) {
   };
   const msg = document.getElementById("h-msg");
   document.getElementById("h-form").onsubmit = e => {
+    msg.textContent = "Adding…";
     try { addHolding(e); } catch (err) { e.preventDefault(); msg.textContent = "Couldn't add that: " + err.message; }
   };
   const addHolding = e => {
