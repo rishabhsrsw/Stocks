@@ -142,7 +142,10 @@ locked to you:
    policy *Allow → Emails → your email*. Opening the site then asks for a one-time code sent to your email.
 3. On the iPhone, open the URL in **Safari → Share → Add to Home Screen**, then open it from the icon and sign in once.
 
-Cloudflare redeploys automatically after each weekly commit. The same URL also works in any desktop browser.
+Cloudflare redeploys automatically after each weekly commit. It also serves `functions/api/quote.js`, a tiny
+function the dashboard calls on every load to get live prices for your holdings and the pick cards (browsers can't
+call Yahoo directly). It needs nothing configured: Pages picks up the `functions/` folder in the repo root. Without
+it the page falls back to the last close and says why. The same URL also works in any desktop browser.
 
 ### Developing the apps
 
