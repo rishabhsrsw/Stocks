@@ -1,0 +1,475 @@
+{
+ "market": "IN",
+ "generated_at": "2026-12-01T03:16:18+00:00",
+ "as_of": "2026-11-30",
+ "horizon_days": 10,
+ "eligible_size": 156,
+ "picks": [
+  {
+   "symbol": "PNB",
+   "name": "Punjab National Bank",
+   "sector": "Financial Services",
+   "price": 149.5,
+   "final_score": 0.9066,
+   "model_score": 0.9698,
+   "news_score": 0.3073,
+   "forecast": {
+    "2w": {
+     "q10": -0.0514,
+     "q50": 0.0134,
+     "q90": 0.089,
+     "p_beat_nifty": 0.5779
+    }
+   },
+   "reasons": [
+    "Short-term dip (-3.8% this week) inside a long-term uptrend",
+    "Volume 1.9x its 6-month average",
+    "Strong 6-month momentum (+44%, top 6% of universe)",
+    "Outperforming Nifty by +20% over 3 months",
+    "Price above rising 200-day average (uptrend, golden-cross alignment)"
+   ],
+   "risk": {
+    "volatility_63d": 0.2896,
+    "atr_pct": 0.0356
+   },
+   "news": {
+    "n_articles": 40,
+    "headlines": [
+     {
+      "title": "PNB Share Price",
+      "source": "Upstox",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WQkJNWC1Zd2FyaTR2VlF3bDg1bzAybHBMRGJmVkE0ekJhNjNtd2JNN0ZtalBieThrSGtKTEFZRHpONFd0RGNiQzNQN3pkVkFyUm8tYnhHU04yLVcyeEMzeVNWU1AyMUdJc1Fz?oc=5",
+      "published": "2026-11-30T15:47:38+00:00",
+      "sentiment": 0.296
+     },
+     {
+      "title": "Best 3 stocks to buy: PNB, Cipla, Aditya Birla Real Estate shares by Ganesh Dongre of Anand Rathi | Targets, stop-loss",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOblh3VmVvNnItRW9iejdLblREZWt4R1VDNm03TWZ2NVdERXIzbXc5TW9OQ0FSSExsR1pZZnNtTi1mOFRUbjZRRHU3ekVmbDBGdkFuSWRUZFZHS1RTOW1BbTBWUE5vVVFYYkprcXYtMGFMczRrSjNvWTBZQ1hPaVM2TUEtcGVYZ2hFUGpDOTBWWGJXZGVNMHctb3h1NnUzLUtfTzMybnYwLWhONnFBaXBNTFM0d0hGa3ZvbVM0OHVXaTZYb3NpdnZvREJGZFdPVFhBam9JTFpfaTZNZmhyS1I5c2pzSWVteHlxNjh4QWxyWWlVaEFpaTVwV05VOXE2UjRzMWFhYVFLMUtVaW9YV1HSAZMCQVVfeXFMT1A0dnVxdjNIYldUbUpGeW14dWt1Ul9TUmI0WjlOMDRlNjlhNUVLVFdoZ1pDdktyM1NSaXJGUXNQakVrT0MwMkFZV08xRWUyeURqdjEwNC1uTmQxcUttLWkySU9TWHJpSnpKNTRyejVGeFhjM3dsR2U4ZGtFcUw5T0d0YWpKN1h0S1U1TkxuVXFlYW1vc3lndGtmczUwSlVob0NtQ293bUNGYlNxNVYxYU5HekVFZm9XMkhOMDFWcWFZX2hjU2MwODhaY2VYc3ljVGdtZ0wyWURCX1UxRmRSLXNHM3o5dkNrOE02LTk3UGFsbjByeDJVb1hJcThtSS0tcUw3cXNyeF9zUmZjandWNGZjTEE?oc=5",
+      "published": "2026-11-29T06:50:56+00:00",
+      "sentiment": 0.823
+     },
+     {
+      "title": "Punjab National Bank, Bandhan Bank, HAL, Welspun Corp, Data Patterns, Emami Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902?",
+      "source": "YouTube",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1xUmhhdjdfaXFiLTBVSEl6dFdXbVpENDA0a1cxUTFTRkc5SFVaaXlMV1llQno4Q1BXTmdIZnIyMjJrZw?oc=5",
+      "published": "2026-11-27T14:00:36+00:00",
+      "sentiment": 0.296
+     },
+     {
+      "title": "PNB Outlook for the Week (November 30, 2026 \u2013 December 04, 2026)",
+      "source": "Equitypandit",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tZmFhRnVXU2JHV3pIaXFfdGJTUkpCNEJISEdma3RPRVhVUlVnR1dZVHZWMTRzUUNCU3hYR1dBUlU2QVVfQTN4MXFiOTdWYXdFcEJpU1BXSDBfcXI4ZUQ3Y2U4VW0?oc=5",
+      "published": "2026-11-27T08:00:00+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Top 12 Bank Stocks To Buy In India November 2026",
+      "source": "Samco",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVTJGTjNBTndCWnlCMVF4am9OclFTVEN0clJWVXBKc3BWX0E4bDhwTUxlVWFKd0xReUJWSVl6T0M3UnExVHowUHZHdkExQ016S1MtX1lJdjNKYUNoRzBpM19fbTZYeTNOVGpNY0NPMTQydUdvWDZWMGFveE12Umh4eVRkVC02b1FMYVJhZQ?oc=5",
+      "published": "2026-11-27T06:50:55+00:00",
+      "sentiment": 0.459
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    115.4,
+    115.4,
+    114.23,
+    115.22,
+    117.0,
+    116.32,
+    117.0,
+    115.6,
+    116.0,
+    115.61,
+    116.85,
+    116.75,
+    114.7,
+    116.8,
+    116.47,
+    117.27,
+    118.0,
+    117.0,
+    118.3,
+    117.12,
+    116.6,
+    112.6,
+    111.75,
+    113.06,
+    109.57,
+    112.35,
+    111.92,
+    114.59,
+    115.29,
+    116.98,
+    116.0,
+    116.55,
+    118.5,
+    115.05,
+    116.3,
+    121.9,
+    122.5,
+    122.5,
+    120.37,
+    120.89,
+    121.27,
+    120.31,
+    123.9,
+    122.85,
+    123.06,
+    120.97,
+    122.42,
+    126.1,
+    126.55,
+    132.17,
+    138.48,
+    141.79,
+    142.81,
+    144.59,
+    150.0,
+    149.57,
+    154.85,
+    155.33,
+    149.75,
+    148.61,
+    147.5,
+    146.5,
+    149.5
+   ]
+  },
+  {
+   "symbol": "ADANIGREEN",
+   "name": "Adani Green Energy Ltd.",
+   "sector": "Power",
+   "price": 1274.8,
+   "final_score": 0.8994,
+   "model_score": 0.9705,
+   "news_score": 0.2297,
+   "forecast": {
+    "2w": {
+     "q10": -0.0542,
+     "q50": 0.0184,
+     "q90": 0.1015,
+     "p_beat_nifty": 0.5517
+    }
+   },
+   "reasons": [
+    "Short-term dip (-11.2% this week) inside a long-term uptrend",
+    "Volume 1.5x its 6-month average",
+    "Price above rising 200-day average (uptrend, golden-cross alignment)",
+    "Volume 1.5x its 6-month average (accumulation)"
+   ],
+   "risk": {
+    "volatility_63d": 0.4114,
+    "atr_pct": 0.037
+   },
+   "news": {
+    "n_articles": 27,
+    "headlines": [
+     {
+      "title": "Adani Green Energy signs agreements to sell 10,258 MWh of stored power",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQazZGaGNBaEYwUE9WSXZ1ME9pY3lCNWRyX2ZuU0dKYjhVNXJCWDRpVFVpVllPQnBUVk4wS19fdF9JTnRuTFF5R2dWSGpuWnh2LVlval9USGN4dndvSTJwZHA4eXdqNnpVdDhzSU5nUGZUanB1NWN4QnNaNHVkOF9kclhOb1Z3N3ZRamRITGtPaDByNkUzSlBJdF9GOUdkZGtiMzBseHp6TWdsSjB1amx0X2NXLXRzdWExaGJockJCaXN2eUc4MU4yUlR2ZnFDMll1LXpMZktB0gHbAUFVX3lxTE9iLTZIOEx1TVgxTzk0eENJeWNoVkZzX3Brd3Z1bkwyZTktSmVFai1zSy1fUVRMYnlBU3ZMS3pRYmJuUjNfdWRSWU96c01pdG94cGtWdTFjNldkZUNMLS0tWUJodVVORV9BUnlYSlJMN3lCMk1LUm9JbG9tZ2Z4eVZpYkJGQ1BEQlJFeVVYbldvSTVSVlFISDNqU3BTMWMyZ2s1Y0x5cEpkYkFVdl84ZFVoRFFYbmYteWpUbUtPaUxVMUtaem5tVGo0amkxX0NMM3EwTGVpaGJPRGVobw?oc=5",
+      "published": "2026-11-30T14:31:49+00:00",
+      "sentiment": 0.25
+     },
+     {
+      "title": "Adani Green Energy Sells 10,258 MWh Power from Storage Projects",
+      "source": "Rediff MoneyWiz",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNekFfRkhEOW1iRGtFSC1SakJhQ21PRWtFTkt2S2plczRjdzl2c0g3MmF1N3ItTUhLa1JxU3pERHh5SUEtcnU2bnBIOTZwT2JDUGRscmEyY0ZvVVVGeVhaeUVOMmEtNEdybi01cU9sR0RrNVF1Q2JBVENPTHp1Ty1CX1pjdGVnWFpLdHI4T3RXY0ozQlREbGhQb0tEU1l3STlpYjJ2OUR3ZFhSNXQwSmZJNnBfSzMxNnhIc3dj0gG7AUFVX3lxTE16QV9GSEQ5bWJEa0VILVJqQmFDbU9Fa0VOS3ZLamVzNGN3OXZzSDcyYXU3ci1NSEtrUnFTekREeHlJQS1ydTZucEg5NnBPYkNQZGxyYTJjRm9VVUZ5WFp5RU4yYS00R3JuLTVxT2xHRGs1UXVDYkFUQ09MenVPLUJfWmN0ZWdYWkt0cjhPdFdjSjNCVERsaFBvS0RTWXdJOWliMnY5RHdkWFI1dDBKZkk2cF9LMzE2eEhzd2M?oc=5",
+      "published": "2026-11-30T13:16:30+00:00",
+      "sentiment": 0.273
+     },
+     {
+      "title": "Adani Green Energy signs power sale pact with Powerpulse Trading at Rs 4.94 per unit",
+      "source": "The Financial Express",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWWVUS1pVeVFOWlVzbGxfbHh1S2ozZGw0YTd6NWdKT3hvaGFTUk4wcDdUUFdCOW8zYUNFMEdDd1ZRc3cyMUs3RWh2bzFXN2pLTnBSWjJIXzBDSGhNVFBDcDVKc1h1anA3cXE1RUEyakVQbllDZ3RZT2FQMTZwNWdncHpXcVVZeWF4VEhrd1lWbjVmX0RfT1U1UHJWeGxPM1lzeml1cE1Ea0tVeEt5Nnp6a0Nha1hCVHlxM1RhVmRiOGpvVmVDRWFiLXNXNTlybkYtd3JFaklSSHBnMnhE0gHjAUFVX3lxTE5YdEQyTkhJalI1SDh1TE1fdGFaR2xXOURkSUtmTVo0U2gyZGJJek50S3pXdUJmTnNyNHdBZ2pxOTBrMVhqNkFkUC1ueTJzbEYzRUQ5NkE0M1dQczF2VGhTbmlOb2RGaElmekNwZ1l1bEx5NjMzaTlMcEtzYWpGUHN6YW1KZHZwTzV6N3NNQm9vUEpFM2pvSUZ5eEhMUEdDSHJpSVpoaktnd0NUYVJBOENwSW9ycG1wOWZfWFhYY2VMTkxSVy16aFZXVlBqS1BxVGVSV2FueEhDaVFQTFMtdDVQelg4?oc=5",
+      "published": "2026-11-30T11:24:27+00:00",
+      "sentiment": 0.273
+     },
+     {
+      "title": "Top Traded by Value Today 30-Nov-2026: Banks Lead Activity",
+      "source": "Multibagg AI",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX0puVzRFRE1JY2VyOXlQZVpkb0J5aTg5ZTNWZ0pwc2tPZGh1ZnJNR2RWRTEzTGJKQW8xTENLdTJlRTBQeVhkbzdCdmlpQnA5YWJpOUlmenhweF9GMDFNNko5dTZ6MW1aZ3I5QUNvUFI4Y2ZXclM5SUtOZlllYmNjNGJiQlM2TndhUXJzeFBNeTdrRUxOQU51Wmt6R3JQekhhMndZ?oc=5",
+      "published": "2026-11-30T11:03:13+00:00",
+      "sentiment": 0.494
+     },
+     {
+      "title": "Top Losers Today 30 Nov 2026: Balgopal Commercial Ltd Falls 8.28%",
+      "source": "Multibagg AI",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPM05rWDZiOUlWdE5CV002eGdVbDJvYlBMNDhqbW9XQ0RCUTBRZ3pia2xSNnRQTGlPR0NSTWNtX2lleFhSOXFucUJqT0xKdE1PZlhWZDU2LV9XLUFobGJFN0RwbzJEZkpudGE5a1NTdjNpc25HQVZ3Rm9mbmplck1HNmFFTzlsYVJXdmlEeHBjOUhOSndEcFg1REJUWQ?oc=5",
+      "published": "2026-11-30T11:02:14+00:00",
+      "sentiment": -0.586
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    1328.5,
+    1311.0,
+    1214.9,
+    1265.0,
+    1296.0,
+    1283.4,
+    1301.3,
+    1288.0,
+    1292.0,
+    1315.0,
+    1299.1,
+    1281.3,
+    1255.0,
+    1270.2,
+    1274.2,
+    1334.5,
+    1303.6,
+    1304.0,
+    1300.9,
+    1280.1,
+    1296.6,
+    1235.0,
+    1260.0,
+    1278.0,
+    1276.1,
+    1284.0,
+    1313.0,
+    1341.4,
+    1235.7,
+    1255.8,
+    1274.0,
+    1287.0,
+    1318.4,
+    1307.1,
+    1302.0,
+    1295.2,
+    1258.5,
+    1250.0,
+    1185.1,
+    1250.0,
+    1289.0,
+    1269.0,
+    1307.0,
+    1298.7,
+    1337.0,
+    1339.3,
+    1388.0,
+    1414.9,
+    1424.1,
+    1448.9,
+    1401.7,
+    1422.0,
+    1403.0,
+    1406.6,
+    1429.9,
+    1404.1,
+    1425.0,
+    1435.0,
+    1391.0,
+    1364.5,
+    1348.8,
+    1327.6,
+    1274.8
+   ]
+  },
+  {
+   "symbol": "INDHOTEL",
+   "name": "Indian Hotels Co. Ltd.",
+   "sector": "Consumer Services",
+   "price": 894.3,
+   "final_score": 0.8143,
+   "model_score": 0.88,
+   "news_score": 0.1031,
+   "forecast": {
+    "2w": {
+     "q10": -0.0473,
+     "q50": 0.0122,
+     "q90": 0.0824,
+     "p_beat_nifty": 0.5477
+    }
+   },
+   "reasons": [
+    "Volume 1.5x its 6-month average",
+    "Holding near its 20-day average in an uptrend",
+    "Strong 6-month momentum (+35%, top 10% of universe)",
+    "Outperforming Nifty by +16% over 3 months",
+    "Price above rising 200-day average (uptrend, golden-cross alignment)"
+   ],
+   "risk": {
+    "volatility_63d": 0.2623,
+    "atr_pct": 0.0256
+   },
+   "news": {
+    "n_articles": 10,
+    "headlines": [
+     {
+      "title": "Indian Hotels Co Ltd confirms Rohit Khosla's cessation as SMP on Dec 1, 2026",
+      "source": "scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPampJN0t6ZXNleVdURlROajV0YzBuRHdHN0tFcmFmLURWZ1lXaW9nYXVSS0JRU210NG9laUlXaDUxZFZ6NVFNVHJuTExMZW9Ga1NqanJ3RGdXUEtWUm81MG8zLTJXWnloRzlhcklJVHd1aHVEanduanhTYXI5TlUxRGNTZ1pZVUVlWUNsX29QeXRyNHhMVDRLZGhmS0V1MzU0M3llaUd2Mk5NUkQ3SHRmZEhpaXJSaGNjNVgtMEZFa09rYXFP?oc=5",
+      "published": "2026-11-30T12:45:54+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Indian Hotels Announces Tentative Institutional Investor Group Meeting",
+      "source": "TipRanks",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa0dCLWN5cWVRNmpvVEo2RTJhRktvSUpJVlQxWXpvc1lZWG9RM3F3OU9tRDdqanJXTlNVTWdBX0tkazJpdHEySGdhUWZQWHVOZFhhOUhqTEtKaGtVTWc3Z1RiNFZTRFF6U0JZNTZZUWpXbGl6RnVaSl81VC10azZyUWY4cWJoa1dlZTJ6RmVnTVVpTTdGckZlZkhqSWJra3BmalVtUUdOckRySDhyS2JJb2pXV3NWMFJ1c0R2bEFKaw?oc=5",
+      "published": "2026-11-30T12:45:32+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Indian Hotels INDHOTEL Analyst Meet December 2026",
+      "source": "Kalkine India",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN0lURTZUSnY5ZUFIcUdFbm5aZ3Z2em8ya3BOZ1RGRUs1ckIxVy1SRkhVLWFnS1pwZ3gyZnFBY0pjM2ZWTy0yVGh0enZlcHQ0V2h2ZVlERWFNcmppVzVSSzdWaTd0ODktTDVxZC0xbnkzT3UyZTBNWUlIQTFZVDdXX1JDNFpMZndEOXdGN0dTZ3diakJXVTBtLVNyQmhWallPdkVBUmtFaC14M2ZnbEgzcmgzNkNGcjg?oc=5",
+      "published": "2026-11-27T12:02:00+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "INDHOTEL Outlook for the Week (November 30, 2026 \u2013 December 04, 2026)",
+      "source": "Equitypandit",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8tdnA4bzZtWlJBRm9ILUZNdGNLZ1VBbUVsY1RpMi1QTWdwYWhQcFBxMGZta1c4dzUxallIS3F0OWR4U3pjM055VWZYZWVpVDRuYUhoT3IzaWc5MlpBeUxRZU9vYXN1WW5wMUFv?oc=5",
+      "published": "2026-11-27T08:00:00+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Indian Hotels Company Share Price Today 27 Nov 2026: Live NSE/BSE Rates, Technical Analysis and Expert Forecasts",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcHFSdURFYmU4NmRxc3JCcG1Vdk1vU2RISkhKRG41UEt2STFONnlUajFfeTlPVkJnNUJNYmhCbDM1cE9oUVFvS1U5YWZ4UVYzRzdsSkJqUHRoNm8wX2FleTZ1cEIzX01QRGRXVVIzZjV0WEJpTXA1cTJrMUhzb2NvMVlzaUpTZndydXZDT3pQaXJybmR6UV9STDZ2dVJtUQ?oc=5",
+      "published": "2026-11-27T08:00:00+00:00",
+      "sentiment": 0.296
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    718.5,
+    706.4,
+    737.9,
+    718.0,
+    727.7,
+    732.0,
+    720.0,
+    716.2,
+    720.0,
+    722.75,
+    715.75,
+    718.5,
+    715.0,
+    713.4,
+    726.65,
+    732.75,
+    745.0,
+    736.25,
+    743.7,
+    728.8,
+    726.8,
+    711.0,
+    714.35,
+    728.65,
+    718.0,
+    725.0,
+    736.0,
+    731.3,
+    711.65,
+    715.65,
+    711.5,
+    724.15,
+    725.4,
+    741.45,
+    772.1,
+    760.0,
+    753.0,
+    782.3,
+    781.75,
+    795.5,
+    812.85,
+    805.2,
+    810.0,
+    811.65,
+    822.5,
+    836.05,
+    849.0,
+    875.0,
+    888.0,
+    891.65,
+    873.0,
+    882.0,
+    890.3,
+    886.0,
+    901.55,
+    875.05,
+    889.65,
+    912.0,
+    906.0,
+    903.85,
+    886.7,
+    884.8,
+    894.3
+   ]
+  }
+ ],
+ "backtest": {
+  "horizon": "2w",
+  "period_start": "2021-11-15",
+  "period_end": "2026-11-13",
+  "n_weeks": 248,
+  "avg_pick_return": 0.011664511772247633,
+  "avg_pick_excess": 0.00824377881480006,
+  "avg_universe_return": 0.008234737796725209,
+  "avg_benchmark_return": 0.0034207329574475727,
+  "pick_hit_rate": 0.5416666666666666,
+  "pick_beat_benchmark_rate": 0.48924731182795694,
+  "weeks_top5_beat_benchmark": 0.5564516129032258,
+  "mean_ic": 0.038174685495494326,
+  "ic_t_stat": 3.4614912393025827,
+  "q10_q90_coverage": 0.8179918178584134,
+  "chained_cagr_picks": 0.29182855271234276,
+  "chained_cagr_benchmark": 0.07458505718430763,
+  "decile_excess": {
+   "0": 0.003087786367997493,
+   "1": 0.0021092335928034572,
+   "2": 0.003098901166644846,
+   "3": 0.002713374633374596,
+   "4": 0.003765531486009079,
+   "5": 0.004661863820562731,
+   "6": 0.0054991591173962,
+   "7": 0.006348888622392908,
+   "8": 0.006992979137195264,
+   "9": 0.009446644593425178
+  },
+  "trend_check": {
+   "top5": {
+    "downtrend": {
+     "n": 141,
+     "avg_excess": 0.01829026262200399,
+     "avg_return": 0.028565253526670074,
+     "share_positive": 0.6382978723404256,
+     "p10_return": -0.05238095238095242
+    },
+    "no_downtrend": {
+     "n": 603,
+     "avg_excess": 0.009100584733634292,
+     "avg_return": 0.01091858075815017,
+     "share_positive": 0.538971807628524,
+     "p10_return": -0.06396642303015973
+    }
+   },
+   "high_score": {
+    "downtrend": {
+     "n": 1549,
+     "avg_excess": 0.008963361222868185,
+     "avg_return": 0.019461020465549306,
+     "share_positive": 0.5965138799225307,
+     "p10_return": -0.05928303382592752
+    },
+    "no_downtrend": {
+     "n": 9195,
+     "avg_excess": 0.008061489869247356,
+     "avg_return": 0.010425951084048504,
+     "share_positive": 0.5479064709081022,
+     "p10_return": -0.061104939238653636
+    }
+   }
+  },
+  "round_trip_cost": 0.004
+ }
+}
