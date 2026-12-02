@@ -1,0 +1,466 @@
+{
+ "market": "IN",
+ "generated_at": "2026-12-02T11:25:55+00:00",
+ "as_of": "2026-12-02",
+ "horizon_days": 10,
+ "eligible_size": 191,
+ "picks": [
+  {
+   "symbol": "TMPV",
+   "name": "Tata Motors Passenger Vehicles Ltd.",
+   "sector": "Automobile and Auto Components",
+   "price": 262.85,
+   "final_score": 0.8918,
+   "model_score": 0.9775,
+   "news_score": 0.0974,
+   "forecast": {
+    "2w": {
+     "q10": -0.0566,
+     "q50": 0.0259,
+     "q90": 0.1252,
+     "p_beat_nifty": 0.5189
+    }
+   },
+   "reasons": [],
+   "risk": {
+    "volatility_63d": 0.3548,
+    "atr_pct": 0.0356
+   },
+   "news": {
+    "n_articles": 31,
+    "headlines": [
+     {
+      "title": "Tata Motors Share Price - Live NSE: TMPV Stock Price & Chart",
+      "source": "Upstox",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tRUNlRENKdi05NTFRNHg0VEZ1TURMZzlEWGg1Y2M2QnM0ZThZdHdRVzRpbG8yR0Z4NFV1dzNTdzJOZkFOUEZtaWFQMEJ5MFlMcmNiWkpWRFFmNVpoblVkMk1Qckx3TDcxX250eGdxMTY?oc=5",
+      "published": "2026-12-01T13:05:59+00:00",
+      "sentiment": 0.296
+     },
+     {
+      "title": "Tata Motors Passenger Vehicles sales surge 5% to 62,158 units in November",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcTJKaTM4eVA3X1AyTVg1eXhNWHJsVVdSUm54VFZBX3huX3lWMWw3MzV6NjFseW9UZlM3ZlpSZlRydk0ySkoyenVuLUlFUzhjYWhEN0tSMzE2MmxWWWtRa3ItN2VZZWdsU3pMenVmYm1JWTY0VmUwb2pGS0dlaVVoOG56VXBoOE9ETUZwVHg0aWVTQXhTVVZJbWlkWU9GWGFFbHR2QkZ5ZzNfVm9CWlVpdWp4N1d4YmZTT0VSbHZFdUFqcnJPcjl0eS1sY01Pb053RWxlaWplbTjSAd4BQVVfeXFMT1lnVmljOGYxX0l0RkZXVVlORnA2Q1ZqUDhCMF9kQjVTakdielByUGRvTng0cXBYcjZER1A3WnB0RDV6Y0ZBOWpnd2NBS3FOenNIeVEzQ2tmNl9DVnlZT0dWMjlDblpEczVEZWFtckhQdkhnLThNRjRiMnZkVzJIRm03TVZmQTdSR0tRYk9QYUpNOENXMG4wZVZ6c2Y5RjVhV1FINzhqRjVsY2dNQ3VhY2pYaXZUOERDeVUtTm9pOWFEdGE5SElzYnNkZXc4a2d1TVNvVUdSb2VObWY0UGl3?oc=5",
+      "published": "2026-12-01T09:35:52+00:00",
+      "sentiment": 0.459
+     },
+     {
+      "title": "Tata Motors Passenger Vehicles surpasses 4,00,000 cumulative EV sales in major milestone",
+      "source": "Business Upturn",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQd2FKWVpJX0dlb2lKTFZybHRtVW1Ic2FhNnk5c0VwdC1CTEwySE5ucDBiUjM5NmhjM2o4WEZObDJ0azFxd2UzaFF2SEZmbDF3cE56eUl4RlZJSTNuVUVJdlpBX0k4YmtkeVR4REpibXBTbllocG9sWkpUYVBSNEliVHF0T1B6NmoyRGJNUmNzRlpVUG9TZ19weXptWjNyU0dBSW9mOXBER2NJSmhFMHN1UUdwYnVLVUxZTHVTU3lOWXd6N3M?oc=5",
+      "published": "2026-12-01T07:53:14+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Tata Motors Ltd. Share Price Rise Streak After Latest Move",
+      "source": "Univest",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMGlmQl9yN28yRkJaLTlGRFo5RWF3TW5GRlJnOVJQdmdEUDNfMkRlVUs1N1c5Z0hiMzAyckpmY2h0QnBrWHkzSHg1Mk1PMXg3R1ZWWWkxYTJ0ZlBTTHp0bEwyVWdBN29QeEppU0RBbzlQTnR0LUhEdHFDQTI4SlhrcmluTEk?oc=5",
+      "published": "2026-12-01T04:18:00+00:00",
+      "sentiment": 0.296
+     },
+     {
+      "title": "Tata Power, TMPV, Tata Chemicals shares: Tata Sons IPO plan may lift Tata stocks",
+      "source": "Business Today",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUlIxZFNlYWFUOFVuZThfRmhJd1VweEFJMnBqTmQtSVppMkhMNUNGcXphTl8tbzZNTVFuQngxSEdsNXhFUG9NbEt4V2dUVzJXQlZpN2xSNmhkUTl1ZlVoZmw0UEJJUEVGS0JsZlBibWZjQlg4YlZrTFZtbGJKOTd2dTNpNE95N2x3LVowZDJNamQzOGZPSU5ZWTgyMWN1SmRmWHBLYnhQQTFuVmJlTl80RTF0YVI3cE1NTnpZQU95M012dW0zLVdLaHpDcTBaTjVzSUxKbjZIMUUwa19wMHfSAeMBQVVfeXFMTjdUM1V6b3hOTzlnVUtRZHhSMlJvM0ZGMWpuQXJfd3JsRkJ0eWlmS0k3Q1VaZ3dUU3hkOG5SRjc4R29qRlg2WWY1S29CMjhmMkhWUTJPX3J1R1B0U3ZTSDVROGhIWHQ2T3JScjB2VXlzRllfLVVLN0JwSTBmTHBwZmFSVG4ydDVISUkweHJIUTVkNjNoMHFzY1dzekxFTXZNQVFVS3dGVkVnOGlYckYtX3U3WF9qcEY5WTM2QVI1NV9OWlBCd3VQelZIdlJfdEJFckdTVS1nNWp5dTQ0V1FQcG5iTUU?oc=5",
+      "published": "2026-12-01T03:10:11+00:00",
+      "sentiment": 0.296
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    308.85,
+    310.0,
+    312.75,
+    312.0,
+    311.5,
+    307.0,
+    306.45,
+    303.0,
+    300.5,
+    301.1,
+    303.6,
+    301.0,
+    314.5,
+    303.8,
+    301.65,
+    300.05,
+    300.5,
+    295.0,
+    290.45,
+    281.75,
+    280.95,
+    283.5,
+    279.4,
+    288.65,
+    285.8,
+    283.0,
+    273.0,
+    279.9,
+    284.45,
+    285.85,
+    283.8,
+    287.05,
+    286.85,
+    278.0,
+    275.7,
+    270.0,
+    264.6,
+    263.7,
+    261.2,
+    263.6,
+    266.0,
+    265.4,
+    272.4,
+    276.7,
+    278.5,
+    293.7,
+    292.0,
+    295.0,
+    299.25,
+    297.25,
+    287.4,
+    262.4,
+    259.2,
+    252.55,
+    263.5,
+    266.35,
+    259.0,
+    262.1,
+    262.0,
+    258.0,
+    260.85,
+    269.85,
+    262.85
+   ]
+  },
+  {
+   "symbol": "PNB",
+   "name": "Punjab National Bank",
+   "sector": "Financial Services",
+   "price": 149.83,
+   "final_score": 0.8819,
+   "model_score": 0.9389,
+   "news_score": 0.3072,
+   "forecast": {
+    "2w": {
+     "q10": -0.0442,
+     "q50": 0.0199,
+     "q90": 0.0838,
+     "p_beat_nifty": 0.5084
+    }
+   },
+   "reasons": [
+    "Volume 1.9x its 6-month average",
+    "Strong 6-month momentum (+49%, top 5% of universe)",
+    "Outperforming Nifty by +24% over 3 months",
+    "Price above rising 200-day average (uptrend, golden-cross alignment)",
+    "Trading within 5% of its 52-week high"
+   ],
+   "risk": {
+    "volatility_63d": 0.2881,
+    "atr_pct": 0.0326
+   },
+   "news": {
+    "n_articles": 35,
+    "headlines": [
+     {
+      "title": "PNB Share Price",
+      "source": "Upstox",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WQkJNWC1Zd2FyaTR2VlF3bDg1bzAybHBMRGJmVkE0ekJhNjNtd2JNN0ZtalBieThrSGtKTEFZRHpONFd0RGNiQzNQN3pkVkFyUm8tYnhHU04yLVcyeEMzeVNWU1AyMUdJc1Fz?oc=5",
+      "published": "2026-12-01T05:40:41+00:00",
+      "sentiment": 0.296
+     },
+     {
+      "title": "Best 3 stocks to buy: PNB, Cipla, Aditya Birla Real Estate shares by Ganesh Dongre of Anand Rathi | Targets, stop-loss",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOblh3VmVvNnItRW9iejdLblREZWt4R1VDNm03TWZ2NVdERXIzbXc5TW9OQ0FSSExsR1pZZnNtTi1mOFRUbjZRRHU3ekVmbDBGdkFuSWRUZFZHS1RTOW1BbTBWUE5vVVFYYkprcXYtMGFMczRrSjNvWTBZQ1hPaVM2TUEtcGVYZ2hFUGpDOTBWWGJXZGVNMHctb3h1NnUzLUtfTzMybnYwLWhONnFBaXBNTFM0d0hGa3ZvbVM0OHVXaTZYb3NpdnZvREJGZFdPVFhBam9JTFpfaTZNZmhyS1I5c2pzSWVteHlxNjh4QWxyWWlVaEFpaTVwV05VOXE2UjRzMWFhYVFLMUtVaW9YV1HSAZMCQVVfeXFMT1A0dnVxdjNIYldUbUpGeW14dWt1Ul9TUmI0WjlOMDRlNjlhNUVLVFdoZ1pDdktyM1NSaXJGUXNQakVrT0MwMkFZV08xRWUyeURqdjEwNC1uTmQxcUttLWkySU9TWHJpSnpKNTRyejVGeFhjM3dsR2U4ZGtFcUw5T0d0YWpKN1h0S1U1TkxuVXFlYW1vc3lndGtmczUwSlVob0NtQ293bUNGYlNxNVYxYU5HekVFZm9XMkhOMDFWcWFZX2hjU2MwODhaY2VYc3ljVGdtZ0wyWURCX1UxRmRSLXNHM3o5dkNrOE02LTk3UGFsbjByeDJVb1hJcThtSS0tcUw3cXNyeF9zUmZjandWNGZjTEE?oc=5",
+      "published": "2026-11-29T06:50:56+00:00",
+      "sentiment": 0.823
+     },
+     {
+      "title": "Punjab National Bank, Bandhan Bank, HAL, Welspun Corp, Data Patterns, Emami Share \u092e\u0947\u0902 \u0915\u094d\u092f\u093e \u0915\u0930\u0947\u0902?",
+      "source": "YouTube",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1xUmhhdjdfaXFiLTBVSEl6dFdXbVpENDA0a1cxUTFTRkc5SFVaaXlMV1llQno4Q1BXTmdIZnIyMjJrZw?oc=5",
+      "published": "2026-11-27T14:00:36+00:00",
+      "sentiment": 0.296
+     },
+     {
+      "title": "PNB Outlook for the Week (November 30, 2026 \u2013 December 04, 2026)",
+      "source": "Equitypandit",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9tZmFhRnVXU2JHV3pIaXFfdGJTUkpCNEJISEdma3RPRVhVUlVnR1dZVHZWMTRzUUNCU3hYR1dBUlU2QVVfQTN4MXFiOTdWYXdFcEJpU1BXSDBfcXI4ZUQ3Y2U4VW0?oc=5",
+      "published": "2026-11-27T08:00:00+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Top 12 Bank Stocks To Buy In India November 2026",
+      "source": "Samco",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVTJGTjNBTndCWnlCMVF4am9OclFTVEN0clJWVXBKc3BWX0E4bDhwTUxlVWFKd0xReUJWSVl6T0M3UnExVHowUHZHdkExQ016S1MtX1lJdjNKYUNoRzBpM19fbTZYeTNOVGpNY0NPMTQydUdvWDZWMGFveE12Umh4eVRkVC02b1FMYVJhZQ?oc=5",
+      "published": "2026-11-27T06:50:55+00:00",
+      "sentiment": 0.459
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    114.23,
+    115.22,
+    117.0,
+    116.32,
+    117.0,
+    115.6,
+    116.0,
+    115.61,
+    116.85,
+    116.75,
+    114.7,
+    116.8,
+    116.47,
+    117.27,
+    118.0,
+    117.0,
+    118.3,
+    117.12,
+    116.6,
+    112.6,
+    111.75,
+    113.06,
+    109.57,
+    112.35,
+    111.92,
+    114.59,
+    115.29,
+    116.98,
+    116.0,
+    116.55,
+    118.5,
+    115.05,
+    116.3,
+    121.9,
+    122.5,
+    122.5,
+    120.37,
+    120.89,
+    121.27,
+    120.31,
+    123.9,
+    122.85,
+    123.06,
+    120.97,
+    122.42,
+    126.1,
+    126.55,
+    132.17,
+    138.48,
+    141.79,
+    142.81,
+    144.59,
+    150.0,
+    149.57,
+    154.85,
+    155.33,
+    149.75,
+    148.61,
+    147.5,
+    146.5,
+    149.5,
+    150.14,
+    149.83
+   ]
+  },
+  {
+   "symbol": "NATIONALUM",
+   "name": "National Aluminium Co. Ltd.",
+   "sector": "Metals & Mining",
+   "price": 304.55,
+   "final_score": 0.8709,
+   "model_score": 0.9621,
+   "news_score": 0.0123,
+   "forecast": {
+    "2w": {
+     "q10": -0.062,
+     "q50": 0.021,
+     "q90": 0.1154,
+     "p_beat_nifty": 0.5142
+    }
+   },
+   "reasons": [
+    "Up +5.8% over the last week"
+   ],
+   "risk": {
+    "volatility_63d": 0.3528,
+    "atr_pct": 0.0375
+   },
+   "news": {
+    "n_articles": 9,
+    "headlines": [
+     {
+      "title": "National Aluminium Company Share Price Falls 2.04% Today",
+      "source": "Univest",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa2pzeGxBaFJUdzVNUGVDR1dFYUItZU1kWHZYTi1TZlRyZC0tZEtQUUcxSVJBSXh1eFpGVEVUZklYQlZud1dSd3JxdDQwYXNvT19RWVJJaFE4ajFfeEI0XzhBMkRiVnRuT1JpUFFjZkkzb01ZSUdyNlN4X1o4QjV2MmxxVDdmMmNZdkI0?oc=5",
+      "published": "2026-12-02T06:25:33+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "National Aluminium NATIONALUM: BSE NSE Fine for SEBI LODR Breach",
+      "source": "Kalkine India",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS1g3UWJkQzFrZFlRdjN5c2VtVXN6cjl6OXA1T2IyMEhCUEtKVHM5cGZIeDczSW9RaHZHd2prM0JNNUZxc0JpYmEtRW9kZ21oTTdFZVFVeDVGWUxfYmVBMS1RNzZ0ZGpHUlVYNkcyam9YTWdmbHM5UUhCVTRsYWdmUlM2R2xTTi1QYUZlV0Vta1BLcGdhWDdMb1ZSdWR3a3FNcE1TZUxCS0lxdTZwRFlqNUVGMGwyVzhSdGpsbG5kNlZfb1MxcVJ2V1NfN2YwbGl5?oc=5",
+      "published": "2026-11-30T06:37:00+00:00",
+      "sentiment": -0.25
+     },
+     {
+      "title": "NATIONALUM Outlook for the Week (November 30, 2026 \u2013 December 04, 2026)",
+      "source": "Equitypandit",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pWWkwMVpFdllDYWFmSC1MT3doR1BCbEVvN1pGQ3ljSjVZZVFLc3NDLXU0d3hoM2pZM0FBUV8xS2tEcDJOVjR1b1ZlNnk2UXFLbzhpOG1OM0pUdlBHaG51T3E5VTZldFhMQ18xMnlR?oc=5",
+      "published": "2026-11-27T08:00:00+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Buy, Sell Or Hold: TBZ, Aurobindo Pharma, NALCO, IIFL Finance, Sterlite Tech, Paradeep Phosphates \u2014 Ask Profit",
+      "source": "NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxORTNjbm5NbGdEZ2JhaThMX3ZLTkhfeVQ3bmZNT0ljYkx3Tm8yQURmaDd6dHhQNHpGTndsLVVqZGdhMWZydzcweGNzeVhVeDByN0NrRTlhMk1rM3oxQ2ROX2h5cjZKVDQ3RVhTckFTaWRpRER4UFRSc0NmRjRGSmptenF3dGhwRTRCb3VrenEzazlTQVNpa210OFVLWUVDVjRZbEZPV3RtVmZRSk9KeHpzNFRWWGw4Qms1SllwanlhMVF6UHJtal9yd1lTaTV2WXYydmZZWHRvZGJubW8tRktjR2V3bFdrUnla0gHwAUFVX3lxTFBwRkM1TVFsYUZMSTVHN29yS0hZRnNWM21OTGVWRUdseWZzTUV0RDRManhGeGgyZWstdjhUOTZ3bG4wVTh5YmNBMDN5STBYc1RBcnFIYmlXUG9pQW9wU2tHVFVscHJrQVVPQjFTVDZhcjNES0J3aGVNQnE4SjZOMFRScTZJOHFYM1FnU3R4UXRRU2haQ0tXTDlTd0U1ZmNuQ3hNaUhHQWMxem0zcm1WSUQ4LU1jWGY3RUd3b1NzRzBCdEk2cG1JUzJlN0pxc0ZEWkhIaEpUYTFWZEstQmh3VmE4bnNrMU4wQWwxQy1idklYdg?oc=5",
+      "published": "2026-11-23T00:19:49+00:00",
+      "sentiment": 0.25
+     },
+     {
+      "title": "National Aluminium Company Ltd. Share Price Rises 3.92%",
+      "source": "Univest",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQXRYUXdrSWd0X2xFMThadnlYYVExek42d05WSHZ6anAzLWpXekozLVV4cTF2YTJDdzU5RWwxZ1hiR1RqNVV6X3cwVXhlOHdWUXN0NnZPcHV6NVFiQUp1cm9WdVFyNFVBdmcweTlqamY2b1BVWmQzMTlMbXJJSzdWczV0eXoxY3JyVTdyaUZFZUk?oc=5",
+      "published": "2026-11-21T08:00:00+00:00",
+      "sentiment": 0.296
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    376.31,
+    366.94,
+    364.97,
+    368.92,
+    369.01,
+    360.93,
+    366.01,
+    372.47,
+    368.27,
+    356.09,
+    345.78,
+    351.16,
+    350.86,
+    345.73,
+    347.71,
+    347.41,
+    358.51,
+    353.53,
+    353.82,
+    344.26,
+    341.94,
+    336.31,
+    330.35,
+    335.38,
+    332.67,
+    316.93,
+    308.84,
+    311.61,
+    306.57,
+    316.64,
+    318.76,
+    314.07,
+    319.84,
+    313.68,
+    307.96,
+    306.67,
+    297.65,
+    308.15,
+    304.01,
+    319.1,
+    319.1,
+    310.27,
+    323.54,
+    313.23,
+    321.81,
+    326.5,
+    325.75,
+    329.0,
+    326.0,
+    333.1,
+    330.0,
+    318.95,
+    320.9,
+    308.1,
+    307.0,
+    303.2,
+    298.65,
+    287.8,
+    294.95,
+    304.55,
+    313.25,
+    306.85,
+    304.55
+   ]
+  }
+ ],
+ "backtest": {
+  "horizon": "2w",
+  "period_start": "2021-11-17",
+  "period_end": "2026-11-17",
+  "n_weeks": 248,
+  "avg_pick_return": 0.009826515292469333,
+  "avg_pick_excess": 0.0064030400802699465,
+  "avg_universe_return": 0.008269791025386527,
+  "avg_benchmark_return": 0.003423475212199389,
+  "pick_hit_rate": 0.538978494623656,
+  "pick_beat_benchmark_rate": 0.5215053763440859,
+  "weeks_top5_beat_benchmark": 0.5645161290322581,
+  "mean_ic": 0.033985316264791426,
+  "ic_t_stat": 2.851987411225151,
+  "q10_q90_coverage": 0.8170688352664089,
+  "chained_cagr_picks": 0.34326702712026136,
+  "chained_cagr_benchmark": 0.07730324644844022,
+  "decile_excess": {
+   "0": 0.003805660488561154,
+   "1": 0.004548315532029697,
+   "2": 0.0033748547402132466,
+   "3": 0.002968211647603135,
+   "4": 0.003405146041094585,
+   "5": 0.004410172703125102,
+   "6": 0.005145809657168085,
+   "7": 0.006238625173331548,
+   "8": 0.005912205029802146,
+   "9": 0.00805967865647008
+  },
+  "trend_check": {
+   "top5": {
+    "downtrend": {
+     "n": 161,
+     "avg_excess": 0.014461898507047653,
+     "avg_return": 0.02328278862675345,
+     "share_positive": 0.5714285714285714,
+     "p10_return": -0.04672461610495349
+    },
+    "no_downtrend": {
+     "n": 583,
+     "avg_excess": 0.006481704121609794,
+     "avg_return": 0.008414641083194204,
+     "share_positive": 0.5180102915951973,
+     "p10_return": -0.061644430246946276
+    }
+   },
+   "high_score": {
+    "downtrend": {
+     "n": 1642,
+     "avg_excess": 0.010943235971239064,
+     "avg_return": 0.02099882845735923,
+     "share_positive": 0.6084043848964678,
+     "p10_return": -0.058392687869362164
+    },
+    "no_downtrend": {
+     "n": 9067,
+     "avg_excess": 0.006472124578642783,
+     "avg_return": 0.00834984421825578,
+     "share_positive": 0.5395389875372228,
+     "p10_return": -0.06414678056313308
+    }
+   }
+  },
+  "round_trip_cost": 0.004
+ }
+}
