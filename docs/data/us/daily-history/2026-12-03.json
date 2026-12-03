@@ -1,0 +1,476 @@
+{
+ "market": "US",
+ "generated_at": "2026-12-03T21:57:37+00:00",
+ "as_of": "2026-12-03",
+ "horizon_days": 10,
+ "eligible_size": 467,
+ "picks": [
+  {
+   "symbol": "WEC",
+   "name": "WEC Energy Group",
+   "sector": "Utilities",
+   "price": 119.33,
+   "final_score": 0.9056,
+   "model_score": 0.9495,
+   "news_score": 0.4607,
+   "forecast": {
+    "2w": {
+     "q10": -0.0503,
+     "q50": 0.0019,
+     "q90": 0.0441,
+     "p_beat_nifty": 0.7056
+    }
+   },
+   "reasons": [
+    "Holding near its 20-day average in an uptrend",
+    "Outperforming S&P 500 by +17% over 3 months",
+    "Price above rising 200-day average (uptrend, golden-cross alignment)",
+    "Trading within 5% of its 52-week high",
+    "RSI 65: momentum without being overbought"
+   ],
+   "risk": {
+    "volatility_63d": 0.1856,
+    "atr_pct": 0.0149
+   },
+   "news": {
+    "n_articles": 27,
+    "headlines": [
+     {
+      "title": "WEC Energy Group announces plan to increase dividend by 7.1 percent",
+      "source": "Quantisnow",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObTNlazZwWWZfVmhQZUFfaVB0X21KMm5Pd0VCbEphVE44eU5XeTN6a2NMRm1YVG1fRlgwMDkwN1ZwM0MtZ3BNMkpDc0VNR01BLVJyc05RZlhaNGg2d1B2UkJnQ2wzWFFhby1QWllWOHVMb0VFQVBHdDA4cElUeERhMnFGSzJnanBXa0FGN0ZSWG1OTVpJcG9zc291QmR3M1NFUUtF?oc=5",
+      "published": "2026-12-03T21:24:59+00:00",
+      "sentiment": 0.66
+     },
+     {
+      "title": "WEC Energy Group stock: Truist raises target to USD 123",
+      "source": "AD HOC NEWS",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWWtaakZGcF85WXAyRjVCYVRmSDZOZWZoZFd5SXZxMVdLLS10a294bWhtdGotVXRZUGlZVGp6NDNOUVV5WFVVWElxM3FFUlVnczhtVHktaXpONEtXcHFlOHpXZjd1LXdjVWwyTHlVaHZvQ1NBUVlxMUpfUmRSdTI3LWtUbjN4MFpTanpTUFVzNUlzbjZNQ1JjYXNqeDlrRU9xQTZrRDlxV3RxYlUxNENMakoyTmMzWDha?oc=5",
+      "published": "2026-12-03T12:54:59+00:00",
+      "sentiment": 0.273
+     },
+     {
+      "title": "BlackRock, Inc. Trims WEC Energy Group Inc (WEC) Stake -- Shares Look 5% Overvalued on GF Value",
+      "source": "GuruFocus",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQlAwTTgyNzZIbXJRWGk5Nm1wWTJUeXNCOWhNanNLdFdyYklxVGIyczhpclA5OVdLclZCUHc1dHBfMGFjLWJiMVVZVS00VFczZWdIRnU3VkExRGtFeTRoOTc5dnAzaGcxcE5mTDMyY3VEMEh3akl1b1p6dkRlc21wMTJoOWxpaDlfR2NzamZiRmlKRFBfXzlnM2ZrMzBxRDJLaWFqOXcxdWFhVmNCWGlJNWJQUXZoZkxoMTNXdU9sYTA5LW9n?oc=5",
+      "published": "2026-12-03T00:55:37+00:00",
+      "sentiment": 0.691
+     },
+     {
+      "title": "BlackRock reports a passive stake of 33,118,889 shares in WEC Energy Group (WEC).",
+      "source": "Stock Titan",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObW1MX0s3N1RvdUcwVjIxR0tHSVFlV2F5eHVLUWIwNENRd2tFRWNsM3gxMi1hRGczUVFDeFVCb2FaMEdvaUlMa2tRejhkTUlabDdlNkRqWjFmQ0xUV2FVakJGZUVZV0E5OHh5YlB4aVA2cFRjSkVSa1o1M0dLSzNiYkRkMzJxU25pOVFuU0h4NnZKeXQ0ZVJBVDBMRURyT0U2R3BsWU93Tmp4Vk5YUVllaUdlNHpRN2NETEZCY1czZVpnRXQ2MFV6U0RR?oc=5",
+      "published": "2026-12-02T22:21:26+00:00",
+      "sentiment": 0.625
+     },
+     {
+      "title": "After exercising options, a WEC Energy Group (WEC) officer proposes selling 3,207 shares.",
+      "source": "Stock Titan",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ1lUeXppc1pFTVdrQnNZM1EyTXpVMF93SWdWZ3pPSndYUTE0SzA0NXhYbDM5V2ticXFmUlB2QTVoRUNHQXRrRFFkaHY1ekgydUpQU2cyUEtYaUhWVl9XZ0NkY1dTR3ViSzRoaUpmajNpQnJtY1pLTHF6SDNSZXpXajJOaXpyX3ducWFoczdWMHBuSVJzX2FJX1ZWQ2o?oc=5",
+      "published": "2026-12-02T21:12:46+00:00",
+      "sentiment": 0.511
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    105.08,
+    106.19,
+    105.29,
+    104.5,
+    104.48,
+    104.32,
+    102.67,
+    102.54,
+    103.88,
+    102.33,
+    102.64,
+    102.0,
+    100.35,
+    100.08,
+    100.63,
+    100.63,
+    101.75,
+    99.96,
+    100.9,
+    100.77,
+    100.48,
+    102.35,
+    102.34,
+    102.77,
+    102.9,
+    104.06,
+    105.01,
+    105.88,
+    105.18,
+    107.83,
+    106.13,
+    107.87,
+    107.62,
+    111.24,
+    110.19,
+    110.22,
+    110.53,
+    109.6,
+    113.7,
+    115.13,
+    115.95,
+    114.46,
+    117.15,
+    117.36,
+    114.93,
+    116.2,
+    116.06,
+    116.52,
+    116.53,
+    117.6,
+    117.46,
+    116.29,
+    117.47,
+    116.11,
+    117.07,
+    117.28,
+    118.12,
+    119.09,
+    119.08,
+    117.89,
+    117.46,
+    118.75,
+    119.33
+   ]
+  },
+  {
+   "symbol": "PSX",
+   "name": "Phillips 66",
+   "sector": "Energy",
+   "price": 251.23,
+   "final_score": 0.8703,
+   "model_score": 0.929,
+   "news_score": 0.2706,
+   "forecast": {
+    "2w": {
+     "q10": -0.0738,
+     "q50": 0.0023,
+     "q90": 0.0907,
+     "p_beat_nifty": 0.6361
+    }
+   },
+   "reasons": [
+    "Up +6.4% over the last week",
+    "MACD positive: short-term momentum turning up",
+    "Holding near its 20-day average in an uptrend",
+    "Strong 6-month momentum (+38%, top 7% of universe)",
+    "Price above rising 200-day average (uptrend, golden-cross alignment)"
+   ],
+   "risk": {
+    "volatility_63d": 0.3516,
+    "atr_pct": 0.0305
+   },
+   "news": {
+    "n_articles": 40,
+    "headlines": [
+     {
+      "title": "Phillips 66 (NYSE:PSX) Stock Eases Pre-Market Today After a Goldman Sachs Upgrade to Buy Sparked Wednesday's Gain",
+      "source": "kalkine.com",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVjU2VHd2LXNuM0Q0aUNtX01oZF9UbmZsdWpTdUhvaGRQcm9VLXQ5UmZ5ZmM1bzNsRklYUGlDSGtXWjNDUEdRQkxXdDJ6dXZPTWNrWk1COWFfSThQbWl1Umk3aFpEcE56Tkp6TEQwZHUxNjREQ2tsYjlLOXlLMENEdFprdEh2SWhxNmtJaFJIeXplam9NRGtiTGRXLUVVbndzeWtnNDI4VFEtTDlqWXJXcXVld2dsczdZUmlFb0xUVDdFYzNOMnBHTC1la19uUmEwckVaYmpiYnQ?oc=5",
+      "published": "2026-12-03T17:07:00+00:00",
+      "sentiment": 0.886
+     },
+     {
+      "title": "Is Phillips 66 (PSX) Trading Below Fair Value On Earnings?",
+      "source": "Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbVVQU0V0MXhXUUxINVp0WW9LWktUc3UzaTI1Z043azJWZkF0X1RJSGtJdVhfRXJ0TWZFa3dpYkNEX2hxUDJ1SXl1LTVqVlg2MVkwdDBNaWkwTHZva2lidUNSOFZraUNOYjVEdlVzNkplemdmSVlUb2VrOTJseUppa3lyWlFFb0kydVBRRGFJcXNPMHh3VlMyRHdSVTNCclBCNnZjN1dveFBWRGN1cHdZczZLNVhUOW1OUmdBbNIBwgFBVV95cUxQZnNYaVVXMVhDem1XQTJhNmxobnl4Z0FFa0FFMGhadDcxbnpiZ0VhSnFHOTQ0dm1ObG5MWnE1TWxodVRRMFlZeUxuX1o0b3hzUTFJSHpaMEk2ZUhKd0pxenR2RW80WFhZNDFCZHFLbUFoVndJZnBQRkM0elJuZDVobXNIRHIxekRRd3JEZ3VxNHNoSnRLcTVuZHIzVFpBd3MtNU0xb2VzS3dlVVZpVzRKalNHOUliUXhRTWM3dHdpaU9Rdw?oc=5",
+      "published": "2026-12-03T15:16:10+00:00",
+      "sentiment": 0.572
+     },
+     {
+      "title": "Phillips 66 (NYSE:PSX): A High-Growth Stock With Improving Fundamentals",
+      "source": "ChartMill",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNT0JDcjBkYVJSdnVtUFF5bGFOU25aY0Y2ZU1HT3ZzOHhocXlMZ1FUOFNMaUtoMTZMWW9GeXZvSExSLVJFY2hGei02NWMzbGNpdWt2d0dfT0RvQ0g3N1ZnUXF6eG9uZDZPYXlLQmtrQVVKOG54M2V2X0RSUUYtS0s3MEF5LWtGOVZBdTF5eUVCWjQ0X0x6S1RzaGdBNGhvcjN1d3R1c0c2YzBKSWg0VlptSnoyQV9RVUtMdkE?oc=5",
+      "published": "2026-12-03T10:30:53+00:00",
+      "sentiment": 0.421
+     },
+     {
+      "title": "PSX: selling engulfs bourse, KSE-100 down over 3,000 points",
+      "source": "Investify",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZE9Xa2trY2oxemFiYks3R2dpbnppQkhSb21zTEZkSzQ4T3JVd1Rwb3pwSkhsd29kWng0eERYMGhvUHAwOGxrSkk4Qk9PWS1zTDJJYk9abUlMTHJTQkJoVVpla2FqX3dVdWwyWWpxMDBMQ2xucXRXTTAzNm9FdlNZd0tZdEVVRUtnSlR3RV9YUGJtOWlsbXdtY0p5WkkxV2c1aUE?oc=5",
+      "published": "2026-12-03T07:06:32+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "PSX approves LSE SPAC III\u2019s listing application, draft prospectus ahead of planned IPO",
+      "source": "Investify",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFFsUUJ6QWd0aDN3QTdVVmlEb2NDOWttZmZiOG1rYkhDVVFGWG5lTlQwWG90OFlHSlJjelZLWmJYVmNycFFITnFMNDBvWDAwNkVIWUxVWDR1ZWFKdGF3ZWsyTXRTbmo5eldoeEoydWtLMHRUTVRpSWRxWHB1Z0xIWG80RWdGTlVIR0NteXBRZzIwZ2tfXzJLaWRhdnkxdnAzenV2NlJXTG1nN3AtbVE1UjV1anZqdmgzYWRzRXhGNXdoX0EtMDZF?oc=5",
+      "published": "2026-12-03T06:30:00+00:00",
+      "sentiment": 0.402
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    253.79,
+    257.82,
+    259.45,
+    257.19,
+    258.15,
+    255.75,
+    263.58,
+    263.28,
+    272.81,
+    271.74,
+    260.41,
+    255.47,
+    255.17,
+    254.56,
+    254.44,
+    252.26,
+    250.96,
+    254.01,
+    262.88,
+    263.23,
+    268.34,
+    268.41,
+    270.23,
+    280.16,
+    276.76,
+    280.03,
+    291.24,
+    295.77,
+    287.72,
+    291.67,
+    289.07,
+    289.54,
+    288.59,
+    283.18,
+    281.73,
+    287.38,
+    267.16,
+    272.36,
+    272.21,
+    281.39,
+    273.64,
+    270.55,
+    258.31,
+    245.78,
+    244.47,
+    251.73,
+    249.42,
+    257.36,
+    261.57,
+    263.55,
+    259.29,
+    256.93,
+    244.83,
+    242.71,
+    239.33,
+    237.22,
+    236.95,
+    236.08,
+    242.12,
+    245.92,
+    250.83,
+    252.79,
+    251.23
+   ]
+  },
+  {
+   "symbol": "COST",
+   "name": "Costco",
+   "sector": "Consumer Staples",
+   "price": 1095.26,
+   "final_score": 0.8453,
+   "model_score": 0.9036,
+   "news_score": 0.2237,
+   "forecast": {
+    "2w": {
+     "q10": -0.0523,
+     "q50": 0.0012,
+     "q90": 0.0438,
+     "p_beat_nifty": 0.711
+    }
+   },
+   "reasons": [
+    "Holding near its 20-day average in an uptrend",
+    "Outperforming S&P 500 by +26% over 3 months",
+    "Price above rising 200-day average (uptrend, golden-cross alignment)",
+    "Trading within 5% of its 52-week high",
+    "RSI 67: momentum without being overbought"
+   ],
+   "risk": {
+    "volatility_63d": 0.1899,
+    "atr_pct": 0.0158
+   },
+   "news": {
+    "n_articles": 38,
+    "headlines": [
+     {
+      "title": "Costco sales growth accelerates as Bank of America raises earnings forecasts",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcXJsNmRfNk50SlZNZGhYQ3lCdkx5elBoWjdSQ2hrUFNNM0Z6X1Z5aHB3VEt4ZjNvMFIwaWhJdmJPODRLaWxjcFNfbDk1QVZPRk1HTjhFQkdNU2o5UkRWSDJIQ2NFZ1htVTFtZzBuMWFuXzNTbHR6cHFHRWh1VjJ0SWNRMldlQmMzQzBpbXpFSS1xMDU2U185Z2ZOUU9oQ2pmVkVZ?oc=5",
+      "published": "2026-12-03T19:59:00+00:00",
+      "sentiment": 0.296
+     },
+     {
+      "title": "Is Costco Wholesale (COST) Priced For Perfection After Earnings Growth?",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWFk5Si1nTExENjRVRGJMT2lLMVpZbjVKcmt1Zm5uM1FGdUxQODc4WEVPSmlxa2RxTWIwU1BGcndRTmpubDdoTHpzaW13YkVkTDl0ekN5amJGNGktVVpXOTVwZER5dTQ4dEdscHBPNTdQVmRNZHV0VkJ1VjVrX1Ztel9HX0l6OXNRSThteFV3aG9MbUZNc09fZEh6cUdDRmtNbEU0eUNqWQ?oc=5",
+      "published": "2026-12-02T18:09:41+00:00",
+      "sentiment": 0.71
+     },
+     {
+      "title": "Michael Burry Shorts Apple, Costco, JPMorgan and 7 Other 'Safe' Stocks He Calls the 'Generals'",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZVZNdHViRWM2c25MVGNvVVJMR2Vyckw4cjVuaER1cUcyMTBqc01NQ2J4YlhNel9JSC1lT2lZWWM5cWR3eklNaHA2ckM2MmhIZXZENkJBRUdicDJUck5mSVZZeFcyTVBZQmh2ZDBObzhmRHEtNzYwMlJaVkp3Nk8zN3hkM2ZqTGlzaGxtMzgxUWdrSjVOQXRyZWtzNm5CbHM?oc=5",
+      "published": "2026-12-02T13:00:00+00:00",
+      "sentiment": 0.44
+     },
+     {
+      "title": "Own Costco Stock? Its Pricey Report Days Lean Down",
+      "source": "Trefis",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZDd5VFNTX3VMWW9URWRPMUZSYm5Ca3hoNjdERTRSaVlXTEpYYTB0QTJIcWZvWUl0R0pWSkpWTzMyYXpIVVJsQXhzQjNDZzdyZ1B6bjVvMDVwT2FDTUNyQTZHcXBicE1oX3VDS0k3bkExTkc5QTc0NmNNaEtDV3M5V2pmVktDUmJEQ1p2ZDVSUm53SHFZdlljeVhnUkN5b0k0MnRjeUhoeGtYRDRGOWYw?oc=5",
+      "published": "2026-12-01T09:01:30+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Costco Costs More Than $1,000 a Share. Here\u2019s How Many It Takes to Pay for Your Membership.",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNc3U2V0hCSmhTSHlkNTJzU3p5Ukk1X2dFSXduU3NMV0w2ZGJQSUh4b1NjNFBUR0tzeEU4aHpoOXlqODFyRnVIdkVDSmFuV1NuY09pRUFoT3FGdTBDa0NUMXlZRGEzamFfNEo4ZXlxMV9WMFN3WWNwekFxYmx3SW9HeENYZ3hmVlpwci1MWmlWc2hndw?oc=5",
+      "published": "2026-11-30T18:50:02+00:00",
+      "sentiment": 0.202
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    889.4,
+    884.0,
+    876.64,
+    876.43,
+    878.75,
+    892.48,
+    875.43,
+    868.04,
+    868.22,
+    869.56,
+    872.64,
+    873.54,
+    878.68,
+    870.7,
+    896.23,
+    896.38,
+    898.0,
+    884.16,
+    888.63,
+    894.17,
+    896.96,
+    908.77,
+    915.15,
+    920.66,
+    919.69,
+    931.85,
+    927.17,
+    953.76,
+    949.88,
+    960.66,
+    966.9,
+    966.0,
+    969.6,
+    988.93,
+    974.46,
+    976.25,
+    963.6,
+    954.47,
+    967.43,
+    984.62,
+    1012.12,
+    991.41,
+    1017.88,
+    1036.47,
+    1024.77,
+    1037.05,
+    1037.01,
+    1057.89,
+    1062.37,
+    1075.98,
+    1083.31,
+    1079.75,
+    1066.66,
+    1063.94,
+    1072.03,
+    1067.91,
+    1091.71,
+    1086.81,
+    1097.81,
+    1079.73,
+    1077.06,
+    1090.29,
+    1095.26
+   ]
+  }
+ ],
+ "backtest": {
+  "horizon": "2w",
+  "period_start": "2021-11-24",
+  "period_end": "2026-11-18",
+  "n_weeks": 251,
+  "avg_pick_return": 0.004196432283988434,
+  "avg_pick_excess": 0.00012110564139577719,
+  "avg_universe_return": 0.005191709963554169,
+  "avg_benchmark_return": 0.004075326642592657,
+  "pick_hit_rate": 0.50066401062417,
+  "pick_beat_benchmark_rate": 0.4648074369189907,
+  "weeks_top5_beat_benchmark": 0.4900398406374502,
+  "mean_ic": 0.01018515211097542,
+  "ic_t_stat": 0.5277393827539404,
+  "q10_q90_coverage": 0.8463814948848789,
+  "chained_cagr_picks": 0.19774586410817863,
+  "chained_cagr_benchmark": 0.09514079813494569,
+  "decile_excess": {
+   "0": 0.00014948782026117893,
+   "1": 0.0013421769996350933,
+   "2": -3.795260441659186e-05,
+   "3": 0.0006355137712060246,
+   "4": 0.0008670394066554847,
+   "5": 0.0010626945062272644,
+   "6": 0.0021469303095841092,
+   "7": 0.0012410361748406349,
+   "8": 0.002415140467033502,
+   "9": 0.0013384316543448263
+  },
+  "trend_check": {
+   "top5": {
+    "downtrend": {
+     "n": 253,
+     "avg_excess": -0.000571094884452211,
+     "avg_return": 0.006378681901570307,
+     "share_positive": 0.5177865612648221,
+     "p10_return": -0.11238565110876526
+    },
+    "no_downtrend": {
+     "n": 500,
+     "avg_excess": -0.003049427071343653,
+     "avg_return": -0.00042857220132650565,
+     "share_positive": 0.482,
+     "p10_return": -0.11010410442501063
+    }
+   },
+   "high_score": {
+    "downtrend": {
+     "n": 8728,
+     "avg_excess": 0.005731576050391696,
+     "avg_return": 0.012925693392166537,
+     "share_positive": 0.5694317140238313,
+     "p10_return": -0.07798231622800063
+    },
+    "no_downtrend": {
+     "n": 18840,
+     "avg_excess": -3.252917567228068e-05,
+     "avg_return": 0.0026672808720249147,
+     "share_positive": 0.5129511677282378,
+     "p10_return": -0.0770886097798675
+    }
+   }
+  },
+  "round_trip_cost": 0.002
+ }
+}
