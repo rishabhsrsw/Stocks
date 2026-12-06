@@ -1,0 +1,470 @@
+{
+ "market": "US",
+ "generated_at": "2026-12-05T03:59:20+00:00",
+ "as_of": "2026-12-04",
+ "horizon_days": 10,
+ "eligible_size": 468,
+ "picks": [
+  {
+   "symbol": "TXN",
+   "name": "Texas Instruments",
+   "sector": "Information Technology",
+   "price": 282.19,
+   "final_score": 0.8336,
+   "model_score": 0.894,
+   "news_score": 0.1833,
+   "forecast": {
+    "2w": {
+     "q10": -0.1048,
+     "q50": 0.0095,
+     "q90": 0.1312,
+     "p_beat_nifty": 0.5734
+    }
+   },
+   "reasons": [
+    "Outperforming S&P 500 by +15% over 3 months",
+    "Price above rising 200-day average (uptrend, golden-cross alignment)",
+    "RSI 48: momentum without being overbought"
+   ],
+   "risk": {
+    "volatility_63d": 0.5505,
+    "atr_pct": 0.0618
+   },
+   "news": {
+    "n_articles": 36,
+    "headlines": [
+     {
+      "title": "Texas Instruments vs. Analog Devices: One Chip Stock Has Already Erased the Sell-Off",
+      "source": "Barchart.com",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNTBaYXpsaHpEQnRDVENnM1VtdmJKdHpyZzVYTDUwLU9mZzUyaU5pYU4zalpVX3FxRlRQcHFxZ3llRkJ1NTlGUDBJTW9VWmU5NUc5UXV3V2N2d3lLRGE5TVZnMG1ubGFBWTNaQXVaRlFNVW9LZ293SWNRcDBXTFBGbGpLMXFHeHlJV3pEQXRpZ0lvTFpUcmptNTNnOVctUVJZV3QzZUJ4Yjl0UkFMTEFtV2xlTzhsRENuNGJYc0NsZlg0TmIw?oc=5",
+      "published": "2026-12-05T00:00:03+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Texas Instruments (TXN) is a Great Momentum Stock: Should You Buy?",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc3JmYjlEdU1QLTdTU0tLTDBtTU9PQ3ZUQTVGTllodlE1RnZrcG5nU01WbGtocms0Q19IUWgteUFCOUpfOG1JUnVKQzNuZnVDWnVYOXFyeUFWRm5fS2tFV0poMGdZc1d6bnR6b01Ma2ZMdS1ZenJPVW16Tm51dnVLRXVqWWc4OWxzSFFlOTJhOUdjaF9SRFhOdWlRUF9pT0wxNjBr?oc=5",
+      "published": "2026-12-04T16:00:05+00:00",
+      "sentiment": 0.743
+     },
+     {
+      "title": "Why Is Texas Instruments (TXN) Deepening Its Push Into Secure US Made IoT?",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZTVkcUsxV0o0cGFQR3NWaDNqOXVRM3lmRDhFN3BoLWZqX1o4S015c0wyTS1ueEhiZldxeGFQY1Jqa2lRdHhWN0Y3Z3R0RkVtRDNfT2VpTFljSzNoSHlVMnlJNm5IN3ZzOUI2T0xPeXk3QXByX0dueVdIRXdEYk5DSGwwNjhveVRDSFhFNjBtcE9hZ1kxYlNPamJYXzRSQWU0aWc?oc=5",
+      "published": "2026-12-04T15:14:43+00:00",
+      "sentiment": 0.34
+     },
+     {
+      "title": "Best Momentum Stock to Buy for December 4th",
+      "source": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9nMkVDUkcycUlZcGQ5YjRLNERQZ0ZNbTIxUlkzVzFaeWVnOE1NSFFZT2VMT01yQXJsT1RxV1pjQW5lUW5tb2thWlphdUViQ1lncFhYOFN3N3lBb1JNOTlDQnAzOTFUajVYTmFfNlJmVllGcGZVSEU0?oc=5",
+      "published": "2026-12-04T14:00:00+00:00",
+      "sentiment": 0.751
+     },
+     {
+      "title": "Texas Instruments (TXN) Just Overtook the 20-Day Moving Average",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX041ZlpRZlJlT1JWV2NIMy1rUjNRdkNjWUtrT1Y0QzM2M043Rlp5RlphdF9TeDBWYTJJVzNJWU5ldjg2eTlqU1FfdGJuRTZOalBUaktKeHd2MElMdnd2MmV1Sm1YbzdZUzktZTk4R2RXb0ZGV2tDUzRIVkQ0M3U0MkFwSXdnVlpkcmVlTWJHTk5LUm0wSGhKek9LemU0N0J3eHc?oc=5",
+      "published": "2026-12-04T13:35:01+00:00",
+      "sentiment": 0.0
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    257.66,
+    260.32,
+    257.56,
+    267.39,
+    262.14,
+    262.15,
+    259.4,
+    256.89,
+    265.34,
+    269.55,
+    270.09,
+    271.3,
+    269.34,
+    276.72,
+    276.96,
+    280.32,
+    278.73,
+    279.94,
+    292.37,
+    293.47,
+    295.79,
+    287.58,
+    286.8,
+    282.36,
+    280.37,
+    286.45,
+    279.29,
+    277.76,
+    275.14,
+    274.81,
+    276.43,
+    283.27,
+    278.14,
+    283.31,
+    296.67,
+    307.41,
+    308.33,
+    311.42,
+    300.84,
+    302.02,
+    312.49,
+    311.49,
+    278.15,
+    277.36,
+    295.73,
+    300.52,
+    309.81,
+    312.48,
+    303.6,
+    294.21,
+    295.86,
+    292.43,
+    285.75,
+    263.75,
+    291.19,
+    258.44,
+    270.19,
+    281.85,
+    284.44,
+    295.0,
+    284.85,
+    294.63,
+    282.19
+   ]
+  },
+  {
+   "symbol": "APA",
+   "name": "APA Corporation",
+   "sector": "Energy",
+   "price": 45.36,
+   "final_score": 0.8253,
+   "model_score": 0.8893,
+   "news_score": 0.1378,
+   "forecast": {
+    "2w": {
+     "q10": -0.0877,
+     "q50": 0.0077,
+     "q90": 0.103,
+     "p_beat_nifty": 0.6248
+    }
+   },
+   "reasons": [
+    "MACD positive: short-term momentum turning up",
+    "Holding near its 20-day average in an uptrend",
+    "Strong 6-month momentum (+26%, top 17% of universe)",
+    "Outperforming S&P 500 by +12% over 3 months",
+    "Price above rising 200-day average (uptrend, golden-cross alignment)"
+   ],
+   "risk": {
+    "volatility_63d": 0.4166,
+    "atr_pct": 0.0356
+   },
+   "news": {
+    "n_articles": 37,
+    "headlines": [
+     {
+      "title": "APA (APA) Up 4% Since Last Earnings Report: Can It Continue?",
+      "source": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSUFYY3h0a3VCdGZPSVNyR2t6MHp0V1o2NVAyVDNzRkN6UmM4LUVSZlpDMjNrLThmZzRqWDVaNTVPdWJzQ1h4eG9XMjFhcEFzcjQ0UDd0NGxzWXpsbGI5YzdEQTNiMU43ZjRRendPaVFvTzRicjd4VEJvN3dTNnhyQkhZclE?oc=5",
+      "published": "2026-12-04T15:30:00+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Zacks.com featured highlights include Kohl's, APA, ConocoPhillips and GigaCloud",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObkZQd2V4bzJldFN0MTVQRFNQSTlBR3hnc0lGaFdZSDVqbmExZ3BTNV9MSVV1TTVScV83VV83S1B2TlU3UWE1OTFDcjQ2MXczajBsY2VRQllubnhoVVFPcWtlUHR4ZV8ydENjc0hNX3JjT3ZVMU9VNmtGdDNXYXN5aUVWd0picmlIZlhnYThkZmNzMEVGZ243WDlIelVFOHVuS0E?oc=5",
+      "published": "2026-12-04T06:26:00+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "APA slides as crude weakness appears to weigh on energy shares",
+      "source": "Quiver Quantitative",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZnRMcEhTdkdKLUEyX1lHdkZlaEpoSWdmZ2RUUnM0bUhRUE5DQzBEb3dvNDRrZm90RHhPSmNpTVNMLXJZMFBJYzdVV0txUHpGOTItYTB3QmU4QTIwdWN2cTc1bGlZcVJPOE5Hd015SE1Zei0xQl9NVFVSWUsyMHU1Z1gwRUFScjk3NjR3LUl0azItdVl4aGFILXhldw?oc=5",
+      "published": "2026-12-03T21:21:00+00:00",
+      "sentiment": -0.66
+     },
+     {
+      "title": "Can APA (APA) Run Higher on Rising Earnings Estimates?",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVDhsRGgzV09pdW1DbnYxdVc4TDUtWkMyNG9pRThKQ2JGRTZHMkN1U1dGbXlyWmxVYXFZdncyX2M4UkJ0LXNfdWxqWXlyVzIzVmllaDFQMkR4alhzQjlmV0kzNzRYc0tsT2pMUjZ0U0wxRXIwZUVXVTNkT200R0Y1SWVONUQxNFJaeEREVU5Bb19CSkhG?oc=5",
+      "published": "2026-12-03T16:20:01+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Best Momentum Stock to Buy for December 3rd",
+      "source": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Fei1uZzB5QnV6eW5SY3k5YVpUY1NxdWRwOWZ1U1hGVlZpeUFLRk0yclRlVThEd2RkZVV2MTdlWEtMTUhLVzlfbWNqUUpHbTkzSlk3VGM0YzBiUWxXaFNXSS1lV1YyQnVubmJveUFPLU16N05yZVlv?oc=5",
+      "published": "2026-12-03T14:00:00+00:00",
+      "sentiment": 0.751
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    43.33,
+    44.61,
+    44.31,
+    44.5,
+    44.8,
+    47.17,
+    44.56,
+    45.23,
+    44.64,
+    43.59,
+    42.09,
+    43.48,
+    43.46,
+    42.52,
+    42.12,
+    41.98,
+    41.33,
+    43.12,
+    43.46,
+    43.63,
+    43.88,
+    43.59,
+    45.24,
+    45.65,
+    46.6,
+    47.77,
+    47.13,
+    46.99,
+    48.9,
+    49.51,
+    49.65,
+    49.38,
+    49.44,
+    51.9,
+    51.66,
+    50.79,
+    51.11,
+    51.51,
+    52.82,
+    48.82,
+    47.77,
+    44.49,
+    43.48,
+    44.63,
+    44.55,
+    45.12,
+    46.74,
+    47.66,
+    48.44,
+    47.3,
+    46.88,
+    45.52,
+    44.62,
+    45.03,
+    44.06,
+    44.91,
+    45.48,
+    46.1,
+    46.77,
+    47.6,
+    48.02,
+    45.2,
+    45.36
+   ]
+  },
+  {
+   "symbol": "DVA",
+   "name": "DaVita",
+   "sector": "Health Care",
+   "price": 165.51,
+   "final_score": 0.8237,
+   "model_score": 0.9021,
+   "news_score": 0.0202,
+   "forecast": {
+    "2w": {
+     "q10": -0.0783,
+     "q50": 0.0067,
+     "q90": 0.1044,
+     "p_beat_nifty": 0.5904
+    }
+   },
+   "reasons": [
+    "MACD positive: short-term momentum turning up"
+   ],
+   "risk": {
+    "volatility_63d": 0.4097,
+    "atr_pct": 0.035
+   },
+   "news": {
+    "n_articles": 38,
+    "headlines": [
+     {
+      "title": "DVA Aug 2027 100.000 put (DVA270820P00100000) Interactive Stock Chart - Yahoo Finance",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uVzU4eTFVb2NCNVhidlJhZW11UU5BcHNpQmdDVUY2RXpkQVZzQmZ4TjV1QzlxNjYwa3AtVDI1eUp0ZXhhLVhkSUxua1I5NGc4ZU1tWUFIa21NMElFZkZldnRINElWeGVzeXlrXw?oc=5",
+      "published": "2026-12-04T13:22:52+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "DVA Apr 2027 100.000 put (DVA270416P00100000) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56aHVjNmtBSjg3TjhObUg0WUtPa0hKbDZHbUx0dlVLU1ozX3pEb25ZeUJTNHBxeXA4NjBrZ2I0RU54Z2tyZlJ1QWgxYm9nREZObnh5Rkw2Z3h3NEtwNFpYLUVFR3I?oc=5",
+      "published": "2026-12-03T22:51:43+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "DaVita Inc. stock outperforms competitors on strong trading day",
+      "source": "MarketWatch",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN3JScy1oX19xWElTSXN5eTJ3Y2hoRV9vTjZad2sxb1NzZ3JCVW43RE1qU3YwNWRxWUtfeTkxMnJYLWdSd1hGc0NZMUZHY29kNHVRVHZzcXN1Y0U5Z1hoeFV0dkdicWxHSWlRbFRmMldQSzZ5Q0xMUXFVVFMzMUNnZTdRYnBpZ1B3QjNCMmxIN2UyVWZzX09nSEw5eXo0dHhaajNJcWNKd2NKcXZsUHFTUEdSaHp1aTdQcmQ3cWFDaGNSdUl5aktMU1BOZVJQY0VvM3dMWmVpQQ?oc=5",
+      "published": "2026-12-03T22:17:00+00:00",
+      "sentiment": 0.511
+     },
+     {
+      "title": "DVA Dec 2026 180.000 put (DVA261218P00180000) stock price, news, quote and history",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuNUhlbUdIVDBIcXE5VEVreWdOdlZkTkw3OW8xTzRTaW9VVTVWcWRmdUJncHBRSnl5SkNIVGNOamluRUdFNXJDMmt5bi15TlhRM0FpeFlJcTFQXzZ0a3NlRlJJelM?oc=5",
+      "published": "2026-12-03T19:46:45+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "DVA Jan 2029 135.000 put (DVA290119P00135000) stock price, news, quote and history",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlV0NMUGJBVHpOWHdzWTh0V3ByWDdsRk9FNzFDYVQ1cFVuQVdQMExWUFVQYXN3TGRaVkZJWEo2UjVRWjZfTFNVVnQ5dmVzZWloZTN4VERtems2eDVjaG5OX19VNUE?oc=5",
+      "published": "2026-12-03T07:46:17+00:00",
+      "sentiment": 0.0
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    180.06,
+    183.01,
+    181.33,
+    181.55,
+    189.32,
+    190.9,
+    193.86,
+    183.09,
+    183.86,
+    182.34,
+    183.72,
+    183.14,
+    174.67,
+    178.47,
+    178.07,
+    175.19,
+    174.92,
+    176.35,
+    178.69,
+    178.72,
+    180.4,
+    176.78,
+    177.02,
+    179.25,
+    181.78,
+    182.08,
+    180.7,
+    189.16,
+    187.31,
+    187.0,
+    175.35,
+    176.81,
+    186.1,
+    183.64,
+    184.03,
+    181.69,
+    183.93,
+    193.31,
+    187.5,
+    185.74,
+    182.17,
+    192.66,
+    194.82,
+    191.35,
+    185.54,
+    179.28,
+    183.5,
+    174.07,
+    174.56,
+    174.22,
+    173.0,
+    161.79,
+    156.34,
+    161.03,
+    159.76,
+    164.17,
+    162.77,
+    164.49,
+    165.31,
+    160.32,
+    160.52,
+    162.8,
+    165.51
+   ]
+  }
+ ],
+ "backtest": {
+  "horizon": "2w",
+  "period_start": "2021-11-26",
+  "period_end": "2026-11-19",
+  "n_weeks": 251,
+  "avg_pick_return": 0.011943751414977758,
+  "avg_pick_excess": 0.007734467483604428,
+  "avg_universe_return": 0.005368102653775757,
+  "avg_benchmark_return": 0.004209283931373332,
+  "pick_hit_rate": 0.5537848605577689,
+  "pick_beat_benchmark_rate": 0.5139442231075697,
+  "weeks_top5_beat_benchmark": 0.5856573705179283,
+  "mean_ic": -0.007034751071549995,
+  "ic_t_stat": -0.386377716803882,
+  "q10_q90_coverage": 0.8108058986327399,
+  "chained_cagr_picks": 0.2669681432536355,
+  "chained_cagr_benchmark": 0.096932182892429,
+  "decile_excess": {
+   "0": 0.0022902478993856515,
+   "1": 0.0017705499259827423,
+   "2": 0.0016652231588383391,
+   "3": 0.0006726666706111836,
+   "4": 0.00025172888406855133,
+   "5": 0.0010684838237830093,
+   "6": -8.977569762014623e-05,
+   "7": 0.0010623869570981887,
+   "8": 0.0016709198572717372,
+   "9": 0.0011736002217968145
+  },
+  "trend_check": {
+   "top5": {
+    "downtrend": {
+     "n": 244,
+     "avg_excess": 0.007279530382029288,
+     "avg_return": 0.013964972705763063,
+     "share_positive": 0.5327868852459017,
+     "p10_return": -0.12708815000270068
+    },
+    "no_downtrend": {
+     "n": 509,
+     "avg_excess": 0.006415908200365425,
+     "avg_return": 0.009438192823809585,
+     "share_positive": 0.5520628683693517,
+     "p10_return": -0.10808493922962083
+    }
+   },
+   "high_score": {
+    "downtrend": {
+     "n": 8732,
+     "avg_excess": 0.004146436681317773,
+     "avg_return": 0.009248041488792828,
+     "share_positive": 0.5474118185982593,
+     "p10_return": -0.0837506404812152
+    },
+    "no_downtrend": {
+     "n": 19394,
+     "avg_excess": 0.0004003907003472932,
+     "avg_return": 0.004093071562884515,
+     "share_positive": 0.5201608744972672,
+     "p10_return": -0.077198895231562
+    }
+   }
+  },
+  "round_trip_cost": 0.002
+ }
+}

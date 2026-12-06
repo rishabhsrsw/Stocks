@@ -1,329 +1,105 @@
 {
  "market": "US",
- "generated_at": "2026-11-28T15:44:29+00:00",
- "as_of": "2026-11-27",
+ "generated_at": "2026-12-05T15:58:02+00:00",
+ "as_of": "2026-12-04",
  "horizon_months": {
   "3m": 3.0,
   "4m": 4.0,
   "5m": 5.0
  },
  "rank_horizon": "5m",
- "universe_size": 499,
- "eligible_size": 472,
+ "universe_size": 497,
+ "eligible_size": 468,
  "llm_news": false,
  "picks": [
-  {
-   "symbol": "MPC",
-   "name": "Marathon Petroleum",
-   "sector": "Energy",
-   "price": 359.8,
-   "final_score": 0.8604,
-   "model_score": 0.9579,
-   "news_score": 0.124,
-   "quality_score": 0.7035,
-   "forecast": {
-    "3m": {
-     "q10": -0.1792,
-     "q50": 0.0626,
-     "q90": 0.3957,
-     "p_beat_nifty": 0.6393
-    },
-    "4m": {
-     "q10": -0.1123,
-     "q50": 0.1184,
-     "q90": 0.4807,
-     "p_beat_nifty": 0.6707
-    },
-    "5m": {
-     "q10": -0.1788,
-     "q50": 0.1894,
-     "q90": 0.536,
-     "p_beat_nifty": 0.6224
-    }
-   },
-   "reasons": [
-    "Strong 6-month momentum (+45%, top 2% of universe)",
-    "Price above rising 200-day average (uptrend, golden-cross alignment)"
-   ],
-   "risk": {
-    "volatility_63d": 0.4337,
-    "max_drawdown_6m": -0.256,
-    "beta": -0.1527
-   },
-   "fundamentals": {
-    "pe": 6.8612,
-    "pb": 4.2632,
-    "roe": 0.6046,
-    "debt_to_equity": 115.416,
-    "earnings_growth": 4.896,
-    "revenue_growth": 0.609,
-    "profit_margin": 0.0834,
-    "market_cap": 97967161344.0,
-    "yf_sector": "Energy"
-   },
-   "news": {
-    "n_articles": 40,
-    "headlines": [
-     {
-      "title": "Earnings Beat Might Change The Case For Investing In Marathon Petroleum Stock (MPC)",
-      "source": "Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTG04YmF2OTZ4VmVvZVotRmE4b0dxSlMzVXZfdEU0TXdPSjFrMkdzNzdfNm5uQ1hMLWFFdDktVVNSQ3N2bU5YbElMb0hNT2FUREw1YXktekpESjZKS2dlTGl0WmJySVlabVVfMVBuRHhJVWFfLTJWZ0tBa2c0N1BZdmFRejY0U24wemkwQmlIQWhkZ0ZVbko3VktHZ1kxQXVPS25obTY2X0JrSTlJOUY2MDZYVTRSVUlzWU82aWs1dVFNaF90OXhQVW94amzSAdIBQVVfeXFMT1B1RHlzMjYwNzN5MC13Mk1qdVNpYUNhaGxNS19PVGlpRGdTR0syN2FOZndoYm4tM0VfOHA3QTV0b0NDZ0RvUUctRGRNdVBmb3lGMUVfZkJqYkpiZk80LXktN0d1OFAyOGVlOWFTWmJSMDFVeFFINXV3NkdzeTZDeUZXM1NmdnFHWDhiQTBJZUw1MEZtMGdIdGxPMlRRQmJES1FKUVF4Nm1KY2VONGZHWXBPTmV5b21Zc01KRnhJNFgxR1hKbVRIanduQkV3eVBoMzZR?oc=5",
-      "published": "2026-11-28T04:13:59+00:00",
-      "sentiment": 0.459
-     },
-     {
-      "title": "Marathon Petroleum gains as investors continue to reward capital returns and strong refining fundamentals",
-      "source": "Quiver Quantitative",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZllzbHplb1JwX0VGaHRKSlJQeFpVQm1meEZWT181cnBKR3RhbERMc0JWRFU4alhVT25RcVJEVGU1b09HQ2xhb1UtNVo3TFhLWEdnS1NRRVFmNHNOV2Y5bjMyUmx0ZkVQMjBlMTktemk5czVzSEdMSEdGXzZ3UHhrOTRGaXoyZk5Ldl94eHlweExMYzY0UkZOYUp5LUVhekVJZEpBbko5Y1lqTGhXWG00UlZtRHJNcFdBc0NKa3pMUF8xb2tmT2U0aVJxRnBqLVRSNjN4TQ?oc=5",
-      "published": "2026-11-27T16:17:00+00:00",
-      "sentiment": 0.848
-     },
-     {
-      "title": "Marathon Petroleum (NYSE:MPC) Meets All Eight Growth Rules with Strong Fundamental Momentum",
-      "source": "ChartMill",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS2pHS3FJOTI0SG0wWEZibmtNb3FmVlZKRWNrdHZkS01OODk1NXNmbzRhenIzOHpOb3FfcWJRTmFIQV9UaFNtTTRjS3YxM2Y4S0M3YnJ3YXNFX0pMR3l2d1ZCQTdaNDZtWWJXTWIxLURxc3d5QVVBSTFSSjF5NzFKcGRVOUcyN0cyRXNVUlhQUWlfU1ZBandqOHJybjhXVkRDMklKa2FDejh1RTZKQ29pOVhUZ3NjVDlvd1VIbE9PeXFDaUV0MVhsOU9iS0hFaHVpYlI0UTJR?oc=5",
-      "published": "2026-11-27T13:30:54+00:00",
-      "sentiment": 0.67
-     },
-     {
-      "title": "Marathon Petroleum Stock Extends An 8-Day Losing Streak To A 16% Loss",
-      "source": "Trefis",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcGFUcVhDcXJXT1pWdFFkZUtYUDJMNnRoOUFtR0Fmb1B5SW5TQ1p3Z000czF0SmFyNWxpWVlLUE5TTXN1RDhiUndyZWswQ2NhdllXSGphRFM4Vm1XclZ0UVFVbnI3TVZIVGNocm1BZFpKbXhsQjBpbHlHLWN2YTBreS1ZYXNxbUNWQldpcEpKdnlTV3VhdHVIMElOOUV0U19xV21qQlpfUEtyQWMyYlREUmxPbzlsQlVNaHJfOThhbUN0eGxPMXNz?oc=5",
-      "published": "2026-11-26T13:12:48+00:00",
-      "sentiment": -0.557
-     },
-     {
-      "title": "Marathon Petroleum (NYSE:MPC) Stock Bumped Down to \"Hold\" by Dbs Bank",
-      "source": "MarketBeat",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPT2xBY2ZLVkpsZDhmYTNJUjcyTTUxdHl6VG9hQXVnaEptaFJ0N3VMMEJSTXRYbHNuMURlZUpFOEJESHlqTHRWVVFXczdDSU5nQURvM3R4b3p4M1dFQVJxRkhoZ3Fudm1GV3ZIUUVXc00tQnB0bHJsbzFJdXVQbE1mdEtQTFZmM0RUMWh2djhXV2dZeUREWmZJN0o2MzI3dHRzR2pyeTZ0SWZ3WnQ1U3RFMDg5RUxySC12YzVoRk1fbEFrZ0ZVbGc?oc=5",
-      "published": "2026-11-26T12:36:20+00:00",
-      "sentiment": 0.0
-     }
-    ],
-    "llm": null
-   },
-   "chart": [
-    257.24,
-    261.61,
-    265.74,
-    265.58,
-    260.57,
-    264.71,
-    256.73,
-    261.83,
-    259.37,
-    262.13,
-    249.48,
-    249.09,
-    243.26,
-    241.57,
-    245.93,
-    247.15,
-    245.15,
-    252.16,
-    252.66,
-    257.79,
-    254.26,
-    263.41,
-    264.88,
-    267.51,
-    264.86,
-    279.14,
-    281.74,
-    282.18,
-    295.25,
-    301.73,
-    297.53,
-    304.17,
-    310.88,
-    313.57,
-    318.0,
-    314.08,
-    310.55,
-    307.54,
-    310.63,
-    304.37,
-    307.02,
-    312.35,
-    314.73,
-    305.34,
-    310.89,
-    296.11,
-    297.6,
-    296.56,
-    318.56,
-    334.57,
-    346.33,
-    354.41,
-    353.46,
-    356.21,
-    364.19,
-    359.75,
-    357.23,
-    359.72,
-    361.51,
-    353.89,
-    361.26,
-    362.53,
-    367.8,
-    372.28,
-    381.94,
-    385.92,
-    386.63,
-    387.82,
-    396.66,
-    398.33,
-    391.33,
-    394.83,
-    395.35,
-    409.7,
-    412.77,
-    420.79,
-    423.71,
-    401.26,
-    388.6,
-    387.3,
-    389.86,
-    392.43,
-    388.36,
-    390.94,
-    394.32,
-    418.98,
-    421.16,
-    432.26,
-    431.16,
-    441.03,
-    462.05,
-    453.76,
-    457.53,
-    475.65,
-    483.57,
-    475.59,
-    476.74,
-    472.37,
-    473.72,
-    466.68,
-    458.0,
-    455.95,
-    469.33,
-    434.77,
-    439.54,
-    431.31,
-    443.49,
-    429.19,
-    426.15,
-    391.59,
-    376.27,
-    371.7,
-    388.8,
-    388.47,
-    401.72,
-    411.7,
-    413.5,
-    401.07,
-    394.51,
-    373.86,
-    367.93,
-    367.19,
-    357.69,
-    355.16,
-    346.27,
-    359.8
-   ]
-  },
   {
    "symbol": "TWLO",
    "name": "Twilio",
    "sector": "Information Technology",
-   "price": 185.61,
-   "final_score": 0.8601,
-   "model_score": 0.9706,
-   "news_score": 0.062,
-   "quality_score": 0.6737,
+   "price": 188.73,
+   "final_score": 0.8682,
+   "model_score": 0.9759,
+   "news_score": 0.0449,
+   "quality_score": 0.7115,
    "forecast": {
     "3m": {
-     "q10": -0.2428,
-     "q50": 0.0844,
-     "q90": 0.4821,
-     "p_beat_nifty": 0.626
+     "q10": -0.2312,
+     "q50": 0.065,
+     "q90": 0.4693,
+     "p_beat_nifty": 0.6018
     },
     "4m": {
-     "q10": -0.1738,
-     "q50": 0.1801,
-     "q90": 0.5534,
-     "p_beat_nifty": 0.6399
+     "q10": -0.2146,
+     "q50": 0.1979,
+     "q90": 0.5777,
+     "p_beat_nifty": 0.6309
     },
     "5m": {
-     "q10": -0.2013,
-     "q50": 0.2643,
-     "q90": 0.7533,
-     "p_beat_nifty": 0.6245
+     "q10": -0.2222,
+     "q50": 0.1781,
+     "q90": 0.7123,
+     "p_beat_nifty": 0.6746
     }
    },
    "reasons": [],
    "risk": {
-    "volatility_63d": 0.6904,
-    "max_drawdown_6m": -0.3839,
-    "beta": 1.467
+    "volatility_63d": 0.6777,
+    "max_drawdown_6m": -0.3736,
+    "beta": 1.4714
    },
    "fundamentals": {
-    "pe": 23.3178,
-    "pb": 3.1321,
+    "pe": 22.9041,
+    "pb": 3.1847,
     "roe": 0.1492,
     "debt_to_equity": 11.526,
     "earnings_growth": 3.348,
     "revenue_growth": 0.199,
     "profit_margin": 0.2182,
-    "market_cap": 28720183296.0,
+    "market_cap": 29202952192.0,
     "yf_sector": "Technology"
    },
    "news": {
-    "n_articles": 31,
+    "n_articles": 39,
     "headlines": [
      {
-      "title": "213,638 Twilio Inc. $TWLO Shares Purchased by Durable Capital Partners LP",
-      "source": "MarketBeat",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeGVsZ1FvWERobFFKeWpkOE9aOVZxaEMwbWpWOHUyLXpzVEZ2a253ekk2bW4ydmh2QlRsajlCOGZsWDl1OHRqaEJtRkJGUVNhQWtwQXJ2YV93ODMxRDFQOEpia2xFSjVjOWU1VjlfeTNXVTRkS3VoWUxEZU9GUmllQVZsclp4bzZoaDg3M1I3S1hzc0dxU2VvMDhERzhSVFNwR1hrRUNuUll1eHVVZVVrMkdMa3o4OWlRLXp6dmYxRTJydlhKRDhlUW53cw?oc=5",
-      "published": "2026-11-28T10:59:22+00:00",
-      "sentiment": 0.296
-     },
-     {
-      "title": "What Twilio Holders Bought Into",
-      "source": "Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaXJldnV3U2pGNldzbXRsV01QSnFaR1ZmcEhTRDEtUHNnLTJyQlBFVmRBRnJ6UC1EdFNMcmkzTUFXb1dTWjFlcWdSMC1aM2FBM0ZuYmF2VmM2T3duWnNDRzcwZ1VDeE1QU1JhaG94QUlaYWpqRVc3Z2J3bzA0ZkItZHo4WVFSdW55RW5UdDg3RjU3YVdfbjJVQi1B?oc=5",
-      "published": "2026-11-27T15:13:48+00:00",
+      "title": "TWLO Dec 2027 210.000 call (TWLO271217C00210000) Interactive Stock Chart - Yahoo Finance",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RZjUzYXNmZklSQ25jSFNwU2toU2VERW9yTndaSmI3MFkzTlFKQUMzbWFXYkxOSkdKQVVQTk1aY0xrTmd3amNpOV9LWU9MNG85RXdmU2dzQXFJemlneER4TE9TOGoxZjJTSFRXdlF3?oc=5",
+      "published": "2026-12-04T22:20:10+00:00",
       "sentiment": 0.0
      },
      {
-      "title": "Can Rising Adoption of AI Agents Boost Twilio's Messaging Business?",
-      "source": "Zacks Investment Research",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNY2xRM01sT1hGRi14VndxMkZYM0NEcTRhUkxOandLaE1jU1lBRUhIeEZxbmJMYUYxN3RZWUN6NGxOSFV4OEZsTWN6ZGcwQjZyRkxhc1ZIUkUtaHloUmI2VFNuT1ZsVUlRMmdGdjZxWmxxVl9DTkNXeDNyWG5nMjhfMlQxYU1NZmV6QkRQLWtPeWdwRUVBaEhDeGN3SXYwZURfdXVPcmxlNGdmUQ?oc=5",
-      "published": "2026-11-27T13:00:49+00:00",
-      "sentiment": 0.402
+      "title": "TWLO Apr 2027 145.000 put (TWLO270416P00145000) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvemVjMnNOVThGYkdGYkl2M3l5MzRBZFY2MjJjcVRuS2taamxPeFN2MmE4YXlRTm8zaDFfR3JveXFJdXJ2d25fX0tXa0pWSDMyeGtWbjFQdnhLajQ4QUdpYXAycGRfUQ?oc=5",
+      "published": "2026-12-04T17:00:03+00:00",
+      "sentiment": 0.0
      },
      {
-      "title": "Twilio: Solid Results, But AI Disruption And Valuation Risks Remain (NYSE:TWLO)",
-      "source": "Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQThHNHBVdU42WFJPeTRNazhucDZEejUxUlRYcS1FQjlneEc0SEtRWXFCOUU1dV9aTFM0RjdsanFUbTk4bEREdzZHM2wyeUpoVXo0VnQ3S0lzRTFQOWx0X29qOE9rNVdZVm5Hel9EV2F1SXNDa0V0Z2MtcDBLTFRXLXFtbVVWU0hGaURfbkgxVm1qUjBhQWNkV29iOWpoRm9qRHBvZjZ0R2ppS2ZpWHgyN0ZXUl9zZXpFWGROb3hOVkJZZzdVWW1r?oc=5",
-      "published": "2026-11-27T02:10:20+00:00",
-      "sentiment": -0.681
+      "title": "Beat-and-Raise Q2 Financial Results Drive Twilio\u2019s (TWLO) Outperformance",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQkhXX1E0bzJzNjNPTlFTT29KRkRRM2RpV3dBNUZQcXdZQ2JDS3ZUQkhuX3NGUlJ3VHdjbXZ0c0loeTdzRUl5Tmo4TWFLUm4wbUh1aVYxa29mb09pSG04bVZlTFhBOEtXR1gzT2lWX3Q5MEYyOEtLLVJxUkotSDN2WTgtWWMxSGgxTVRYc3FKa3pheHA4LXhCdE0tV2M?oc=5",
+      "published": "2026-12-04T16:08:55+00:00",
+      "sentiment": 0.0
      },
      {
-      "title": "Twilio (TWLO) Voice AI Update Leaves The Big Question Is It Already Priced In",
-      "source": "Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSVZ1SVRfcmw2MmVqMDV3OVp0VnlwVjNIc3Z3RThqNElFQzZXd093NVE4M2IxWWxHQkM5TW53Wm5uOUY4S3Z0WEgzS2FfclB5eExjYUpUZUNMNFlVbEFWa3FDQWFvcmdaSjZpTzd6SDkzaVdWOFg1R2xDVF96cmhKZ2NYQWhNb1d0NUdKTFNYOTRIeVFiWDRnR2FESGttS3BuVkR0aVpnVTBGek1JMFFuX3BiSmJObTMwLU4xRE1oUUo?oc=5",
-      "published": "2026-11-26T08:13:03+00:00",
+      "title": "TWLO Dec 2026 202.500 put (TWLO261204P00202500) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DUDdSbFFfbXMySzE1cHVYMzFCSG5hTEgzVVVwTDVmTzZQRXVGVDkxSFlDRzdRbl8ybzBoX0dHSzBjYWlFYzNaVVEzNTBWRllVVlBDN1J1U2FaOG9zZEFJWl9HNzFqZw?oc=5",
+      "published": "2026-12-04T10:42:26+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "TWLO Jan 2028 250.000 put (TWLO280121P00250000) Interactive Stock Chart - Yahoo Finance",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtX3NmeGNnaUdRSTlLeGp5SkowYlVLc0M1LWh6R1k4SmVhVlMzSk82VUJHZHNfYkZNeXg3M2VRMjRVbmZ1SDZTV2xpcm9RNjZqdEJ1MGRBTXRiYkF1UE11YWhwWVpIZHFDbDdKdzVR?oc=5",
+      "published": "2026-12-04T07:09:20+00:00",
       "sentiment": 0.0
      }
     ],
     "llm": null
    },
    "chart": [
-    227.54,
-    229.3,
-    227.26,
-    236.64,
-    225.99,
     212.54,
     204.69,
     207.09,
@@ -444,327 +220,327 @@
     184.43,
     180.61,
     180.79,
-    185.61
+    185.61,
+    187.48,
+    191.81,
+    194.1,
+    192.28,
+    188.73
    ]
   },
   {
-   "symbol": "OKTA",
-   "name": "Okta, Inc.",
+   "symbol": "PLTR",
+   "name": "Palantir Technologies",
    "sector": "Information Technology",
-   "price": 207.46,
-   "final_score": 0.8594,
-   "model_score": 0.9967,
-   "news_score": 0.1784,
-   "quality_score": 0.4891,
+   "price": 177.92,
+   "final_score": 0.8673,
+   "model_score": 0.939,
+   "news_score": 0.2589,
+   "quality_score": 0.7709,
    "forecast": {
     "3m": {
-     "q10": -0.2201,
-     "q50": 0.1564,
-     "q90": 0.6856,
-     "p_beat_nifty": 0.7072
+     "q10": -0.2282,
+     "q50": 0.0617,
+     "q90": 0.5015,
+     "p_beat_nifty": 0.6484
     },
     "4m": {
-     "q10": -0.1798,
-     "q50": 0.2635,
-     "q90": 0.8754,
-     "p_beat_nifty": 0.7333
+     "q10": -0.1648,
+     "q50": 0.1223,
+     "q90": 0.651,
+     "p_beat_nifty": 0.6243
     },
     "5m": {
-     "q10": -0.1891,
-     "q50": 0.3243,
-     "q90": 1.2128,
-     "p_beat_nifty": 0.7822
+     "q10": -0.204,
+     "q50": 0.1599,
+     "q90": 0.7595,
+     "p_beat_nifty": 0.6533
     }
    },
    "reasons": [
-    "Strong 6-month momentum (+68%, top 0% of universe)",
-    "Outperforming S&P 500 by +30% over 3 months",
+    "Strong 6-month momentum (+31%, top 12% of universe)",
+    "Outperforming S&P 500 by +8% over 3 months",
     "Price above rising 200-day average (uptrend, golden-cross alignment)",
-    "Volume 1.4x its 6-month average (accumulation)",
-    "RSI 56: momentum without being overbought"
+    "RSI 54: momentum without being overbought"
    ],
    "risk": {
-    "volatility_63d": 0.728,
-    "max_drawdown_6m": -0.1063,
-    "beta": 1.5212
+    "volatility_63d": 0.5359,
+    "max_drawdown_6m": -0.1489,
+    "beta": 1.9171
    },
    "fundamentals": {
-    "pe": 124.9759,
-    "pb": 5.2012,
-    "roe": 0.0431,
-    "debt_to_equity": 0.76,
-    "earnings_growth": 0.757,
-    "revenue_growth": 0.106,
-    "profit_margin": 0.0963,
-    "market_cap": 36268351488.0,
+    "pe": 119.4094,
+    "pb": 38.1721,
+    "roe": 0.4091,
+    "debt_to_equity": 1.986,
+    "earnings_growth": 1.444,
+    "revenue_growth": 0.959,
+    "profit_margin": 0.5034,
+    "market_cap": 428697812992.0,
     "yf_sector": "Technology"
    },
    "news": {
-    "n_articles": 34,
+    "n_articles": 38,
     "headlines": [
      {
-      "title": "Okta Drops 10% in a Month: Should Investors Buy the Stock on the Dip?",
-      "source": "The Globe and Mail",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRU1DQnF2M1d5RGJGZHVPTjdJU21SS1BVT2RlZFVJek4zdHc1aFFnVFluNFY4dWE3SG5LcktsSlQ3YnFwYVY5QUdWOE1sUEtrXzJlclVjSF9KUTFVdTFzb2tzaHhpdUxjYkFCRHpPUUdlS1NuQUNYV21wTWdteWxGX25XNnY0bGxmRkhreXlvazBMcmw5aVRONGlGQjBlaTU2QzliVm9vVHF5NFBnLXdJRGZxQnlMa3UxTUlkbmRxeFVxTzZ2MHdLQ0IwNjZXai04SmJyOVZBZXhmTWxkNnNueEI1elQtNWZ1?oc=5",
-      "published": "2026-11-28T03:25:03+00:00",
+      "title": "Cathie Wood-Led ARK Invest Sells PLTR, AMZN, SHOP, NET Stocks \u2014 But Loads Up On This Biotech Company Working On CRISPR Tech",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOV04xTEpWMnNGcFdzUW4yNTA0OV9SZHptNUsxa3hocVhES3BVb1g2cTk4ZzlZWDJ4Tm1vRnEzU0h3SHBWZjgxUDZHQng4cFRMaU9UeFNMZzMzdXhOM3FLQUxFTUhIeTB1c2xBTEFHNGZQZkdMYmpKWXNPU1FjeGRlWkdGblA0b2dUUndzeTRrNzY2dE9uR3c?oc=5",
+      "published": "2026-12-05T03:59:00+00:00",
       "sentiment": 0.0
      },
      {
-      "title": "AI Fighter Okta Leads 8 To IBD's Top Stock Screens",
-      "source": "Investor's Business Daily",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbFkwWGxwQmF5WVEzdzAyd2hzQ3NucVlwcmhBdTBReVJiMFQ2RERvZm8zQWdEWVRfSlVFekJjSmlNbnNwMGhVdS02RGUyazVDbUdsMWg2b21nTGI4QUswdG5ueVZpTTJCaGd4MUd2N1g4bldPUklCSm5kdjFaZFZKZHlLNGlZbUxlVUxaVGxB?oc=5",
-      "published": "2026-11-27T23:58:00+00:00",
-      "sentiment": 0.34
+      "title": "Is Palantir Technologies (PLTR) a Buy as Wall Street Analysts Look Optimistic?",
+      "source": "Yahoo Finance Singapore",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMEhoZ0VVY2NQUkxMR2NsSTZ0SlFYZFhxZXhuMzZJaFBLSTI3emdOOGNxTy1PRXExMVM3LVhRVWVUdVdmRmJEMC1WSjlPS3NqYU9WamtkX1QzSC1QblJ1bmx6bE1xRjlfLV9DUm81dkFaQTRad01HQmJiNUxqTG9NeWhNMVY2VHg1R3czZQ?oc=5",
+      "published": "2026-12-04T13:30:02+00:00",
+      "sentiment": 0.542
      },
      {
-      "title": "Okta Earnings Are Imminent; These Most Accurate Analysts Revise Forecasts Ahead Of Earnings Call",
-      "source": "Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPaFd3UW5ESVBGQjRRanM1a1ZzNllBYzZzeGphYzVBZVRpQURxZVg3eGRmRThlMlgyVkhWYlJmbEFZT182WEhtYVkybkNRNlhyTWhRZkp6QW9OZjE1MXJUMXZfLTVpdXJ6V0V2Nzg5SU5GSFMtTVBlR0VNVTFKOFRzRHVIYWdMUzQ2ZVJrVm9IWjlCd1BWeTBRZXc3a2RLSlFhd2I3UG5PdWJjeGtNY0QyZVhBN0w3NlFzekc5UTZkejI2Tl9GY01abzNoZlgxb2hSam9LWl9YU0wxVENVcEpQVHhhSUI3MHF2THVTNDhyejFVcS1GRmEzZWttZklfQTlFNEE?oc=5",
-      "published": "2026-11-27T12:10:07+00:00",
-      "sentiment": 0.0
-     },
-     {
-      "title": "Management Raised the Bar For Okta Stock; Does The Chart Agree?",
+      "title": "Can You Justify Buying Palantir Stock Today?",
       "source": "Trefis",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSDRWMXFJMUM0VzEyN0Jla0R0eXd6RzJJM3BSamZnMnItalVvVWJqdDNaNVQ2N1Q0SHJNN0lxM2wtX29lZzFjOHc0UUk3Y0NxQ0hsWWU4X1B4dlVsdUNYUDJiRXE2YzdCX0ZMblZCLUNiNU5qejBGcllMNlREY09OZ0JZLV9jMVFVWTc1QnFBSVlleU9GVlFGS2FqbG5iUFhlbU9GM1c1d3NrZFFJMTZ0ZVQ1UmphU3dMNmZ2SVVvTQ?oc=5",
-      "published": "2026-11-27T10:18:33+00:00",
-      "sentiment": 0.361
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcXVBUk15T2FvT1M2RTZKZzAwazZlbGFtWXMtV2NYYXJqUkNzczYwMVdVdFVuYWRrLUV0RUthaV9IX3l5am1SOEUtelI0SWFNMXdxWFJZOWc3eUxFYzRjNzY5cTg3WU81Uks2TENDZUFaaHFSMlpOdnp6RnZHeEZob21nY3ZUdzJScEpNZ2ptNUd1Zkk0dUtjWWs0M3BjY3V0ZEUxcUF1Y3dTZw?oc=5",
+      "published": "2026-12-04T10:06:42+00:00",
+      "sentiment": 0.0
      },
      {
-      "title": "Who Owns Okta Stock Ahead of Q3 Earnings on December 1?",
-      "source": "TipRanks",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa25PRllzMlptcFNCSUlzTUZmQXg5VXRzTGxYcTA3QUFOUWszUkowanNRTXdJX195OG9fS3RLajRYN3hWN2JubU5qbVJZTXdFNzhfekg4dXFDNzJ4M2NmT1dNYi1IazcyaUlWbEFyZ0ltNU9lZGFtNkEyd3RvM1ZTbWJFUVRXQUQ1SGJHWA?oc=5",
-      "published": "2026-11-26T19:36:10+00:00",
-      "sentiment": 0.0
+      "title": "Palantir Stock Advance Sets Up Profit Opportunity With A Bull Put Spread",
+      "source": "Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQjd0eGFnUFJqSjNWd2xhQmZaekx0OFh5LUNSc0RSVUdCZmZTOW5TM2ZGYnV2SzFUazVhQm1tQ2c1eUlPUV9qWFVqRUhIQUFubk5pN2phRzRNUG1rNHhfOHhFem9jV0JZVHNxY2c3M2p6aDVKak5SWW5VX19XTHNscDVYUmZkUjc5d0kybTFDaGo0ckJtRnlQaW9mTkZmUWNsaEx0aC1UMA?oc=5",
+      "published": "2026-12-03T17:26:00+00:00",
+      "sentiment": 0.586
+     },
+     {
+      "title": "Datadog vs. Palantir Technologies: Which Tech Stock Is a Better Buy for 2027?",
+      "source": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNVpnR3diY082SldJMXlZN3BfSGlMMVZmWWF3V3I4MmZUSFpkMFBIRnpXc1Z2WWJXSmNBSk84MnhwZ191TWdFbE9ld004eDRibHZ5c3MwOVZjMEgtNTRHLVRuUGprMzdhSFpLcXc3bERST0FONEJlcXFkcDdQV1pKZndpLU9uRTNMQ3VHdnZBZEhMcldMNjhzbHpZT3g5UQ?oc=5",
+      "published": "2026-12-02T20:20:00+00:00",
+      "sentiment": 0.625
      }
     ],
     "llm": null
    },
    "chart": [
-    139.79,
-    135.32,
-    124.65,
-    123.48,
-    118.72,
-    116.85,
-    119.96,
-    114.92,
-    117.5,
-    116.29,
-    118.12,
-    116.27,
-    113.03,
-    117.81,
-    115.94,
-    118.16,
-    118.58,
-    119.26,
-    124.28,
-    131.31,
-    136.45,
-    140.46,
-    141.42,
-    148.6,
-    148.47,
-    146.77,
-    148.84,
-    138.63,
-    139.53,
-    154.62,
-    150.86,
-    147.74,
-    149.35,
-    148.41,
-    141.71,
-    136.69,
-    136.1,
-    138.5,
-    137.43,
-    136.21,
-    136.91,
-    140.42,
-    141.93,
-    141.57,
-    147.82,
-    147.04,
-    143.51,
-    148.32,
-    150.77,
-    150.33,
-    147.3,
-    154.95,
-    147.43,
-    143.24,
-    143.92,
-    141.21,
-    134.16,
-    135.14,
-    130.97,
-    130.61,
-    134.42,
-    172.91,
-    166.23,
-    173.04,
-    166.43,
-    163.15,
-    170.42,
-    170.6,
-    167.6,
-    172.74,
-    171.11,
-    166.5,
-    186.45,
-    190.45,
-    188.12,
-    190.02,
-    182.37,
-    191.33,
-    196.62,
-    205.36,
-    206.64,
-    195.19,
-    202.18,
-    204.88,
-    209.11,
-    212.63,
-    211.49,
-    218.29,
-    218.67,
-    218.0,
-    220.21,
-    232.13,
-    227.08,
-    226.53,
-    211.91,
-    208.52,
-    187.26,
-    189.93,
-    194.02,
-    208.64,
-    201.33,
-    213.05,
-    220.01,
-    226.07,
-    222.66,
-    221.86,
-    208.24,
-    184.87,
-    189.68,
-    191.05,
-    171.16,
-    168.69,
-    177.57,
-    178.36,
-    182.25,
-    182.54,
-    182.87,
-    178.22,
-    174.54,
-    195.61,
-    206.85,
-    191.46,
-    206.28,
-    198.12,
-    201.77,
-    207.46
+    136.47,
+    132.07,
+    130.21,
+    131.08,
+    127.99,
+    134.71,
+    133.25,
+    130.63,
+    128.47,
+    119.5,
+    116.7,
+    113.5,
+    107.27,
+    112.93,
+    115.7,
+    116.67,
+    125.73,
+    129.3,
+    132.54,
+    134.37,
+    132.22,
+    129.04,
+    126.79,
+    130.04,
+    133.72,
+    133.76,
+    134.44,
+    132.38,
+    134.85,
+    132.66,
+    124.57,
+    123.37,
+    122.92,
+    131.53,
+    123.53,
+    123.0,
+    122.26,
+    123.06,
+    125.65,
+    162.66,
+    158.43,
+    155.92,
+    172.01,
+    175.23,
+    174.94,
+    171.04,
+    179.01,
+    174.04,
+    172.55,
+    171.54,
+    175.19,
+    173.96,
+    179.94,
+    175.89,
+    172.73,
+    177.5,
+    185.93,
+    186.29,
+    186.38,
+    179.92,
+    169.46,
+    182.53,
+    174.33,
+    170.3,
+    169.53,
+    165.86,
+    167.23,
+    173.31,
+    172.56,
+    174.34,
+    176.24,
+    177.64,
+    183.09,
+    184.99,
+    191.79,
+    192.59,
+    189.67,
+    187.48,
+    186.97,
+    187.05,
+    190.04,
+    188.75,
+    189.4,
+    192.07,
+    194.12,
+    198.78,
+    209.05,
+    209.0,
+    208.67,
+    200.97,
+    200.5,
+    186.03,
+    194.15,
+    192.6,
+    201.72,
+    196.19,
+    196.75,
+    198.84,
+    198.73,
+    196.81,
+    196.42,
+    184.11,
+    178.34,
+    175.4,
+    171.7,
+    154.99,
+    160.38,
+    169.2,
+    168.82,
+    172.4,
+    171.58,
+    167.99,
+    160.39,
+    156.56,
+    156.67,
+    153.68,
+    143.49,
+    159.36,
+    161.18,
+    163.59,
+    172.17,
+    168.39,
+    180.55,
+    183.84,
+    181.77,
+    177.92
    ]
   },
   {
    "symbol": "VLO",
    "name": "Valero Energy",
    "sector": "Energy",
-   "price": 329.39,
-   "final_score": 0.8582,
-   "model_score": 0.9272,
-   "news_score": 0.2767,
-   "quality_score": 0.756,
+   "price": 356.38,
+   "final_score": 0.806,
+   "model_score": 0.8531,
+   "news_score": 0.1756,
+   "quality_score": 0.8044,
    "forecast": {
     "3m": {
-     "q10": -0.1618,
-     "q50": 0.0397,
-     "q90": 0.3822,
-     "p_beat_nifty": 0.6031
+     "q10": -0.2046,
+     "q50": 0.0308,
+     "q90": 0.3167,
+     "p_beat_nifty": 0.5236
     },
     "4m": {
-     "q10": -0.1101,
-     "q50": 0.1291,
-     "q90": 0.4057,
-     "p_beat_nifty": 0.6365
+     "q10": -0.1362,
+     "q50": 0.103,
+     "q90": 0.305,
+     "p_beat_nifty": 0.6509
     },
     "5m": {
-     "q10": -0.1846,
-     "q50": 0.1517,
-     "q90": 0.473,
-     "p_beat_nifty": 0.5818
+     "q10": -0.1972,
+     "q50": 0.1013,
+     "q90": 0.3624,
+     "p_beat_nifty": 0.5516
     }
    },
    "reasons": [
-    "Strong 6-month momentum (+36%, top 8% of universe)",
-    "Price above rising 200-day average (uptrend, golden-cross alignment)"
+    "Strong 6-month momentum (+40%, top 6% of universe)",
+    "Price above rising 200-day average (uptrend, golden-cross alignment)",
+    "RSI 49: momentum without being overbought"
    ],
    "risk": {
-    "volatility_63d": 0.4405,
-    "max_drawdown_6m": -0.281,
-    "beta": -0.2162
+    "volatility_63d": 0.4483,
+    "max_drawdown_6m": -0.2221,
+    "beta": -0.1879
    },
    "fundamentals": {
-    "pe": 7.4912,
-    "pb": 3.2839,
+    "pe": 8.1051,
+    "pb": 3.5529,
     "roe": 0.4687,
     "debt_to_equity": 35.391,
     "earnings_growth": 5.768,
     "revenue_growth": 0.465,
     "profit_margin": 0.0883,
-    "market_cap": 91861745664.0,
+    "market_cap": 99388825600.0,
     "yf_sector": "Energy"
    },
    "news": {
-    "n_articles": 36,
+    "n_articles": 37,
     "headlines": [
      {
-      "title": "Valero Energy: Strong Profits, But The Cyclical Peak May Be Near",
-      "source": "Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLTNEQWVFZTRETFlDYU81ZHNMRC00MlJadGpEVDNxbjYwLVFMczZWUS05WmZvVnpPaHlieFlUYjI2U3Z5cWxKOUgydlR5clJIeFVtdEVfWXhFMTRHb0NGNUNqUk1rTWJsbmxoUTZndktNRVpHLVNhdkNRNTlxb09pYi1lVjVFM0NSOG5VMllVZUE3SjhGMW1jV3JqbnY3MnJuUHJQdUlB?oc=5",
-      "published": "2026-11-28T12:54:33+00:00",
-      "sentiment": 0.565
+      "title": "Valero Energy Corp (NYSE:VLO): Dividend Quality and Income Investor Appeal",
+      "source": "ChartMill",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPd3ZDQkNWUDUyVnpFNWxvdlFDSzdYR180XzhVYUhqLUNBVDdGUXF6VTd6N2RWaWFUc1ZBWWJxcDRhX3I2Y29PZ2pSSkJGajhWSmhaMUJvNlo3YlFHT1hXU1ZKQ3E3N2trclBla3F1ekMyRU5wdG1BdWVZVWxYUmx3OTFpU3ByMDV0bHpuY0FGaE9wNHJMUjlsOEVNV3dreU9KS1M0Qklmc0U3cGFGenBUYmswYzVPazRFMTYxSmR3?oc=5",
+      "published": "2026-12-05T10:50:56+00:00",
+      "sentiment": 0.477
      },
      {
-      "title": "Valero Energy Corporation $VLO Stock: Worldquant Millennium Advisors LLC Increases Position",
-      "source": "MarketBeat",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbW9kdlNzNnNibnFiMHJScmpLMEtzeHN1cFVoOWhMZ3dtTjlSaW8xdFRVeDRHdW5lV2xNRkxHMWpFZk9JWGF1ZG9zNG0xcWhfRWczRUFrOVBRUFRyY3JMNDk2TU1LemZWWF8yZk9DQUdhLVIzQXp3U2VBazhFckdOYlM3UmhjY21kYVE3aGhaQjk4R1V5bXNIZUVOaTh4QjBWMnU2QzFIdHpfMGg4bDBVNnJ2ZDhveHB3N2kxR2dLX2R4MHBTeER5aTFXR3kyQnpiZnZqYjdGZVJmRDYzaV9Ld0lUM0g?oc=5",
-      "published": "2026-11-28T12:23:45+00:00",
+      "title": "Valero Energy (VLO) Closes Houston Refinery Deal As Undervalued Narrative Holds",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONXNxVmhoanlLVFZyRmRFNWZIWDNMSDhmbUpjLUN0NWNSWXNiV0RwLURfcHhleS1QYWx6dHhIRk1XMERycExORHpsdzhMWkozY2UwcDY2UkgyNEREOWJ0RmdWeHpVcnh1ODRkY0h6YTJNajZKQURIYWtjdHlTLXB2RFF0U1pOTklLTGswaV9jZlp2UXM?oc=5",
+      "published": "2026-12-05T07:12:00+00:00",
       "sentiment": 0.273
      },
      {
-      "title": "Valero Energy (NYSE:VLO) Stock Dropped to Hold by Zacks Research",
-      "source": "MarketBeat",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTi1wVEVzUHBuMXo5aXN6dmtYMklMOFhYVmZBZmRrRTc1YWJSLUJyU09KYlpNSmpqbnU1a1p6ZFE2aDcwY1lBMDFXOFYxT3ZUV1pqRnkwY2V1Y0h3bTN6Yy1CNFBiTXJGUVJwX2RiX1Y5RnlmMWZrVENJaUxxY1UtaHVBT29QNHJpekJsOU9RdVZyZTNvX24xSGp5WUZCMElFR25QVy1vV1hQV1lMc1NRQzRwOFo0b3FpOG9KM3F3TEV1dw?oc=5",
-      "published": "2026-11-28T12:07:39+00:00",
+      "title": "Valero Energy Corporation (VLO) Options Chain - Yahoo Finance",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYzRsTm9BU0xRUlZUNWNoZVo2cmtBVXdYRHg0eEx1R2dUM1UxRDV3RWZXMEpFa21iZnBTTDROY2g4WUVTTGg3S2pxSHRDczVaVTVNeDJweElzT3lsYjluLWdqT2pvZDB6QVRwUUNkVktRRTdHYjNYWFpsS3VUSWE4NERkSQ?oc=5",
+      "published": "2026-12-05T06:59:52+00:00",
       "sentiment": 0.273
      },
      {
-      "title": "Valero Energy: The Juice Isn\u2019t Worth The Squeeze (NYSE:VLO)",
-      "source": "Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeGJiTzVyTXNMUC1vTV9NeUZOTGJ0QTFSYkNWQUdZQ2ZFQVh6SlNNT09qRXBGQmR4WWhBbGRZRFgzZmM4YnVKYUh0d0lXdk5YVWtQSlQ2N1RYZnFSU08xcWp5RF9fV3dqZkZsVGJZeUZQdllBdnhkYWxFTTlVTlQySjhrbFRjWnFpLUJnU29qSUhvdw?oc=5",
-      "published": "2026-11-27T18:32:20+00:00",
-      "sentiment": 0.459
+      "title": "VLO Dec 2026 317.500 call (VLO261218C00317500) stock price, news, quote and history",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kOVM2bTFLUlV2NV81dV9PakRIWUVVRGN1dFg1VlRxeWNVTVlzU0ViZlhGQXpfNE12cTF5X2x6RlZCZUNzODlndlpaNDc1djdtaGwzY3o3WmdIYkcwZlVzUmRFTlc?oc=5",
+      "published": "2026-12-04T23:36:55+00:00",
+      "sentiment": 0.0
      },
      {
-      "title": "Valero breaks losing streak, but 'hold rating', and $300 warning loom",
-      "source": "Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSU5SWXlGcHJXZ1NENEJEODlkNll3T0M2bmd2Z3Ywak55TTY0NXV5MTdYSjVVanZlbE81TUlIRUxHdHlqT0oxSEFDU0hPMEQ1TGtRaVNDYzNYYUxMcnJZYjVxRFd4WUh6eml6MkVfcUJ2RzdWSUdRc2ZyMHpoSXJRZ1FMQzYzSXU2cHNrNFVXcHZ5eW5vVjFYQmNrTWJxOUpvSnNDag?oc=5",
-      "published": "2026-11-27T17:37:09+00:00",
-      "sentiment": -0.751
+      "title": "VLO Dec 2026 315.000 call (VLO261204C00315000) Interactive Stock Chart - Yahoo Finance",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jSGZUVlFZWWZ6QXJJV2oyYzJ6SUptQllqZURWTVZ5ZFBYUjVWNFNDTWp6YV9RcmJvbFZMcDBIMHhsT0o1WTJlWXN6OGEtZHROYzlCNzItM1pVN1g1cXpORDRCQXZncHY0eDVfdA?oc=5",
+      "published": "2026-12-04T22:52:54+00:00",
+      "sentiment": 0.0
      }
     ],
     "llm": null
    },
    "chart": [
-    250.63,
-    256.33,
-    259.49,
-    256.91,
-    253.91,
     256.46,
     251.88,
     256.06,
@@ -885,539 +661,758 @@
     328.2,
     324.67,
     323.0,
-    329.39
+    329.39,
+    339.65,
+    351.43,
+    356.72,
+    356.86,
+    356.38
    ]
   },
   {
-   "symbol": "ILMN",
-   "name": "Illumina, Inc.",
-   "sector": "Health Care",
-   "price": 205.74,
-   "final_score": 0.8091,
-   "model_score": 0.9439,
-   "news_score": 0.0905,
-   "quality_score": 0.444,
+   "symbol": "GNRC",
+   "name": "Generac",
+   "sector": "Industrials",
+   "price": 227.56,
+   "final_score": 0.8045,
+   "model_score": 0.9363,
+   "news_score": 0.0551,
+   "quality_score": 0.4662,
    "forecast": {
     "3m": {
-     "q10": -0.2074,
-     "q50": 0.0787,
-     "q90": 0.4988,
-     "p_beat_nifty": 0.572
+     "q10": -0.2292,
+     "q50": 0.0403,
+     "q90": 0.4412,
+     "p_beat_nifty": 0.5443
     },
     "4m": {
-     "q10": -0.1891,
-     "q50": 0.1442,
-     "q90": 0.5349,
-     "p_beat_nifty": 0.5905
+     "q10": -0.1797,
+     "q50": 0.0859,
+     "q90": 0.4956,
+     "p_beat_nifty": 0.577
     },
     "5m": {
-     "q10": -0.1917,
-     "q50": 0.1929,
-     "q90": 0.7228,
-     "p_beat_nifty": 0.5871
+     "q10": -0.2181,
+     "q50": 0.1121,
+     "q90": 0.6556,
+     "p_beat_nifty": 0.621
     }
    },
    "reasons": [
-    "Strong 6-month momentum (+26%, top 16% of universe)",
-    "Price above rising 200-day average (uptrend, golden-cross alignment)"
+    "Outperforming S&P 500 by +27% over 3 months",
+    "RSI 61: momentum without being overbought"
    ],
    "risk": {
-    "volatility_63d": 0.6792,
-    "max_drawdown_6m": -0.2995,
-    "beta": 1.1383
+    "volatility_63d": 0.7116,
+    "max_drawdown_6m": -0.23,
+    "beta": 1.9349
    },
    "fundamentals": {
-    "pe": 35.4114,
-    "pb": 9.9435,
-    "roe": 0.3239,
-    "debt_to_equity": 73.545,
-    "earnings_growth": 0.459,
-    "revenue_growth": 0.042,
-    "profit_margin": 0.1972,
-    "market_cap": 31107889152.0,
-    "yf_sector": "Healthcare"
+    "pe": 44.8836,
+    "pb": 4.4565,
+    "roe": 0.1064,
+    "debt_to_equity": 47.187,
+    "earnings_growth": 0.634,
+    "revenue_growth": 0.162,
+    "profit_margin": 0.0652,
+    "market_cap": 13423533056.0,
+    "yf_sector": "Industrials"
    },
    "news": {
-    "n_articles": 17,
+    "n_articles": 37,
     "headlines": [
      {
-      "title": "Cathie Wood\u2019s ARK buys SPCX stock, trims SHOP and ILMN",
-      "source": "Investing.com",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNndnX1BKSGFpUUZHRlN4dHJ5OVBUdlpPU0hSWkx5Z25heTNpMkt1c1RkbFRhMkdNaVFqTHRiZ2hjWEVPdkNQeXlMdE9xam5GNUd0RlhiUk9OUHk0ZE96ZWQwZ2t6eFFXOGJ5aG9fd3ZBVGxLSF9tenJnLW83REpjR2gxVHRCNzAxVlBZazQ0OUZ5UkNGeFRQeFdwMGtQZVpwdmY5WkFBdEJLb2lMRWc?oc=5",
-      "published": "2026-11-28T01:19:36+00:00",
+      "title": "GNRC Dec 2026 207.500 call (GNRC261204C00207500) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1laUhaWk1za3VEMlJZN1BtVmU0TVNSUDlkZzRteFFhelNNVW51X3I4Rk9rQmIyRU9zQWxvamtuQUstSmNZdF9xMUw4VTdDbENaTC1wOXZ6YTR6TkxjUlhsZjdFMXFQdw?oc=5",
+      "published": "2026-12-04T23:36:42+00:00",
       "sentiment": 0.0
      },
      {
-      "title": "Illumina Inc. stock outperforms competitors on strong trading day",
+      "title": "Generac Holdings Inc. stock underperforms Friday when compared to competitors",
       "source": "MarketWatch",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSW5zamF6bW5LVUxXeDJuXy1lUTNxWGRJQ2dHWVg4ZmZkTEZXTmp5Ump3VGhqTlBfNXRTZFVab3JRMm4wZExKZkg4NTFac1RNUkttb05neFQ5akE4SHpaNHdwSjhpNGp3a240OHRvZUFWdllnSENheldQanVYbkZYbnRfaktQdXFXLVNnNkZOdGkwLTA4Z3NwRXNTZDB5TnBCOXBmby1BbUZRb0U5NDU2R09EMFlxQ254Um5YZ0MweEc3b2NtU2tTQmtmZDNfb0lfY01nb0hTUHpYdw?oc=5",
-      "published": "2026-11-27T21:59:00+00:00",
-      "sentiment": 0.511
-     },
-     {
-      "title": "Raised Guidance Might Change The Case For Investing In Illumina Stock (ILMN)",
-      "source": "Simply Wall St",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUGxrbVpaRmwtQW5vNGJWb2VYMUdPYVdFS3lvdUs2dmRZWkFyTmxUMzMtRmxnZVhON1BXT2swczFnbnpENDNnX3VjYmZUajRkdlRmOVYyMzRtdTRFRDV1RjNhQWlsSmpRblZRdExQYmFTSUY3ZDM5RzBaUlltb201eEZESTFVSWlVSm03UmVJOGZ4UjVvaV9PaDh4QkdEZnVjLS1Uc0tGbDZJYVl2MXlmTE9RY0VqdUFaa096YXdJRGtiamdJRmhKSW9zYkgyTTYybS1JV0RPVWdnQdIB3wFBVV95cUxPeXVqcllkQnh2TUdYOU14LWZaS1FTOC04clZYMlNYZTQ4S0RPekpIZ2ZLdTQ0QlI3Z2g5R1V5cGUtaGF5Yk1FZkxSaDNwenpaVEdNRVo3UGdJclcyajFORlZwS1RNRVh4QkdxdzdjNFEtLTVhdE9oNl8tbldIWHVybTRmSXdqTGVaaENabDdzZElCSWR0Q0lNM1REVGtSRHZSX2VFbTVqOXZlRlJpdUpfTV9kdy1MNXNabXpEZDhGYm83RkhIZFo1bnZnbDN4UXBKbFlQdExZNUtvY2xsallv?oc=5",
-      "published": "2026-11-27T08:14:07+00:00",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOOEZJbVFKdE1qX3g4S0FGNElSdng2Qmc1aXlyUVJhTU14TzMtdHd6cHRaWTJuNTBQelR2NUdfZy0zVXhYSGJfTkI1aUNZclRlanB3MzdjLXVSZEZUYXRINThiUW5LZHZGZVM1V1Nzdmh3Q3Brc1pRMlZhRmh0RjVtdGx6NXVOYVprbEZwWHBuZ2lQVXdZT2NFUjFfWjF4MjBpZWEwUVhrQ0VSc1VDVHJVYWpJTHh4dU1yTC1aZGN5aWNtRmJLN3lVWXU0VVZ1NWJzMjlDeFlfM2xZNGsyNXVrSzhISFAzTEtNSnc?oc=5",
+      "published": "2026-12-04T22:14:00+00:00",
       "sentiment": 0.0
      },
      {
-      "title": "Illumina Inc. stock underperforms Wednesday when compared to competitors",
-      "source": "MarketWatch",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOY1JSbmdxUkdEWE1haGJ5YUZSQmlJYm1veVMtdGgxc3JEZzdGQ0JVOGVycXhNVzgxYU1aVGFMNm1OQWl4TXRYYjh4OGNhZzZ6Uko5Z2gyN0hkYVptRTRCV0dvY0tkOTFmUHRiWjR1VG1haXNsME5BNzlxcHJLeXJIVGstTWJfanYyYkdLYVRfdmNwZFVtN3ZteVN6bUxRWHZtMWU1RWxPOXhyR3diU3pSdk05UmdrbzNyVmVzTW83N0h4cWEwdHl6cExCdw?oc=5",
-      "published": "2026-11-25T21:57:00+00:00",
+      "title": "GNRC Dec 2026 177.500 call (GNRC261204C00177500) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40ZUhDQWN1MVAzLWtYc0lyTEdnQ040eTY4a0NFaUVuRDI2MzlfN1dELTJGNW5GcjVyck1yTldMb3BQekdpdV9WdjNlREMzLXRLLVVwM0psSk1uMUlhQ1lZYTJQTFF2QQ?oc=5",
+      "published": "2026-12-04T20:54:54+00:00",
       "sentiment": 0.0
      },
      {
-      "title": "Illumina (ILMN) Rallied in Q3 as Clinical Momentum Outperforms Competitive Risks",
-      "source": "Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNGMtMXBWYVNaN2s3OFVkSXNJeUlpQW1Bd1FGN2lUMUcyWm5sZDBLRzVhUEptLVduOTBDUG51eEMwYjNjcUozZTJSZDZ1alNfQWxFQmp0VEV1U0ZuVldmenhGMG9scmlFbmZnRjNKajVCTC1keGpUamtDVFVud1NYWmJrTnpvSWR3b0tSUUNsTDU4M1ZINWVQQWhB?oc=5",
-      "published": "2026-11-24T16:26:30+00:00",
-      "sentiment": -0.103
+      "title": "GNRC Dec 2026 210.000 put (GNRC261204P00210000) Interactive Stock Chart - Yahoo Finance",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYUk9iUmRTSlBRajBtYi1WOU5fRm9VMkpoMzdDLVRKbkRNamZnd2RCUzBiZThYWnpsTThjdVZ4MW5YMGo0VUpaZ0dKckpWblYtbElKcVhkcFRQZ2FmbjFvei1FVllqVXAzNzE0c1RB?oc=5",
+      "published": "2026-12-04T19:08:42+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "GNRC Dec 2026 240.000 call (GNRC261204C00240000) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBsUGVId2M1ZFNnVTQxa2UtM0RaV1JhMVpHRXRtZXJPOWpNVWpFeFlLRVY0bzNPUnZzLWZmLTREMlpvX2twbHZYc0M2azFjdjA2Vko1ZlZCNElTamhqZXdDWTFhc2dfdw?oc=5",
+      "published": "2026-12-04T15:10:50+00:00",
+      "sentiment": 0.0
      }
     ],
     "llm": null
    },
    "chart": [
-    164.4,
-    162.55,
-    170.93,
-    168.06,
-    162.32,
-    158.04,
-    160.03,
-    162.47,
-    166.21,
-    160.97,
-    166.89,
-    164.28,
-    159.09,
-    161.93,
-    161.38,
-    164.93,
-    175.09,
-    177.65,
-    176.55,
-    181.1,
-    175.83,
-    183.89,
-    188.68,
-    194.33,
-    191.76,
-    187.81,
-    193.76,
-    190.2,
-    190.05,
-    191.2,
-    187.15,
-    190.25,
-    186.65,
-    184.68,
-    192.53,
-    190.87,
-    196.86,
-    194.09,
-    189.47,
-    192.98,
-    194.82,
-    205.09,
-    205.1,
-    198.16,
-    203.01,
-    199.87,
-    193.72,
-    187.96,
-    191.79,
-    192.84,
-    192.91,
-    192.64,
-    190.89,
-    193.14,
-    188.29,
-    205.0,
-    213.24,
-    219.4,
-    223.22,
-    224.99,
-    224.84,
-    227.69,
-    215.59,
-    213.63,
-    207.13,
-    213.25,
-    221.66,
-    218.22,
-    211.06,
-    205.0,
-    201.27,
-    206.45,
-    208.21,
-    222.29,
-    228.93,
-    245.18,
-    239.62,
-    238.82,
-    247.46,
-    255.38,
-    273.9,
-    270.0,
-    271.9,
-    272.0,
-    273.68,
-    265.72,
-    273.04,
-    293.69,
-    273.54,
-    267.76,
-    264.57,
-    278.17,
-    276.67,
-    271.18,
-    271.76,
-    267.93,
-    262.54,
-    262.66,
-    267.93,
-    282.86,
-    269.4,
-    269.42,
-    271.04,
-    279.47,
-    288.79,
-    290.06,
-    235.99,
+    265.89,
+    260.99,
+    239.11,
+    257.33,
+    262.36,
+    270.1,
+    265.66,
+    268.2,
+    279.15,
+    295.54,
+    274.54,
+    284.14,
+    295.16,
+    278.62,
+    283.81,
+    292.81,
+    270.22,
+    252.66,
+    257.81,
+    235.8,
+    236.61,
+    235.86,
+    233.94,
+    226.95,
+    225.12,
     226.58,
-    238.21,
-    226.54,
-    208.0,
-    213.13,
-    220.78,
+    215.38,
     214.91,
-    212.93,
-    209.55,
-    207.01,
-    198.0,
-    202.61,
-    210.01,
-    200.66,
-    192.82,
-    205.28,
-    204.52,
-    200.39,
-    205.74
+    213.25,
+    215.61,
+    213.42,
+    210.5,
+    202.01,
+    197.54,
+    195.6,
+    195.19,
+    191.91,
+    197.11,
+    201.21,
+    218.63,
+    217.41,
+    211.18,
+    212.22,
+    206.09,
+    215.86,
+    221.9,
+    216.66,
+    219.3,
+    221.25,
+    211.56,
+    210.81,
+    206.75,
+    205.98,
+    203.56,
+    201.78,
+    206.62,
+    197.29,
+    183.8,
+    185.38,
+    181.42,
+    180.76,
+    183.02,
+    187.35,
+    190.21,
+    186.48,
+    181.67,
+    186.99,
+    176.98,
+    175.03,
+    175.11,
+    207.23,
+    207.44,
+    204.96,
+    206.17,
+    199.42,
+    198.05,
+    208.14,
+    205.21,
+    212.22,
+    206.95,
+    207.91,
+    216.8,
+    215.2,
+    223.62,
+    221.34,
+    224.4,
+    224.94,
+    218.37,
+    214.29,
+    198.06,
+    198.4,
+    192.68,
+    193.31,
+    194.6,
+    203.14,
+    188.02,
+    186.92,
+    189.23,
+    193.71,
+    201.34,
+    203.36,
+    197.93,
+    202.04,
+    209.28,
+    189.32,
+    172.33,
+    176.78,
+    188.75,
+    181.78,
+    194.0,
+    192.88,
+    190.77,
+    185.62,
+    187.0,
+    205.45,
+    205.09,
+    193.22,
+    204.75,
+    198.36,
+    203.99,
+    219.17,
+    219.48,
+    230.54,
+    229.94,
+    234.77,
+    227.56
+   ]
+  },
+  {
+   "symbol": "MPC",
+   "name": "Marathon Petroleum",
+   "sector": "Energy",
+   "price": 376.21,
+   "final_score": 0.8017,
+   "model_score": 0.8706,
+   "news_score": 0.0806,
+   "quality_score": 0.7414,
+   "forecast": {
+    "3m": {
+     "q10": -0.2161,
+     "q50": 0.0312,
+     "q90": 0.3203,
+     "p_beat_nifty": 0.5395
+    },
+    "4m": {
+     "q10": -0.1262,
+     "q50": 0.0959,
+     "q90": 0.3404,
+     "p_beat_nifty": 0.6259
+    },
+    "5m": {
+     "q10": -0.1913,
+     "q50": 0.1134,
+     "q90": 0.3879,
+     "p_beat_nifty": 0.5543
+    }
+   },
+   "reasons": [
+    "Strong 6-month momentum (+44%, top 4% of universe)",
+    "Price above rising 200-day average (uptrend, golden-cross alignment)"
+   ],
+   "risk": {
+    "volatility_63d": 0.437,
+    "max_drawdown_6m": -0.222,
+    "beta": -0.1321
+   },
+   "fundamentals": {
+    "pe": 7.4541,
+    "pb": 4.4577,
+    "roe": 0.6046,
+    "debt_to_equity": 115.416,
+    "earnings_growth": 4.896,
+    "revenue_growth": 0.609,
+    "profit_margin": 0.0834,
+    "market_cap": 102435307520.0,
+    "yf_sector": "Energy"
+   },
+   "news": {
+    "n_articles": 40,
+    "headlines": [
+     {
+      "title": "MPC Dec 2026 540.000 put (MPC261218P00540000) interactive stock chart",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HRk9wYW1xVGdBVG85bElZUHFxdHU3dElEU0Zad0c1Vk5KZlRwZFhVemp0S3ZaSGV0c2xqOGVPa2xuYzZYMWtHUFpJbUgwMG8yRUtWTElwUG1DV2VXb3RBLVk5ZWFGZGNqTFFSSw?oc=5",
+      "published": "2026-12-04T20:20:04+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "MPC Jan 2029 240.000 put (MPC290119P00240000) Interactive Stock Chart - Yahoo Finance",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95N0Mzdi1hRTZuUGJ3d0xuOFBWUjFrUVNSRU5zVjVlUnBsQ2tHVWtyTTRweGotM3V0YXFueVphWjVqYXlJSjI1bGNTdVZxSmQ1bHVzTDNmVjZ1TmR4S0R6dUtQc3M2R0s4WmdGeA?oc=5",
+      "published": "2026-12-04T19:04:47+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Marathon Petroleum Corporation (MPC): Balancing Core Refining Dominance with Renewable Expansion",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTU9TUVdacXVyaEZkdjV0dnZKT3JESk9GME10TVpHVTd5VXZiX3FGSzVtMjBYOHl4YlU5V2duM2dDMnFEbklwRTB4bzRuMEVERFl5STJWblV1Qlo0TVJLR3lIMm52N3FhamJpRlFFZUVPc1BVeTFjQTZIQnlWa1NqVFN0TWJQX0xCWjQzZ0NHYjM1M2VqaDc4SThPR0hXQ3NNcWJJ?oc=5",
+      "published": "2026-12-04T15:46:26+00:00",
+      "sentiment": 0.459
+     },
+     {
+      "title": "MPC Jun 2028 580.000 put (MPC280616P00580000) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZSkVQVHYtT3pQaFJ4S010SVlZWHQ1V2s2R2NMVzh5a2tjU3V4bllYMnhKUVBjV09UeDNCTXhsQ2RURGk3SjNQMEZmTFdfWmtodl9rVWFrWnBTRkJKMjBPdWRHM3I?oc=5",
+      "published": "2026-12-04T12:38:31+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "MPC Oceanic Group AG (MPCG.DU) stock price, news, quote and history",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CRno0aENQT180bkhQV0lCR21zQTlkNG9uS29lZkk3X21oZzdFTkNuTEdkUlhZdy1maUdmRGExVXZCWnhlaWQyS052eHhWZ3R4alhQMnkzamZIcU1nUjVZdktXLWc?oc=5",
+      "published": "2026-12-04T03:07:20+00:00",
+      "sentiment": 0.0
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    264.71,
+    256.73,
+    261.83,
+    259.37,
+    262.13,
+    249.48,
+    249.09,
+    243.26,
+    241.57,
+    245.93,
+    247.15,
+    245.15,
+    252.16,
+    252.66,
+    257.79,
+    254.26,
+    263.41,
+    264.88,
+    267.51,
+    264.86,
+    279.14,
+    281.74,
+    282.18,
+    295.25,
+    301.73,
+    297.53,
+    304.17,
+    310.88,
+    313.57,
+    318.0,
+    314.08,
+    310.55,
+    307.54,
+    310.63,
+    304.37,
+    307.02,
+    312.35,
+    314.73,
+    305.34,
+    310.89,
+    296.11,
+    297.6,
+    296.56,
+    318.56,
+    334.57,
+    346.33,
+    354.41,
+    353.46,
+    356.21,
+    364.19,
+    359.75,
+    357.23,
+    359.72,
+    361.51,
+    353.89,
+    361.26,
+    362.53,
+    367.8,
+    372.28,
+    381.94,
+    385.92,
+    386.63,
+    387.82,
+    396.66,
+    398.33,
+    391.33,
+    394.83,
+    395.35,
+    409.7,
+    412.77,
+    420.79,
+    423.71,
+    401.26,
+    388.6,
+    387.3,
+    389.86,
+    392.43,
+    388.36,
+    390.94,
+    394.32,
+    418.98,
+    421.16,
+    432.26,
+    431.16,
+    441.03,
+    462.05,
+    453.76,
+    457.53,
+    475.65,
+    483.57,
+    475.59,
+    476.74,
+    472.37,
+    473.72,
+    466.68,
+    458.0,
+    455.95,
+    469.33,
+    434.77,
+    439.54,
+    431.31,
+    443.49,
+    429.19,
+    426.15,
+    391.59,
+    376.27,
+    371.7,
+    388.8,
+    388.47,
+    401.72,
+    411.7,
+    413.5,
+    401.07,
+    394.51,
+    373.86,
+    367.93,
+    367.19,
+    357.69,
+    355.16,
+    346.27,
+    359.8,
+    371.64,
+    379.86,
+    378.74,
+    375.78,
+    376.21
    ]
   }
  ],
  "watchlist": [
   {
-   "symbol": "TXN",
-   "name": "Texas Instruments",
-   "final_score": 0.8408,
-   "q50_5m": 0.1565,
+   "symbol": "NTAP",
+   "name": "NetApp",
+   "final_score": 0.8547,
+   "q50_5m": 0.1711,
    "red_flag": false
   },
   {
    "symbol": "DDOG",
    "name": "Datadog",
-   "final_score": 0.8334,
-   "q50_5m": 0.2652,
-   "red_flag": false
-  },
-  {
-   "symbol": "PLTR",
-   "name": "Palantir Technologies",
-   "final_score": 0.833,
-   "q50_5m": 0.1995,
-   "red_flag": false
-  },
-  {
-   "symbol": "NTAP",
-   "name": "NetApp",
-   "final_score": 0.8307,
-   "q50_5m": 0.1705,
-   "red_flag": false
-  },
-  {
-   "symbol": "CTSH",
-   "name": "Cognizant",
-   "final_score": 0.8231,
-   "q50_5m": 0.1617,
-   "red_flag": false
-  },
-  {
-   "symbol": "ZBRA",
-   "name": "Zebra Technologies",
-   "final_score": 0.8203,
-   "q50_5m": 0.1403,
+   "final_score": 0.8349,
+   "q50_5m": 0.1576,
    "red_flag": false
   },
   {
    "symbol": "CRWD",
    "name": "CrowdStrike",
-   "final_score": 0.8131,
-   "q50_5m": 0.2004,
+   "final_score": 0.8303,
+   "q50_5m": 0.1597,
    "red_flag": false
   },
   {
    "symbol": "ERIE",
    "name": "Erie Indemnity",
-   "final_score": 0.8068,
-   "q50_5m": 0.1079,
+   "final_score": 0.799,
+   "q50_5m": 0.0868,
    "red_flag": false
   },
   {
-   "symbol": "REGN",
-   "name": "Regeneron Pharmaceuticals",
-   "final_score": 0.8016,
-   "q50_5m": 0.081,
+   "symbol": "ILMN",
+   "name": "Illumina, Inc.",
+   "final_score": 0.7971,
+   "q50_5m": 0.1462,
    "red_flag": false
   },
   {
-   "symbol": "IT",
-   "name": "Gartner",
-   "final_score": 0.7988,
-   "q50_5m": 0.1257,
+   "symbol": "ZBRA",
+   "name": "Zebra Technologies",
+   "final_score": 0.7958,
+   "q50_5m": 0.0923,
    "red_flag": false
   },
   {
    "symbol": "CRL",
    "name": "Charles River Laboratories",
-   "final_score": 0.7942,
-   "q50_5m": 0.1532,
+   "final_score": 0.7915,
+   "q50_5m": 0.1055,
+   "red_flag": false
+  },
+  {
+   "symbol": "WSM",
+   "name": "Williams-Sonoma, Inc.",
+   "final_score": 0.7906,
+   "q50_5m": 0.1,
+   "red_flag": false
+  },
+  {
+   "symbol": "CTSH",
+   "name": "Cognizant",
+   "final_score": 0.7811,
+   "q50_5m": 0.1198,
+   "red_flag": false
+  },
+  {
+   "symbol": "FOX",
+   "name": "Fox Corporation (Class B)",
+   "final_score": 0.777,
+   "q50_5m": 0.0695,
+   "red_flag": false
+  },
+  {
+   "symbol": "DVA",
+   "name": "DaVita",
+   "final_score": 0.7692,
+   "q50_5m": 0.0697,
+   "red_flag": false
+  },
+  {
+   "symbol": "RVTY",
+   "name": "Revvity",
+   "final_score": 0.768,
+   "q50_5m": 0.0825,
    "red_flag": false
   },
   {
    "symbol": "SWK",
    "name": "Stanley Black & Decker",
-   "final_score": 0.7937,
-   "q50_5m": 0.1206,
+   "final_score": 0.7505,
+   "q50_5m": 0.0759,
    "red_flag": false
   },
   {
-   "symbol": "CSGP",
-   "name": "CoStar Group",
-   "final_score": 0.7873,
-   "q50_5m": 0.1387,
+   "symbol": "EL",
+   "name": "Est\u00e9e Lauder Companies (The)",
+   "final_score": 0.75,
+   "q50_5m": 0.1218,
    "red_flag": false
   },
   {
-   "symbol": "FTNT",
-   "name": "Fortinet",
-   "final_score": 0.7863,
-   "q50_5m": 0.1539,
-   "red_flag": false
-  },
-  {
-   "symbol": "GNRC",
-   "name": "Generac",
-   "final_score": 0.7674,
-   "q50_5m": 0.1004,
+   "symbol": "TSLA",
+   "name": "Tesla, Inc.",
+   "final_score": 0.7497,
+   "q50_5m": 0.0843,
    "red_flag": false
   }
  ],
  "backtest": {
   "horizon": "5m",
-  "period_start": "2021-07-07",
-  "period_end": "2026-06-30",
+  "period_start": "2021-07-14",
+  "period_end": "2026-07-08",
   "n_weeks": 251,
-  "avg_pick_return": 0.2038387530769501,
-  "avg_pick_excess": 0.15525316264182804,
-  "avg_universe_return": 0.05660351269250409,
-  "avg_benchmark_return": 0.048585590435122034,
-  "pick_hit_rate": 0.6334661354581673,
-  "pick_beat_benchmark_rate": 0.5721115537848607,
-  "weeks_top5_beat_benchmark": 0.7171314741035857,
-  "mean_ic": 0.025857429444717295,
-  "ic_t_stat": 0.6028481264295994,
-  "q10_q90_coverage": 0.7954097066947258,
-  "chained_cagr_picks": 0.4086020463642155,
-  "chained_cagr_benchmark": 0.11682897926810343,
+  "avg_pick_return": 0.2146739316240623,
+  "avg_pick_excess": 0.16635200746452275,
+  "avg_universe_return": 0.05698056081238243,
+  "avg_benchmark_return": 0.04832192415953954,
+  "pick_hit_rate": 0.6119521912350597,
+  "pick_beat_benchmark_rate": 0.5673306772908365,
+  "weeks_top5_beat_benchmark": 0.7131474103585658,
+  "mean_ic": 0.026802714561295675,
+  "ic_t_stat": 0.6136039177710849,
+  "q10_q90_coverage": 0.7978867426118541,
+  "chained_cagr_picks": 0.4897326251240737,
+  "chained_cagr_benchmark": 0.11382894042539471,
   "decile_excess": {
-   "0": 0.0008872266481735438,
-   "1": 0.0007539932738317483,
-   "2": -0.003050854625300073,
-   "3": -0.0030325702872895078,
-   "4": 0.0010318121967440193,
-   "5": 0.004106951207477583,
-   "6": -0.0028540960733644026,
-   "7": 0.007124307040663982,
-   "8": 0.02143637324695573,
-   "9": 0.05318550486358873
+   "0": 0.004219041877072734,
+   "1": -0.0021470504191611985,
+   "2": -0.0006490943874493244,
+   "3": -0.0033402419802696245,
+   "4": 0.0019537661940736664,
+   "5": 0.0013482065571468137,
+   "6": 0.003634204911495643,
+   "7": 0.006239703947536126,
+   "8": 0.018176844846427943,
+   "9": 0.05651717913130104
   },
   "verdict_stats": {
    "strong_hold": {
-    "avg_return": 0.09793347144358219,
-    "avg_excess": 0.04330853067933606,
-    "share_positive": 0.6253031037827352,
-    "share": 0.13560436669735632
+    "avg_return": 0.09712800955503854,
+    "avg_excess": 0.043076495474380826,
+    "share_positive": 0.622753046205815,
+    "share": 0.13684992570579496
    },
    "hold": {
-    "avg_return": 0.05295135803687999,
-    "avg_excess": 0.005726088868277849,
-    "share_positive": 0.5884384347868382,
-    "share": 0.3380162435880573
+    "avg_return": 0.05384925859903469,
+    "avg_excess": 0.006929280021566852,
+    "share_positive": 0.5925438275668691,
+    "share": 0.3385586924219911
    },
    "review": {
-    "avg_return": 0.04841300918706418,
-    "avg_excess": -0.0011442779434035462,
-    "share_positive": 0.5863707395362588,
-    "share": 0.3892706826252795
+    "avg_return": 0.048598535307144246,
+    "avg_excess": -0.0017891132058432914,
+    "share_positive": 0.584862140401085,
+    "share": 0.38651972923889716
    },
    "exit": {
-    "avg_return": 0.049664041761733745,
-    "avg_excess": 0.004594974848561163,
-    "share_positive": 0.5756340308171953,
-    "share": 0.13710870708930686
+    "avg_return": 0.05002079795466102,
+    "avg_excess": 0.007821802622711854,
+    "share_positive": 0.5759296903025231,
+    "share": 0.13807165263331683
    }
   },
   "trend_check": {
    "top5": {
     "downtrend": {
-     "n": 437,
-     "avg_excess": -0.0238232903731798,
-     "avg_return": -0.004976859861366361,
-     "share_positive": 0.4851258581235698,
-     "p10_return": -0.34439455742732367
+     "n": 428,
+     "avg_excess": -0.02299000065718535,
+     "avg_return": -0.0041424862966226534,
+     "share_positive": 0.4929906542056075,
+     "p10_return": -0.3442156763041653
     },
     "no_downtrend": {
-     "n": 818,
-     "avg_excess": 0.18913511355838974,
-     "avg_return": 0.2536082503095092,
-     "share_positive": 0.6295843520782396,
-     "p10_return": -0.25355471196620555
+     "n": 827,
+     "avg_excess": 0.20887763327487277,
+     "avg_return": 0.27245354460969895,
+     "share_positive": 0.6130592503022975,
+     "p10_return": -0.2635639590974086
     }
    },
    "high_score": {
     "downtrend": {
-     "n": 8147,
-     "avg_excess": 0.0017774094712159154,
-     "avg_return": 0.04548347167989242,
-     "share_positive": 0.5765312384926967,
-     "p10_return": -0.21402149243916974
+     "n": 8079,
+     "avg_excess": 0.0018928144751321379,
+     "avg_return": 0.04517202685570366,
+     "share_positive": 0.582126500804555,
+     "p10_return": -0.21458537718934748
     },
     "no_downtrend": {
-     "n": 23437,
-     "avg_excess": 0.041462101999557036,
-     "avg_return": 0.09107925726599163,
-     "share_positive": 0.6141997695950847,
-     "p10_return": -0.17513123052608226
+     "n": 23435,
+     "avg_excess": 0.04111239937482026,
+     "avg_return": 0.0892085625681815,
+     "share_positive": 0.6089182846170258,
+     "p10_return": -0.17657346956400716
     }
    }
   },
   "weekly": [
    {
-    "date": "2021-07-07",
-    "pick_ret": 0.0234,
-    "bench_ret": 0.0414
-   },
-   {
     "date": "2021-07-14",
-    "pick_ret": 0.241,
+    "pick_ret": 0.2396,
     "bench_ret": 0.0772
    },
    {
     "date": "2021-07-21",
-    "pick_ret": 0.0238,
+    "pick_ret": 0.098,
     "bench_ret": 0.0601
    },
    {
     "date": "2021-07-28",
-    "pick_ret": 0.2815,
+    "pick_ret": 0.238,
     "bench_ret": 0.0887
    },
    {
     "date": "2021-08-04",
-    "pick_ret": 0.0462,
+    "pick_ret": 0.1879,
     "bench_ret": 0.0895
    },
    {
     "date": "2021-08-11",
-    "pick_ret": 0.0899,
+    "pick_ret": 0.0321,
     "bench_ret": 0.0513
    },
    {
     "date": "2021-08-18",
-    "pick_ret": 0.4183,
+    "pick_ret": 0.2889,
     "bench_ret": 0.0402
    },
    {
     "date": "2021-08-25",
-    "pick_ret": 0.2296,
+    "pick_ret": 0.1694,
     "bench_ret": -0.0311
    },
    {
     "date": "2021-09-01",
-    "pick_ret": 0.2188,
+    "pick_ret": 0.2079,
     "bench_ret": 0.005
    },
    {
     "date": "2021-09-09",
-    "pick_ret": 0.2015,
+    "pick_ret": 0.1286,
     "bench_ret": 0.0063
    },
    {
     "date": "2021-09-16",
-    "pick_ret": 0.2202,
+    "pick_ret": 0.0905,
     "bench_ret": -0.0006
    },
    {
     "date": "2021-09-23",
-    "pick_ret": 0.0614,
+    "pick_ret": 0.2637,
     "bench_ret": -0.0502
    },
    {
     "date": "2021-09-30",
-    "pick_ret": 0.2576,
+    "pick_ret": 0.2473,
     "bench_ret": 0.0183
    },
    {
     "date": "2021-10-07",
-    "pick_ret": -0.1712,
+    "pick_ret": 0.1077,
     "bench_ret": -0.0277
    },
    {
     "date": "2021-10-14",
-    "pick_ret": -0.0111,
+    "pick_ret": -0.0603,
     "bench_ret": -0.0181
    },
    {
     "date": "2021-10-21",
-    "pick_ret": -0.0945,
+    "pick_ret": 0.02,
     "bench_ret": -0.0206
    },
    {
     "date": "2021-10-28",
-    "pick_ret": -0.0193,
+    "pick_ret": -0.0369,
     "bench_ret": 0.0013
    },
    {
     "date": "2021-11-04",
-    "pick_ret": -0.1328,
+    "pick_ret": -0.1316,
     "bench_ret": -0.0425
    },
    {
     "date": "2021-11-11",
-    "pick_ret": -0.042,
+    "pick_ret": -0.09,
     "bench_ret": -0.0436
    },
    {
     "date": "2021-11-18",
-    "pick_ret": -0.0942,
+    "pick_ret": -0.2079,
     "bench_ret": -0.0661
    },
    {
     "date": "2021-11-26",
-    "pick_ret": -0.0696,
+    "pick_ret": -0.1746,
     "bench_ret": -0.0668
    },
    {
     "date": "2021-12-03",
-    "pick_ret": -0.1583,
+    "pick_ret": -0.2334,
     "bench_ret": -0.0863
    },
    {
     "date": "2021-12-10",
-    "pick_ret": -0.2845,
+    "pick_ret": -0.258,
     "bench_ret": -0.1659
    },
    {
@@ -1427,107 +1422,107 @@
    },
    {
     "date": "2021-12-27",
-    "pick_ret": -0.1826,
+    "pick_ret": -0.2028,
     "bench_ret": -0.1531
    },
    {
     "date": "2022-01-03",
-    "pick_ret": -0.2065,
+    "pick_ret": -0.2491,
     "bench_ret": -0.1434
    },
    {
     "date": "2022-01-10",
-    "pick_ret": -0.2111,
+    "pick_ret": -0.2375,
     "bench_ret": -0.1647
    },
    {
     "date": "2022-01-18",
-    "pick_ret": -0.1841,
+    "pick_ret": -0.1573,
     "bench_ret": -0.1971
    },
    {
     "date": "2022-01-25",
-    "pick_ret": -0.1222,
+    "pick_ret": -0.1125,
     "bench_ret": -0.1048
    },
    {
     "date": "2022-02-01",
-    "pick_ret": -0.1829,
+    "pick_ret": -0.1268,
     "bench_ret": -0.1573
    },
    {
     "date": "2022-02-08",
-    "pick_ret": -0.0477,
+    "pick_ret": -0.0351,
     "bench_ret": -0.1554
    },
    {
     "date": "2022-02-15",
-    "pick_ret": -0.0626,
+    "pick_ret": -0.0546,
     "bench_ret": -0.1195
    },
    {
     "date": "2022-02-23",
-    "pick_ret": -0.1177,
+    "pick_ret": -0.2355,
     "bench_ret": -0.0721
    },
    {
     "date": "2022-03-02",
-    "pick_ret": -0.0,
+    "pick_ret": 0.0206,
     "bench_ret": -0.0673
    },
    {
     "date": "2022-03-09",
-    "pick_ret": -0.1325,
+    "pick_ret": -0.1015,
     "bench_ret": -0.0363
    },
    {
     "date": "2022-03-16",
-    "pick_ret": 0.0621,
+    "pick_ret": 0.0042,
     "bench_ret": -0.0121
    },
    {
     "date": "2022-03-23",
-    "pick_ret": 0.1107,
+    "pick_ret": 0.1033,
     "bench_ret": -0.0735
    },
    {
     "date": "2022-03-30",
-    "pick_ret": 0.0632,
+    "pick_ret": 0.0691,
     "bench_ret": -0.1339
    },
    {
     "date": "2022-04-06",
-    "pick_ret": 0.0373,
+    "pick_ret": 0.0435,
     "bench_ret": -0.1119
    },
    {
     "date": "2022-04-13",
-    "pick_ret": -0.023,
+    "pick_ret": -0.1318,
     "bench_ret": -0.1126
    },
    {
     "date": "2022-04-21",
-    "pick_ret": -0.1524,
+    "pick_ret": -0.0964,
     "bench_ret": -0.1374
    },
    {
     "date": "2022-04-28",
-    "pick_ret": -0.0956,
+    "pick_ret": -0.0751,
     "bench_ret": -0.1326
    },
    {
     "date": "2022-05-05",
-    "pick_ret": -0.0104,
+    "pick_ret": 0.0417,
     "bench_ret": -0.0877
    },
    {
     "date": "2022-05-12",
-    "pick_ret": 0.0822,
+    "pick_ret": 0.1112,
     "bench_ret": -0.0898
    },
    {
     "date": "2022-05-19",
-    "pick_ret": 0.0782,
+    "pick_ret": -0.0614,
     "bench_ret": -0.0527
    },
    {
@@ -1537,22 +1532,22 @@
    },
    {
     "date": "2022-06-03",
-    "pick_ret": -0.03,
+    "pick_ret": -0.0519,
     "bench_ret": -0.0849
    },
    {
     "date": "2022-06-10",
-    "pick_ret": 0.1,
+    "pick_ret": 0.1134,
     "bench_ret": -0.039
    },
    {
     "date": "2022-06-17",
-    "pick_ret": 0.3302,
+    "pick_ret": 0.258,
     "bench_ret": 0.0773
    },
    {
     "date": "2022-06-27",
-    "pick_ret": 0.3179,
+    "pick_ret": 0.2948,
     "bench_ret": 0.0326
    },
    {
@@ -1567,22 +1562,22 @@
    },
    {
     "date": "2022-07-19",
-    "pick_ret": 0.1784,
+    "pick_ret": 0.2157,
     "bench_ret": -0.0104
    },
    {
     "date": "2022-07-26",
-    "pick_ret": 0.1656,
+    "pick_ret": 0.1223,
     "bench_ret": -0.0252
    },
    {
     "date": "2022-08-02",
-    "pick_ret": 0.0728,
+    "pick_ret": 0.0528,
     "bench_ret": -0.0615
    },
    {
     "date": "2022-08-09",
-    "pick_ret": 0.2457,
+    "pick_ret": 0.2135,
     "bench_ret": -0.0559
    },
    {
@@ -1592,37 +1587,37 @@
    },
    {
     "date": "2022-08-23",
-    "pick_ret": 0.1207,
+    "pick_ret": 0.2462,
     "bench_ret": -0.0271
    },
    {
     "date": "2022-08-30",
-    "pick_ret": 0.0489,
+    "pick_ret": 0.1725,
     "bench_ret": 0.0227
    },
    {
     "date": "2022-09-07",
-    "pick_ret": 0.2621,
+    "pick_ret": 0.2332,
     "bench_ret": 0.0463
    },
    {
     "date": "2022-09-14",
-    "pick_ret": 0.21,
+    "pick_ret": 0.1745,
     "bench_ret": 0.0482
    },
    {
     "date": "2022-09-21",
-    "pick_ret": 0.233,
+    "pick_ret": 0.3214,
     "bench_ret": 0.0531
    },
    {
     "date": "2022-09-28",
-    "pick_ret": 0.4399,
+    "pick_ret": 0.2768,
     "bench_ret": 0.0625
    },
    {
     "date": "2022-10-05",
-    "pick_ret": 0.3443,
+    "pick_ret": 0.2502,
     "bench_ret": 0.0552
    },
    {
@@ -1632,42 +1627,42 @@
    },
    {
     "date": "2022-10-19",
-    "pick_ret": 0.3881,
+    "pick_ret": 0.5265,
     "bench_ret": 0.0654
    },
    {
     "date": "2022-10-26",
-    "pick_ret": 0.1483,
+    "pick_ret": 0.1531,
     "bench_ret": 0.0515
    },
    {
     "date": "2022-11-02",
-    "pick_ret": 0.172,
+    "pick_ret": 0.0733,
     "bench_ret": 0.088
    },
    {
     "date": "2022-11-09",
-    "pick_ret": 0.2657,
+    "pick_ret": 0.1245,
     "bench_ret": 0.1061
    },
    {
     "date": "2022-11-16",
-    "pick_ret": 0.0582,
+    "pick_ret": 0.0733,
     "bench_ret": 0.0432
    },
    {
     "date": "2022-11-23",
-    "pick_ret": 0.0151,
+    "pick_ret": 0.0281,
     "bench_ret": 0.0268
    },
    {
     "date": "2022-12-01",
-    "pick_ret": -0.0041,
+    "pick_ret": 0.0984,
     "bench_ret": -0.0038
    },
    {
     "date": "2022-12-08",
-    "pick_ret": 0.1686,
+    "pick_ret": 0.0986,
     "bench_ret": 0.0422
    },
    {
@@ -1682,7 +1677,7 @@
    },
    {
     "date": "2022-12-30",
-    "pick_ret": 0.5516,
+    "pick_ret": 0.4879,
     "bench_ret": 0.1153
    },
    {
@@ -1692,47 +1687,47 @@
    },
    {
     "date": "2023-01-17",
-    "pick_ret": 0.6978,
+    "pick_ret": 0.5764,
     "bench_ret": 0.1049
    },
    {
     "date": "2023-01-24",
-    "pick_ret": 0.4144,
+    "pick_ret": 0.5176,
     "bench_ret": 0.0776
    },
    {
     "date": "2023-01-31",
-    "pick_ret": 0.6135,
+    "pick_ret": 0.7371,
     "bench_ret": 0.093
    },
    {
     "date": "2023-02-07",
-    "pick_ret": 0.2081,
+    "pick_ret": 0.1967,
     "bench_ret": 0.0661
    },
    {
     "date": "2023-02-14",
-    "pick_ret": 0.3467,
+    "pick_ret": 0.314,
     "bench_ret": 0.1013
    },
    {
     "date": "2023-02-22",
-    "pick_ret": 0.2238,
+    "pick_ret": 0.3136,
     "bench_ret": 0.1444
    },
    {
     "date": "2023-03-01",
-    "pick_ret": 0.666,
+    "pick_ret": 0.6884,
     "bench_ret": 0.1583
    },
    {
     "date": "2023-03-08",
-    "pick_ret": 0.4906,
+    "pick_ret": 0.3155,
     "bench_ret": 0.1271
    },
    {
     "date": "2023-03-15",
-    "pick_ret": 0.3871,
+    "pick_ret": 0.7723,
     "bench_ret": 0.1403
    },
    {
@@ -1742,7 +1737,7 @@
    },
    {
     "date": "2023-03-29",
-    "pick_ret": 0.3821,
+    "pick_ret": 0.7763,
     "bench_ret": 0.1166
    },
    {
@@ -1757,32 +1752,32 @@
    },
    {
     "date": "2023-04-20",
-    "pick_ret": 0.6058,
+    "pick_ret": 0.5207,
     "bench_ret": 0.066
    },
    {
     "date": "2023-04-27",
-    "pick_ret": 0.6032,
+    "pick_ret": 0.3789,
     "bench_ret": 0.0337
    },
    {
     "date": "2023-05-04",
-    "pick_ret": 0.3511,
+    "pick_ret": 0.3047,
     "bench_ret": 0.0499
    },
    {
     "date": "2023-05-11",
-    "pick_ret": 0.177,
+    "pick_ret": 0.5823,
     "bench_ret": 0.0596
    },
    {
     "date": "2023-05-18",
-    "pick_ret": 0.032,
+    "pick_ret": 0.1774,
     "bench_ret": 0.0278
    },
    {
     "date": "2023-05-25",
-    "pick_ret": 0.0967,
+    "pick_ret": 0.1114,
     "bench_ret": 0.0085
    },
    {
@@ -1797,12 +1792,12 @@
    },
    {
     "date": "2023-06-16",
-    "pick_ret": 0.068,
+    "pick_ret": 0.0243,
     "bench_ret": 0.0212
    },
    {
     "date": "2023-06-26",
-    "pick_ret": 0.2434,
+    "pick_ret": 0.0559,
     "bench_ret": 0.0526
    },
    {
@@ -1817,7 +1812,7 @@
    },
    {
     "date": "2023-07-18",
-    "pick_ret": 0.1523,
+    "pick_ret": -0.0198,
     "bench_ret": 0.0361
    },
    {
@@ -1837,247 +1832,247 @@
    },
    {
     "date": "2023-08-15",
-    "pick_ret": 0.0042,
+    "pick_ret": 0.0376,
     "bench_ret": 0.0739
    },
    {
     "date": "2023-08-22",
-    "pick_ret": 0.0576,
+    "pick_ret": 0.1159,
     "bench_ret": 0.1087
    },
    {
     "date": "2023-08-29",
-    "pick_ret": 0.4998,
+    "pick_ret": 0.4534,
     "bench_ret": 0.095
    },
    {
     "date": "2023-09-06",
-    "pick_ret": 0.1224,
+    "pick_ret": 0.495,
     "bench_ret": 0.1095
    },
    {
     "date": "2023-09-13",
-    "pick_ret": 0.633,
+    "pick_ret": 0.555,
     "bench_ret": 0.1087
    },
    {
     "date": "2023-09-20",
-    "pick_ret": 0.194,
+    "pick_ret": 0.1528,
     "bench_ret": 0.1317
    },
    {
     "date": "2023-09-27",
-    "pick_ret": 0.2712,
+    "pick_ret": 0.266,
     "bench_ret": 0.186
    },
    {
     "date": "2023-10-04",
-    "pick_ret": 0.2614,
+    "pick_ret": 0.2755,
     "bench_ret": 0.1972
    },
    {
     "date": "2023-10-11",
-    "pick_ret": 0.2271,
+    "pick_ret": 0.2505,
     "bench_ret": 0.1801
    },
    {
     "date": "2023-10-18",
-    "pick_ret": 0.2569,
+    "pick_ret": 0.1852,
     "bench_ret": 0.2109
    },
    {
     "date": "2023-10-25",
-    "pick_ret": 0.2246,
+    "pick_ret": 0.4411,
     "bench_ret": 0.2536
    },
    {
     "date": "2023-11-01",
-    "pick_ret": 0.3883,
+    "pick_ret": 0.1557,
     "bench_ret": 0.2146
    },
    {
     "date": "2023-11-08",
-    "pick_ret": 0.0074,
+    "pick_ret": 0.0539,
     "bench_ret": 0.1862
    },
    {
     "date": "2023-11-15",
-    "pick_ret": 0.0488,
+    "pick_ret": 0.0413,
     "bench_ret": 0.1129
    },
    {
     "date": "2023-11-22",
-    "pick_ret": 0.1489,
+    "pick_ret": 0.4837,
     "bench_ret": 0.1079
    },
    {
     "date": "2023-11-30",
-    "pick_ret": 0.3602,
+    "pick_ret": 0.3338,
     "bench_ret": 0.1087
    },
    {
     "date": "2023-12-07",
-    "pick_ret": 0.3371,
+    "pick_ret": 0.3611,
     "bench_ret": 0.1371
    },
    {
     "date": "2023-12-14",
-    "pick_ret": 0.2686,
+    "pick_ret": 0.2216,
     "bench_ret": 0.1224
    },
    {
     "date": "2023-12-21",
-    "pick_ret": 0.2087,
+    "pick_ret": 0.0291,
     "bench_ret": 0.1098
    },
    {
     "date": "2023-12-29",
-    "pick_ret": 0.1979,
+    "pick_ret": 0.1126,
     "bench_ret": 0.1064
    },
    {
     "date": "2024-01-08",
-    "pick_ret": 0.1815,
+    "pick_ret": 0.0755,
     "bench_ret": 0.1225
    },
    {
     "date": "2024-01-16",
-    "pick_ret": 0.2046,
+    "pick_ret": 0.1949,
     "bench_ret": 0.1397
    },
    {
     "date": "2024-01-23",
-    "pick_ret": 0.1939,
+    "pick_ret": 0.173,
     "bench_ret": 0.1199
    },
    {
     "date": "2024-01-30",
-    "pick_ret": 0.194,
+    "pick_ret": 0.1777,
     "bench_ret": 0.1117
    },
    {
     "date": "2024-02-06",
-    "pick_ret": 0.1767,
+    "pick_ret": -0.0067,
     "bench_ret": 0.1257
    },
    {
     "date": "2024-02-13",
-    "pick_ret": 0.5125,
+    "pick_ret": 0.4882,
     "bench_ret": 0.1442
    },
    {
     "date": "2024-02-21",
-    "pick_ret": 0.2587,
+    "pick_ret": 0.475,
     "bench_ret": 0.1152
    },
    {
     "date": "2024-02-28",
-    "pick_ret": 0.2537,
+    "pick_ret": 0.2467,
     "bench_ret": 0.0723
    },
    {
     "date": "2024-03-06",
-    "pick_ret": 0.0197,
+    "pick_ret": -0.0549,
     "bench_ret": 0.0265
    },
    {
     "date": "2024-03-13",
-    "pick_ret": 0.0986,
+    "pick_ret": 0.0168,
     "bench_ret": 0.0521
    },
    {
     "date": "2024-03-20",
-    "pick_ret": -0.0815,
+    "pick_ret": 0.039,
     "bench_ret": 0.0713
    },
    {
     "date": "2024-03-27",
-    "pick_ret": -0.1225,
+    "pick_ret": -0.0884,
     "bench_ret": 0.0719
    },
    {
     "date": "2024-04-04",
-    "pick_ret": -0.23,
+    "pick_ret": -0.1254,
     "bench_ret": 0.0724
    },
    {
     "date": "2024-04-11",
-    "pick_ret": -0.0527,
+    "pick_ret": 0.0188,
     "bench_ret": 0.0683
    },
    {
     "date": "2024-04-18",
-    "pick_ret": 0.033,
+    "pick_ret": 0.0313,
     "bench_ret": 0.1212
    },
    {
     "date": "2024-04-25",
-    "pick_ret": 0.1,
+    "pick_ret": 0.1912,
     "bench_ret": 0.1335
    },
    {
     "date": "2024-05-02",
-    "pick_ret": 0.1069,
+    "pick_ret": 0.1587,
     "bench_ret": 0.1274
    },
    {
     "date": "2024-05-09",
-    "pick_ret": 0.2591,
+    "pick_ret": 0.1531,
     "bench_ret": 0.1108
    },
    {
     "date": "2024-05-16",
-    "pick_ret": 0.0965,
+    "pick_ret": 0.1821,
     "bench_ret": 0.103
    },
    {
     "date": "2024-05-23",
-    "pick_ret": 0.1782,
+    "pick_ret": 0.2091,
     "bench_ret": 0.1005
    },
    {
     "date": "2024-05-31",
-    "pick_ret": 0.167,
+    "pick_ret": 0.0726,
     "bench_ret": 0.1016
    },
    {
     "date": "2024-06-07",
-    "pick_ret": 0.1698,
+    "pick_ret": 0.1168,
     "bench_ret": 0.1089
    },
    {
     "date": "2024-06-14",
-    "pick_ret": 0.2274,
+    "pick_ret": 0.2762,
     "bench_ret": 0.102
    },
    {
     "date": "2024-06-24",
-    "pick_ret": 0.16,
+    "pick_ret": 0.0705,
     "bench_ret": 0.0861
    },
    {
     "date": "2024-07-01",
-    "pick_ret": 0.272,
+    "pick_ret": 0.1015,
     "bench_ret": 0.0956
    },
    {
     "date": "2024-07-09",
-    "pick_ret": 0.1639,
+    "pick_ret": 0.1484,
     "bench_ret": 0.0893
    },
    {
     "date": "2024-07-16",
-    "pick_ret": 0.0784,
+    "pick_ret": 0.1533,
     "bench_ret": 0.0678
    },
    {
     "date": "2024-07-23",
-    "pick_ret": 0.1284,
+    "pick_ret": 0.1696,
     "bench_ret": 0.056
    },
    {
     "date": "2024-07-30",
-    "pick_ret": 0.4571,
+    "pick_ret": 1.0755,
     "bench_ret": 0.0983
    },
    {
@@ -2087,157 +2082,157 @@
    },
    {
     "date": "2024-08-13",
-    "pick_ret": 0.4995,
+    "pick_ret": -0.0647,
     "bench_ret": 0.0752
    },
    {
     "date": "2024-08-20",
-    "pick_ret": -0.0118,
+    "pick_ret": 0.0534,
     "bench_ret": 0.0874
    },
    {
     "date": "2024-08-27",
-    "pick_ret": 0.2821,
+    "pick_ret": 0.3443,
     "bench_ret": 0.0735
    },
    {
     "date": "2024-09-04",
-    "pick_ret": 0.3818,
+    "pick_ret": 0.6831,
     "bench_ret": 0.0981
    },
    {
     "date": "2024-09-11",
-    "pick_ret": -0.0682,
+    "pick_ret": 0.1514,
     "bench_ret": 0.0896
    },
    {
     "date": "2024-09-18",
-    "pick_ret": 0.0067,
+    "pick_ret": -0.0031,
     "bench_ret": 0.0889
    },
    {
     "date": "2024-09-25",
-    "pick_ret": -0.0036,
+    "pick_ret": -0.021,
     "bench_ret": 0.0243
    },
    {
     "date": "2024-10-02",
-    "pick_ret": 0.0026,
+    "pick_ret": 0.0002,
     "bench_ret": 0.0051
    },
    {
     "date": "2024-10-09",
-    "pick_ret": 0.0505,
+    "pick_ret": -0.0666,
     "bench_ret": -0.0467
    },
    {
     "date": "2024-10-16",
-    "pick_ret": -0.0784,
+    "pick_ret": 0.0246,
     "bench_ret": -0.0307
    },
    {
     "date": "2024-10-23",
-    "pick_ret": 0.0726,
+    "pick_ret": 0.028,
     "bench_ret": -0.018
    },
    {
     "date": "2024-10-30",
-    "pick_ret": 0.1122,
+    "pick_ret": 0.1245,
     "bench_ret": -0.0718
    },
    {
     "date": "2024-11-06",
-    "pick_ret": 0.0137,
+    "pick_ret": 0.0005,
     "bench_ret": -0.1115
    },
    {
     "date": "2024-11-13",
-    "pick_ret": 0.0081,
+    "pick_ret": -0.0044,
     "bench_ret": -0.1174
    },
    {
     "date": "2024-11-20",
-    "pick_ret": 0.0636,
+    "pick_ret": -0.0503,
     "bench_ret": -0.0662
    },
    {
     "date": "2024-11-27",
-    "pick_ret": -0.062,
+    "pick_ret": -0.0532,
     "bench_ret": -0.052
    },
    {
     "date": "2024-12-05",
-    "pick_ret": -0.0478,
+    "pick_ret": -0.0364,
     "bench_ret": -0.0683
    },
    {
     "date": "2024-12-12",
-    "pick_ret": -0.0156,
+    "pick_ret": -0.0227,
     "bench_ret": -0.0153
    },
    {
     "date": "2024-12-19",
-    "pick_ret": 0.0583,
+    "pick_ret": 0.1562,
     "bench_ret": -0.011
    },
    {
     "date": "2024-12-27",
-    "pick_ret": -0.029,
+    "pick_ret": 0.0102,
     "bench_ret": -0.0058
    },
    {
     "date": "2025-01-06",
-    "pick_ret": 0.03,
+    "pick_ret": 0.0344,
     "bench_ret": 0.0051
    },
    {
     "date": "2025-01-14",
-    "pick_ret": 0.0822,
+    "pick_ret": 0.135,
     "bench_ret": 0.0326
    },
    {
     "date": "2025-01-22",
-    "pick_ret": 0.0578,
+    "pick_ret": 0.0401,
     "bench_ret": 0.001
    },
    {
     "date": "2025-01-29",
-    "pick_ret": 0.0648,
+    "pick_ret": 0.0309,
     "bench_ret": 0.0263
    },
    {
     "date": "2025-02-05",
-    "pick_ret": 0.2584,
+    "pick_ret": 0.2094,
     "bench_ret": 0.0333
    },
    {
     "date": "2025-02-12",
-    "pick_ret": 0.2102,
+    "pick_ret": 0.26,
     "bench_ret": 0.035
    },
    {
     "date": "2025-02-20",
-    "pick_ret": 0.2057,
+    "pick_ret": 0.2292,
     "bench_ret": 0.0395
    },
    {
     "date": "2025-02-27",
-    "pick_ret": 0.34,
+    "pick_ret": 0.5186,
     "bench_ret": 0.0855
    },
    {
     "date": "2025-03-06",
-    "pick_ret": 0.3975,
+    "pick_ret": 0.2044,
     "bench_ret": 0.1057
    },
    {
     "date": "2025-03-13",
-    "pick_ret": 0.1841,
+    "pick_ret": 0.198,
     "bench_ret": 0.1712
    },
    {
     "date": "2025-03-20",
-    "pick_ret": 0.1287,
+    "pick_ret": 0.0307,
     "bench_ret": 0.1294
    },
    {
@@ -2247,7 +2242,7 @@
    },
    {
     "date": "2025-04-03",
-    "pick_ret": 0.5629,
+    "pick_ret": 0.6445,
     "bench_ret": 0.2049
    },
    {
@@ -2262,7 +2257,7 @@
    },
    {
     "date": "2025-04-25",
-    "pick_ret": 0.5452,
+    "pick_ret": 0.5371,
     "bench_ret": 0.1954
    },
    {
@@ -2272,32 +2267,32 @@
    },
    {
     "date": "2025-05-09",
-    "pick_ret": 0.7899,
+    "pick_ret": 1.2656,
     "bench_ret": 0.19
    },
    {
     "date": "2025-05-16",
-    "pick_ret": 0.9401,
+    "pick_ret": 0.8087,
     "bench_ret": 0.1126
    },
    {
     "date": "2025-05-23",
-    "pick_ret": 0.7767,
+    "pick_ret": 0.8314,
     "bench_ret": 0.1612
    },
    {
     "date": "2025-06-02",
-    "pick_ret": 1.3411,
+    "pick_ret": 0.1045,
     "bench_ret": 0.1493
    },
    {
     "date": "2025-06-09",
-    "pick_ret": 0.0841,
+    "pick_ret": 1.2577,
     "bench_ret": 0.119
    },
    {
     "date": "2025-06-16",
-    "pick_ret": 0.1372,
+    "pick_ret": 0.7703,
     "bench_ret": 0.1168
    },
    {
@@ -2307,22 +2302,22 @@
    },
    {
     "date": "2025-07-01",
-    "pick_ret": 1.2844,
+    "pick_ret": 0.9232,
     "bench_ret": 0.105
    },
    {
     "date": "2025-07-09",
-    "pick_ret": 0.8826,
+    "pick_ret": 0.4447,
     "bench_ret": 0.0969
    },
    {
     "date": "2025-07-16",
-    "pick_ret": 0.3315,
+    "pick_ret": 0.3743,
     "bench_ret": 0.09
    },
    {
     "date": "2025-07-23",
-    "pick_ret": 0.5586,
+    "pick_ret": 0.5179,
     "bench_ret": 0.0748
    },
    {
@@ -2332,12 +2327,12 @@
    },
    {
     "date": "2025-08-06",
-    "pick_ret": 0.089,
+    "pick_ret": 0.1048,
     "bench_ret": 0.0945
    },
    {
     "date": "2025-08-13",
-    "pick_ret": 0.4487,
+    "pick_ret": 0.2035,
     "bench_ret": 0.0769
    },
    {
@@ -2347,27 +2342,27 @@
    },
    {
     "date": "2025-08-27",
-    "pick_ret": 0.0044,
+    "pick_ret": 0.0132,
     "bench_ret": 0.0766
    },
    {
     "date": "2025-09-04",
-    "pick_ret": 0.0784,
+    "pick_ret": -0.0052,
     "bench_ret": 0.0585
    },
    {
     "date": "2025-09-11",
-    "pick_ret": -0.1756,
+    "pick_ret": -0.2278,
     "bench_ret": 0.0537
    },
    {
     "date": "2025-09-18",
-    "pick_ret": -0.2726,
+    "pick_ret": -0.1702,
     "bench_ret": 0.0347
    },
    {
     "date": "2025-09-25",
-    "pick_ret": -0.2149,
+    "pick_ret": -0.1014,
     "bench_ret": 0.046
    },
    {
@@ -2377,7 +2372,7 @@
    },
    {
     "date": "2025-10-09",
-    "pick_ret": -0.1703,
+    "pick_ret": -0.1831,
     "bench_ret": -0.0093
    },
    {
@@ -2387,22 +2382,22 @@
    },
    {
     "date": "2025-10-23",
-    "pick_ret": -0.2005,
+    "pick_ret": -0.2713,
     "bench_ret": -0.0388
    },
    {
     "date": "2025-10-30",
-    "pick_ret": 0.8376,
+    "pick_ret": -0.1146,
     "bench_ret": -0.0351
    },
    {
     "date": "2025-11-06",
-    "pick_ret": 0.5496,
+    "pick_ret": 0.9168,
     "bench_ret": 0.0144
    },
    {
     "date": "2025-11-13",
-    "pick_ret": -0.03,
+    "pick_ret": 0.2304,
     "bench_ret": 0.0577
    },
    {
@@ -2412,47 +2407,47 @@
    },
    {
     "date": "2025-11-28",
-    "pick_ret": 0.2849,
+    "pick_ret": 0.8473,
     "bench_ret": 0.0556
    },
    {
     "date": "2025-12-05",
-    "pick_ret": 0.34,
+    "pick_ret": 0.7934,
     "bench_ret": 0.0769
    },
    {
     "date": "2025-12-12",
-    "pick_ret": 0.4058,
+    "pick_ret": 1.0129,
     "bench_ret": 0.0851
    },
    {
     "date": "2025-12-19",
-    "pick_ret": 0.6449,
+    "pick_ret": 0.7283,
     "bench_ret": 0.0935
    },
    {
     "date": "2025-12-29",
-    "pick_ret": 1.2583,
+    "pick_ret": 1.3696,
     "bench_ret": 0.1005
    },
    {
     "date": "2026-01-06",
-    "pick_ret": 0.5668,
+    "pick_ret": 0.9189,
     "bench_ret": 0.0664
    },
    {
     "date": "2026-01-13",
-    "pick_ret": 0.1479,
+    "pick_ret": 0.7378,
     "bench_ret": 0.0848
    },
    {
     "date": "2026-01-21",
-    "pick_ret": 0.6817,
+    "pick_ret": 1.0383,
     "bench_ret": 0.0712
    },
    {
     "date": "2026-01-28",
-    "pick_ret": 0.9624,
+    "pick_ret": 0.4435,
     "bench_ret": 0.0747
    },
    {
@@ -2462,22 +2457,22 @@
    },
    {
     "date": "2026-02-11",
-    "pick_ret": 0.4788,
+    "pick_ret": 0.4683,
     "bench_ret": 0.0909
    },
    {
     "date": "2026-02-19",
-    "pick_ret": 0.2881,
+    "pick_ret": 0.292,
     "bench_ret": 0.0928
    },
    {
     "date": "2026-02-26",
-    "pick_ret": 0.2301,
+    "pick_ret": 0.0934,
     "bench_ret": 0.059
    },
    {
     "date": "2026-03-05",
-    "pick_ret": 0.5274,
+    "pick_ret": 0.5264,
     "bench_ret": 0.1307
    },
    {
@@ -2487,78 +2482,83 @@
    },
    {
     "date": "2026-03-19",
-    "pick_ret": 0.3106,
+    "pick_ret": 0.2377,
     "bench_ret": 0.1667
    },
    {
     "date": "2026-03-26",
-    "pick_ret": 0.3905,
+    "pick_ret": 0.29,
     "bench_ret": 0.185
    },
    {
     "date": "2026-04-02",
-    "pick_ret": 0.3554,
+    "pick_ret": 0.2901,
     "bench_ret": 0.1647
    },
    {
     "date": "2026-04-10",
-    "pick_ret": -0.0557,
+    "pick_ret": -0.0837,
     "bench_ret": 0.1137
    },
    {
     "date": "2026-04-17",
-    "pick_ret": -0.0414,
+    "pick_ret": -0.0731,
     "bench_ret": 0.0718
    },
    {
     "date": "2026-04-24",
-    "pick_ret": -0.1242,
+    "pick_ret": -0.0997,
     "bench_ret": 0.0752
    },
    {
     "date": "2026-05-01",
-    "pick_ret": -0.1248,
+    "pick_ret": -0.1066,
     "bench_ret": 0.0603
    },
    {
     "date": "2026-05-08",
-    "pick_ret": -0.072,
+    "pick_ret": -0.0196,
     "bench_ret": 0.0495
    },
    {
     "date": "2026-05-15",
-    "pick_ret": -0.1456,
+    "pick_ret": -0.0242,
     "bench_ret": 0.0453
    },
    {
     "date": "2026-05-22",
-    "pick_ret": -0.114,
+    "pick_ret": 0.0182,
     "bench_ret": 0.0254
    },
    {
     "date": "2026-06-01",
-    "pick_ret": 0.0777,
+    "pick_ret": 0.0414,
     "bench_ret": 0.0158
    },
    {
     "date": "2026-06-08",
-    "pick_ret": 0.0221,
+    "pick_ret": -0.2059,
     "bench_ret": -0.007
    },
    {
     "date": "2026-06-15",
-    "pick_ret": 0.0024,
+    "pick_ret": -0.3808,
     "bench_ret": 0.005
    },
    {
     "date": "2026-06-23",
-    "pick_ret": -0.232,
+    "pick_ret": -0.1927,
     "bench_ret": -0.0257
    },
    {
     "date": "2026-06-30",
-    "pick_ret": -0.4364,
+    "pick_ret": -0.4071,
     "bench_ret": -0.0269
+   },
+   {
+    "date": "2026-07-08",
+    "pick_ret": 0.2679,
+    "bench_ret": -0.0248
    }
   ]
  },
@@ -2567,10 +2567,10 @@
    "week": "2026-11-18",
    "symbol": "MU",
    "entry": 705.27,
-   "latest": 646.95,
-   "return": -0.0827,
+   "latest": 727.08,
+   "return": 0.0309,
    "nifty_return": -0.0036,
-   "days_held": 6,
+   "days_held": 11,
    "complete": false,
    "predicted_q50": 0.307
   },
@@ -2578,10 +2578,10 @@
    "week": "2026-11-18",
    "symbol": "FIX",
    "entry": 1140.59,
-   "latest": 1128.64,
-   "return": -0.0105,
+   "latest": 1183.17,
+   "return": 0.0373,
    "nifty_return": -0.0036,
-   "days_held": 6,
+   "days_held": 11,
    "complete": false,
    "predicted_q50": 0.184
   },
@@ -2589,10 +2589,10 @@
    "week": "2026-11-18",
    "symbol": "ANET",
    "entry": 193.94,
-   "latest": 174.73,
-   "return": -0.0991,
+   "latest": 196.05,
+   "return": 0.0109,
    "nifty_return": -0.0036,
-   "days_held": 6,
+   "days_held": 11,
    "complete": false,
    "predicted_q50": 0.1781
   },
@@ -2600,10 +2600,10 @@
    "week": "2026-11-18",
    "symbol": "GEV",
    "entry": 772.22,
-   "latest": 735.31,
-   "return": -0.0478,
+   "latest": 785.17,
+   "return": 0.0168,
    "nifty_return": -0.0036,
-   "days_held": 6,
+   "days_held": 11,
    "complete": false,
    "predicted_q50": 0.1385
   },
@@ -2611,10 +2611,10 @@
    "week": "2026-11-18",
    "symbol": "CRL",
    "entry": 333.25,
-   "latest": 337.39,
-   "return": 0.0124,
+   "latest": 363.49,
+   "return": 0.0907,
    "nifty_return": -0.0036,
-   "days_held": 6,
+   "days_held": 11,
    "complete": false,
    "predicted_q50": 0.1508
   },
@@ -2622,10 +2622,10 @@
    "week": "2026-11-20",
    "symbol": "MU",
    "entry": 594.51,
-   "latest": 646.95,
-   "return": 0.0882,
+   "latest": 727.08,
+   "return": 0.223,
    "nifty_return": 0.056,
-   "days_held": 4,
+   "days_held": 9,
    "complete": false,
    "predicted_q50": 0.3341
   },
@@ -2633,10 +2633,10 @@
    "week": "2026-11-20",
    "symbol": "NTAP",
    "entry": 157.65,
-   "latest": 172.67,
-   "return": 0.0953,
+   "latest": 172.42,
+   "return": 0.0937,
    "nifty_return": 0.056,
-   "days_held": 4,
+   "days_held": 9,
    "complete": false,
    "predicted_q50": 0.2167
   },
@@ -2644,10 +2644,10 @@
    "week": "2026-11-20",
    "symbol": "FIX",
    "entry": 1042.47,
-   "latest": 1128.64,
-   "return": 0.0827,
+   "latest": 1183.17,
+   "return": 0.135,
    "nifty_return": 0.056,
-   "days_held": 4,
+   "days_held": 9,
    "complete": false,
    "predicted_q50": 0.1328
   },
@@ -2655,10 +2655,10 @@
    "week": "2026-11-20",
    "symbol": "CRL",
    "entry": 314.32,
-   "latest": 337.39,
-   "return": 0.0734,
+   "latest": 363.49,
+   "return": 0.1564,
    "nifty_return": 0.056,
-   "days_held": 4,
+   "days_held": 9,
    "complete": false,
    "predicted_q50": 0.1873
   },
@@ -2666,10 +2666,10 @@
    "week": "2026-11-20",
    "symbol": "ILMN",
    "entry": 192.82,
-   "latest": 205.74,
-   "return": 0.067,
+   "latest": 210.75,
+   "return": 0.093,
    "nifty_return": 0.056,
-   "days_held": 4,
+   "days_held": 9,
    "complete": false,
    "predicted_q50": 0.1791
   },
@@ -2677,10 +2677,10 @@
    "week": "2026-11-27",
    "symbol": "MPC",
    "entry": 359.8,
-   "latest": 359.8,
-   "return": 0.0,
-   "nifty_return": 0.0,
-   "days_held": 0,
+   "latest": 376.21,
+   "return": 0.0456,
+   "nifty_return": -0.0001,
+   "days_held": 5,
    "complete": false,
    "predicted_q50": 0.1894
   },
@@ -2688,10 +2688,10 @@
    "week": "2026-11-27",
    "symbol": "TWLO",
    "entry": 185.61,
-   "latest": 185.61,
-   "return": 0.0,
-   "nifty_return": 0.0,
-   "days_held": 0,
+   "latest": 188.73,
+   "return": 0.0168,
+   "nifty_return": -0.0001,
+   "days_held": 5,
    "complete": false,
    "predicted_q50": 0.2643
   },
@@ -2699,10 +2699,10 @@
    "week": "2026-11-27",
    "symbol": "OKTA",
    "entry": 207.46,
-   "latest": 207.46,
-   "return": 0.0,
-   "nifty_return": 0.0,
-   "days_held": 0,
+   "latest": 228.41,
+   "return": 0.101,
+   "nifty_return": -0.0001,
+   "days_held": 5,
    "complete": false,
    "predicted_q50": 0.3243
   },
@@ -2710,10 +2710,10 @@
    "week": "2026-11-27",
    "symbol": "VLO",
    "entry": 329.39,
-   "latest": 329.39,
-   "return": 0.0,
-   "nifty_return": 0.0,
-   "days_held": 0,
+   "latest": 356.38,
+   "return": 0.0819,
+   "nifty_return": -0.0001,
+   "days_held": 5,
    "complete": false,
    "predicted_q50": 0.1517
   },
@@ -2721,12 +2721,67 @@
    "week": "2026-11-27",
    "symbol": "ILMN",
    "entry": 205.74,
-   "latest": 205.74,
+   "latest": 210.75,
+   "return": 0.0244,
+   "nifty_return": -0.0001,
+   "days_held": 5,
+   "complete": false,
+   "predicted_q50": 0.1929
+  },
+  {
+   "week": "2026-12-04",
+   "symbol": "TWLO",
+   "entry": 188.73,
+   "latest": 188.73,
    "return": 0.0,
    "nifty_return": 0.0,
    "days_held": 0,
    "complete": false,
-   "predicted_q50": 0.1929
+   "predicted_q50": 0.1781
+  },
+  {
+   "week": "2026-12-04",
+   "symbol": "PLTR",
+   "entry": 177.92,
+   "latest": 177.92,
+   "return": 0.0,
+   "nifty_return": 0.0,
+   "days_held": 0,
+   "complete": false,
+   "predicted_q50": 0.1599
+  },
+  {
+   "week": "2026-12-04",
+   "symbol": "VLO",
+   "entry": 356.38,
+   "latest": 356.38,
+   "return": 0.0,
+   "nifty_return": 0.0,
+   "days_held": 0,
+   "complete": false,
+   "predicted_q50": 0.1013
+  },
+  {
+   "week": "2026-12-04",
+   "symbol": "GNRC",
+   "entry": 227.56,
+   "latest": 227.56,
+   "return": 0.0,
+   "nifty_return": 0.0,
+   "days_held": 0,
+   "complete": false,
+   "predicted_q50": 0.1121
+  },
+  {
+   "week": "2026-12-04",
+   "symbol": "MPC",
+   "entry": 376.21,
+   "latest": 376.21,
+   "return": 0.0,
+   "nifty_return": 0.0,
+   "days_held": 0,
+   "complete": false,
+   "predicted_q50": 0.1134
   }
  ]
 }

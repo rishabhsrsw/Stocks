@@ -1,0 +1,472 @@
+{
+ "market": "US",
+ "generated_at": "2026-12-01T11:23:09+00:00",
+ "as_of": "2026-11-30",
+ "horizon_days": 10,
+ "eligible_size": 472,
+ "picks": [
+  {
+   "symbol": "ES",
+   "name": "Eversource Energy",
+   "sector": "Utilities",
+   "price": 72.3,
+   "final_score": 0.8905,
+   "model_score": 0.9626,
+   "news_score": 0.2044,
+   "forecast": {
+    "2w": {
+     "q10": -0.0603,
+     "q50": -0.0025,
+     "q90": 0.0515,
+     "p_beat_nifty": 0.7267
+    }
+   },
+   "reasons": [
+    "MACD positive: short-term momentum turning up",
+    "Outperforming S&P 500 by +9% over 3 months",
+    "Trading within 5% of its 52-week high",
+    "RSI 60: momentum without being overbought",
+    "Lower volatility than most peers"
+   ],
+   "risk": {
+    "volatility_63d": 0.2041,
+    "atr_pct": 0.018
+   },
+   "news": {
+    "n_articles": 40,
+    "headlines": [
+     {
+      "title": "The Technical Signals Behind (ES) That Institutions Follow",
+      "source": "Stock Traders Daily",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbWU3cHR1eEh5eEpHWTBiU3FVRnZpSjFhQUdYdGxsd2FEN1RvblYxcWw2VkdwZkVnckFOcXY1eHEwT1VjUHU0TGtibXNEQ2dnVEJpS0c5SXVvTXFYakc5bEhNOTJlVFBUdTgzd2ZZV0NwNXZrSVZja0lsUkpOa1VaSGxNTFlxemZ2b19tZUNxWFJCNDZZTlNxN1pFMTdKZWJxZ056MkQydklIYVh1UVMyMmZZTUhOT0ZjLXBLVWpvN1lPb0NudVFXNlZ3MEtmdVFWeGc?oc=5",
+      "published": "2026-11-30T20:40:01+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool",
+      "source": "CoinDesk",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNjVUdkp6VTBURjJrNU1Yc29idlNmbWNlT2xLTlBqck4yZ3NaRUYzbndqdVh4OUdxMmJzekJMb2N5TFJsZjBBWHB6TEsxcEF5al9MVmo0ZERrN2FWcnIwT1pNS2dlNGtnY0o5WmJBOG9DVU9DdHlpdXRJRDh2YnJIcVlIakpvN1NKRzhVbVZaVG5KeW4xamRnSi1zZTc3RVJpaEVQcHd1YllxLW1OVVZhalA3VXk0RFRCWTk1bm5xSTlpaUNHZjIw?oc=5",
+      "published": "2026-11-30T16:47:12+00:00",
+      "sentiment": 0.402
+     },
+     {
+      "title": "Wrapped Eversource Energy Tokenized Stock (xStock): Funding, Investors, Team and Key Events",
+      "source": "CryptoRank",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQalN0U24wYnZmbjdfVUd1blpkN1VGU1BUMHlqNk9vVF9MdHFZLVlDVFBmZmlQaG1ZQTE4WVlVVTIzdW8yc1h5cTBJTVJudkJyWm9EOE05bDIzLVg0bDlUWlUzY2pvb2FVT3gzMWM1UW53UFRBTEtHWFk5M1VqRU50UVVB?oc=5",
+      "published": "2026-11-29T06:45:38+00:00",
+      "sentiment": 0.273
+     },
+     {
+      "title": "Happen: Originations Are Powering Earnings Growth At Low P/Es",
+      "source": "Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcEI3VFJKdEZ2WHRSRU0tb24ybTVIMkprRHpGT0g1RzZIRHJiMWROR0p4bFRzbjZGemx0ek11WVhzOFBOa295a2pvNXQxbE1PTVZoLVlJVmJ0aHFvbUM5TE5wbEVlbUUyUXZUY3N0UXdGcFlDQUxWdlNqYTdIaW9vSjFIRU9MVEZadXZpNU5PdHpiV09XNWloM1A0WldKNHJDMEU1aElPUTc?oc=5",
+      "published": "2026-11-29T03:04:40+00:00",
+      "sentiment": 0.026
+     },
+     {
+      "title": "08KB.Z interactive stock chart | STX US 900 Rea Es I stock",
+      "source": "Yahoo Finance Australia",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rbW9zd3FhNG5uNkNET2ZqNFE3NTRLTnhRWU5nTlF3ZHAtSE5EUnROZnNldWtRYWZ6LXhoNTBqWFJuRTczZFhPNFhWYWpzWms2N3R3?oc=5",
+      "published": "2026-11-28T19:38:52+00:00",
+      "sentiment": 0.0
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    69.68,
+    69.62,
+    70.64,
+    70.22,
+    70.66,
+    69.62,
+    68.19,
+    67.72,
+    67.53,
+    66.43,
+    67.07,
+    68.19,
+    66.93,
+    66.89,
+    66.38,
+    64.91,
+    63.8,
+    63.67,
+    63.28,
+    63.9,
+    64.16,
+    64.31,
+    64.5,
+    64.69,
+    65.26,
+    65.24,
+    65.69,
+    65.73,
+    66.1,
+    65.75,
+    66.67,
+    65.99,
+    66.85,
+    64.48,
+    65.44,
+    65.6,
+    67.84,
+    67.46,
+    67.55,
+    67.76,
+    66.9,
+    67.9,
+    68.55,
+    69.55,
+    69.03,
+    70.46,
+    71.92,
+    69.84,
+    69.49,
+    69.62,
+    70.54,
+    71.15,
+    71.73,
+    72.79,
+    71.56,
+    71.53,
+    70.65,
+    71.04,
+    71.45,
+    72.66,
+    72.55,
+    73.02,
+    72.3
+   ]
+  },
+  {
+   "symbol": "HRL",
+   "name": "Hormel Foods",
+   "sector": "Consumer Staples",
+   "price": 22.27,
+   "final_score": 0.8793,
+   "model_score": 0.9679,
+   "news_score": 0.0495,
+   "forecast": {
+    "2w": {
+     "q10": -0.0823,
+     "q50": -0.0023,
+     "q90": 0.0612,
+     "p_beat_nifty": 0.7296
+    }
+   },
+   "reasons": [
+    "Short-term dip (-5.4% this week) inside a long-term uptrend",
+    "Outperforming S&P 500 by +8% over 3 months",
+    "RSI 51: momentum without being overbought"
+   ],
+   "risk": {
+    "volatility_63d": 0.2665,
+    "atr_pct": 0.0283
+   },
+   "news": {
+    "n_articles": 37,
+    "headlines": [
+     {
+      "title": "Hormel Foods Corp. stock underperforms Monday when compared to competitors",
+      "source": "MarketWatch",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTm16N0RPMnZKT1B4bEZBSzhuVU9ZY0xjYmtvR0M1aTdhb0lNekVUTktFUnBKb3BXVmd3YXN2OFF4Z2JjdlZLRlFmWnpia2VQRXVkWTlTNU9CRkRXMDhvWDVTY0d6UmVGQnhwUGtOeEp1TUViNUc1ejBtLTRDSDAwWVVfaEl1MmtrbXVENFp2QXRtY3hZMDBaZUR6OS1NdTd3M3hhS19KSUcxc1R1QzJoYjlwNGlkYTVidmpCWDFlbkJfV1ZnZ2lOQW10MGRncEhIMmZxQ3lsNFRzbUJUSmFMUS1RMlhQZw?oc=5",
+      "published": "2026-11-30T22:14:00+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "HRL Dec 2026 21.500 call (HRL261211C00021500) stock price, news, quote and history",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9GRHllQThtejh4X0l6Nml6aXgxRnFja2VMbmhoNDFETWhWRHEtTDBnU2xfbGRIZzJDd2tYV1pfcERPbHpvekJ3OWloSHpQVDBkXzl1bGhOOXBOVHdKWThWUVJQbUE?oc=5",
+      "published": "2026-11-30T17:38:31+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "HRL Dec 2026 24.000 call (HRL261204C00024000) Interactive Stock Chart - Yahoo Finance",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoWTRUbktzZFBJRkVheXZaQzlLVVdDZHdBVkpicE15QmhMWkpxWDV1cEdDaTVZcWRQcG4wRHpzVnVoSmhPSXBEbWlfZkQ5d0Q0RER4ZHVZc0NOSW03SndDMndUWC1ELTF0SmU4ag?oc=5",
+      "published": "2026-11-30T13:49:00+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "HRL Dec 2026 18.000 put (HRL261204P00018000) interactive stock chart",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xMUg0V1NMVC1seU1LaWdlOGJuLXM2dDU2MzlkNTc4dk5TV2tSMlA4d1dPR2FVY0tZaTBLUXp5OWFVbHhhSGpkMUl5RlF2YVV5ME5URGpyY3pYWW0zVlQxRmpFbE1wdkg5Wmw4WQ?oc=5",
+      "published": "2026-11-30T07:26:38+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "HRL Nov 2026 18.500 call (HRL261127C00018500) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1kLXFtb0drMWxNYmltWWFJNmJtbExzUnhlYkNNYllNVHVtbjV0eXp0UDFlbHFSSXFJNVh6NXVmU1lxWUR5Q2pQZXNnWnRDVHVLY1Ita3NOZEx2UGdlOEs4SGpaWEM?oc=5",
+      "published": "2026-11-29T05:21:50+00:00",
+      "sentiment": 0.0
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    21.66,
+    21.72,
+    21.35,
+    21.21,
+    20.89,
+    20.65,
+    20.52,
+    20.26,
+    20.64,
+    20.47,
+    20.46,
+    20.44,
+    20.51,
+    20.15,
+    20.02,
+    19.62,
+    19.54,
+    19.41,
+    19.67,
+    19.55,
+    19.64,
+    19.66,
+    19.94,
+    19.78,
+    19.58,
+    19.25,
+    19.13,
+    18.9,
+    19.01,
+    19.21,
+    19.81,
+    20.19,
+    20.4,
+    20.35,
+    20.51,
+    20.44,
+    21.36,
+    21.06,
+    20.95,
+    20.87,
+    20.61,
+    20.9,
+    21.28,
+    21.47,
+    21.26,
+    22.76,
+    22.6,
+    21.95,
+    22.26,
+    22.21,
+    21.95,
+    21.83,
+    22.09,
+    22.71,
+    22.58,
+    23.15,
+    23.06,
+    23.54,
+    23.08,
+    23.27,
+    23.09,
+    22.72,
+    22.27
+   ]
+  },
+  {
+   "symbol": "HIG",
+   "name": "Hartford (The)",
+   "sector": "Financials",
+   "price": 137.17,
+   "final_score": 0.8728,
+   "model_score": 0.9389,
+   "news_score": 0.2172,
+   "forecast": {
+    "2w": {
+     "q10": -0.0651,
+     "q50": -0.0025,
+     "q90": 0.0569,
+     "p_beat_nifty": 0.7072
+    }
+   },
+   "reasons": [
+    "MACD positive: short-term momentum turning up",
+    "RSI 53: momentum without being overbought",
+    "Lower volatility than most peers"
+   ],
+   "risk": {
+    "volatility_63d": 0.2077,
+    "atr_pct": 0.0181
+   },
+   "news": {
+    "n_articles": 18,
+    "headlines": [
+     {
+      "title": "NU GL HIG USD-C-AC (21840673.IR) Stock Forum & Discussion - Yahoo Finance",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BMTlmUlZyS19VNlFfRE1QRjdwSWdaN29jWXFsUHBkSkJuZENjMUE5MFEwVWQ3QU82U2xpUkgzclNXQ0F1aEV0WG50aE8xRHNvNDc1Mk1NNE5PMzU1aG8xYm1kYWVGcGw2?oc=5",
+      "published": "2026-11-30T15:03:06+00:00",
+      "sentiment": 0.465
+     },
+     {
+      "title": "NU GL HIG USD-C-AC (21840673.IR) latest stock news and headlines",
+      "source": "Yahoo Finance Australia",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1oOGxrRnAwUm1ObzF0bEQ4cjJmcGx0aUtuSWp2MkZ5aWszZDBWd3k5RUN1R1lNUDFHb0E4aEJhNFR5OTB2b28yV2JjZnU4eDlSbGk2NUQwT0Q2WXhLbzMxNm9R?oc=5",
+      "published": "2026-11-30T14:17:16+00:00",
+      "sentiment": 0.465
+     },
+     {
+      "title": "NU GL HIG USD-C-AC (21840673.IR) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zaHV4WFAyRGtrVFVUQzJvaG1xT0haZk5fSWxXazJfeDg2MlRhdU5GZl9KRjl4QjF5dzlBLU5GRFJWaTFSeWFVbzBCTHJRblBHU09rMjZnd19MTFE?oc=5",
+      "published": "2026-11-30T14:10:27+00:00",
+      "sentiment": 0.465
+     },
+     {
+      "title": "314,919 The Hartford Insurance Group, Inc. $HIG Shares Sold by Marshall Wace LLP",
+      "source": "MarketBeat",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNc3ozZEN0aTQ4QXF6VUJoTDRPUTVTN2NPZ2Z6OUxmSVNQbEdhWUVkdjV3bTlSN01zOGs1S2pzNm1PQW9aNUhKYWluU1dnVENSZVZzRUhhMmI2QWhXZkE5bklLNmg4M1ViUmFybnI4N1d5cm9qajJhd1lGWUhxMVVkdVdyTjlQZ0k5Tng2Nm9LWWVTM20xNXNhOHJyWEplUmdLZC1Da0EyOVlWdk5MT0VYSDNXWVBwUWVTbmhKNTJSNEF6dUJGS0laVERCWnZoc2RWZzBF?oc=5",
+      "published": "2026-11-30T10:23:02+00:00",
+      "sentiment": 0.296
+     },
+     {
+      "title": "416,829 The Hartford Insurance Group, Inc. $HIG Shares Bought by Worldquant Millennium Advisors LLC",
+      "source": "MarketBeat",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbS1UTFB2X05mTmpFQS1CYjk2dHBnRjBBbTY5YmpvMGhxTXBFM3ItVzlJZGNweVhlZjk4RVBVM0NHeUxmdUJmRTl6TC1CcHFXSVh6WTNMcFZ6WXFjdTBnN2dDOUNmQmRhTThvbTZIbk1IZGVna1pCSVIyVWVNN2NYVGJ3Mzg3Y1VIY3N4d1EySDBYZnBjRjRJRWU0TkhhdWtQYjZtVlVGU05Wb3FKaHNrWFN1RFBtMVBXMThscFZSQlYzTGhBcTBmYTNycDZneWdoVndCY3hXaHJuVXF0aGt1bzVWcnc5M0oxdjg1TQ?oc=5",
+      "published": "2026-11-29T10:45:44+00:00",
+      "sentiment": 0.296
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    137.13,
+    137.21,
+    140.0,
+    138.37,
+    135.66,
+    136.56,
+    136.8,
+    136.36,
+    137.59,
+    136.03,
+    134.94,
+    133.14,
+    131.89,
+    130.73,
+    128.73,
+    126.59,
+    125.69,
+    124.23,
+    126.04,
+    125.85,
+    122.36,
+    125.74,
+    126.05,
+    126.21,
+    126.79,
+    126.92,
+    129.48,
+    129.11,
+    130.19,
+    131.19,
+    131.96,
+    132.81,
+    135.12,
+    134.33,
+    136.39,
+    135.82,
+    139.45,
+    136.76,
+    135.94,
+    133.51,
+    130.04,
+    132.06,
+    132.59,
+    135.52,
+    134.92,
+    138.11,
+    137.09,
+    133.99,
+    134.86,
+    137.8,
+    137.18,
+    136.9,
+    137.48,
+    137.82,
+    136.22,
+    135.97,
+    135.58,
+    136.84,
+    137.01,
+    138.16,
+    139.78,
+    139.58,
+    137.17
+   ]
+  }
+ ],
+ "backtest": {
+  "horizon": "2w",
+  "period_start": "2021-11-19",
+  "period_end": "2026-11-13",
+  "n_weeks": 251,
+  "avg_pick_return": 0.008551840360080474,
+  "avg_pick_excess": 0.004707934881696287,
+  "avg_universe_return": 0.004951582991754196,
+  "avg_benchmark_return": 0.0038439054783841868,
+  "pick_hit_rate": 0.5418326693227091,
+  "pick_beat_benchmark_rate": 0.5099601593625498,
+  "weeks_top5_beat_benchmark": 0.5418326693227091,
+  "mean_ic": -0.01053306366355101,
+  "ic_t_stat": -0.5821134885883019,
+  "q10_q90_coverage": 0.8375447401982968,
+  "chained_cagr_picks": 0.0369665311653391,
+  "chained_cagr_benchmark": 0.09348619515106593,
+  "decile_excess": {
+   "0": 0.0026554761492223284,
+   "1": 0.0020442600524636268,
+   "2": 0.0014691053118912093,
+   "3": 0.0013408025702455967,
+   "4": 0.0009255160678679883,
+   "5": 0.001219576118951752,
+   "6": 0.0003927342370312424,
+   "7": -0.0002526882375864908,
+   "8": 0.00017602227785182484,
+   "9": 0.0010419684218434316
+  },
+  "trend_check": {
+   "top5": {
+    "downtrend": {
+     "n": 271,
+     "avg_excess": -0.0009183712809190132,
+     "avg_return": 0.005032888036799536,
+     "share_positive": 0.5239852398523985,
+     "p10_return": -0.11105894635114333
+    },
+    "no_downtrend": {
+     "n": 482,
+     "avg_excess": -0.0011954499474429747,
+     "avg_return": 0.001463615509240773,
+     "share_positive": 0.5062240663900415,
+     "p10_return": -0.1249957920569502
+    }
+   },
+   "high_score": {
+    "downtrend": {
+     "n": 8842,
+     "avg_excess": 0.003426897148306555,
+     "avg_return": 0.010802791142523862,
+     "share_positive": 0.5573399683329563,
+     "p10_return": -0.08173766351359157
+    },
+    "no_downtrend": {
+     "n": 19378,
+     "avg_excess": -0.001149236817414183,
+     "avg_return": 0.0017768631410077184,
+     "share_positive": 0.5103209825575394,
+     "p10_return": -0.07592619673872497
+    }
+   }
+  },
+  "round_trip_cost": 0.002
+ }
+}

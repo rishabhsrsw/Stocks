@@ -1,0 +1,467 @@
+{
+ "market": "IN",
+ "generated_at": "2026-12-03T15:25:53+00:00",
+ "as_of": "2026-12-03",
+ "horizon_days": 10,
+ "eligible_size": 191,
+ "picks": [
+  {
+   "symbol": "NMDC",
+   "name": "NMDC Ltd.",
+   "sector": "Metals & Mining",
+   "price": 67.74,
+   "final_score": 0.8864,
+   "model_score": 0.9488,
+   "news_score": 0.2734,
+   "forecast": {
+    "2w": {
+     "q10": -0.0491,
+     "q50": 0.0188,
+     "q90": 0.0771,
+     "p_beat_nifty": 0.5321
+    }
+   },
+   "reasons": [
+    "MACD positive: short-term momentum turning up",
+    "Lower volatility than most peers"
+   ],
+   "risk": {
+    "volatility_63d": 0.2477,
+    "atr_pct": 0.0229
+   },
+   "news": {
+    "n_articles": 26,
+    "headlines": [
+     {
+      "title": "Coal India Reports Strong Supply Growth | NMDC Reports Strong Iron Ore Production | Top Buzzing Stocks Today",
+      "source": "Equitymaster",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOdEhWODJEWk14a3NaWC1LbFNrdkQ3YWYzYVEzanktcmZWWFFBTnNpdDhhdWc3dDdRUVJPWFl5VlZZNXU4Sk05dm4zMms4R3pZRVlnWW8tUU5zdThFQ0FEajF5Xzd2bGZrQ0JOUERYbWpKTUF4Sm9USWEzcjFJNm4wa3A5QTlnOW1od256VTU4M29hTGM5aC10RzBqUEhNTFVzVlRhdWY2Yk1uZWpwbEkxZmhCZFpDTDdzMEdSeTFsbnpHVmpxcC04ZGUxWWhDOEtrS0RVTDkyMjR2UXpMWmVBN1ZkNTdBSVRuTkRYSWU3LXZ6aFdpSDFsMGV3QQ?oc=5",
+      "published": "2026-12-03T00:30:00+00:00",
+      "sentiment": 0.863
+     },
+     {
+      "title": "Wasco stock: NMDC Energy deal values unit at RM782.2 million - ad-hoc-news.de",
+      "source": "ad-hoc-news.de",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcVNvTG4yT2JrS3dDa1JqbXp3dl9YelJxS0R2SF9CbnJNTnlOdEdiaGVfdHMzREs2UE5kZGxTQWxjX1c0UXQzUkphODhtVThQZzBqSU1lMTV4czh5c0hZZEZTX2lRR2hPUlFJSE9vUE1wOE55ZTRhZ2VNVmVyNklROVhaVk44VC1JQlJ5UGswSEhnbjNzTjMtZm9pOXdpcVpIeDBFa29RQVpkRWYzRmhMUjA1Rkw4MzZ4U3c?oc=5",
+      "published": "2026-12-02T00:56:06+00:00",
+      "sentiment": 0.586
+     },
+     {
+      "title": "NMDC iron ore production rises 20% YoY to 6.01 million tonne in November",
+      "source": "scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVEd4dElnMXZ4UUZOeFpobWJvOUhkNEZIbGM4bURpbndJZXdMYmNORkhWQW9rQVlxN1poOTBfM284Y2ZXV2kwbWgwRDVHVUw5djROVmpPcEU1NC05T2dYX1JveHVuYThGTndOTXZLTEt6MnpmYUx0d3FQWFE4elpGelJXT1BjdXZDRlBhWTVMTXByandaSWN2blZUVk5UREJWWWJucUVXYzBjdTlJZkpzbjJEaW1QQ2lzY1NsZkk4QQ?oc=5",
+      "published": "2026-12-01T17:37:58+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Fundamentally Strong Stocks Under Rs 100: BoM, NBCC, NMDC",
+      "source": "Univest",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44UlFlUGhQVVB0NWxqc3lLN2V3ZE9MV0pGd0l1MGxMNFBMLWQzWi01YV83aWFTMkZ5dzljNVl6LUJWVDNGdFlxTDVERXNKZ2w4MXJhRmlMNVRjS3czWEwwUG9faXhYQzdCdXZRZGFKWkduOE0?oc=5",
+      "published": "2026-12-01T16:39:11+00:00",
+      "sentiment": 0.511
+     },
+     {
+      "title": "NMDC Ltd Sees Sharp Open Interest Surge Amid Bearish Momentum",
+      "source": "MarketsMojo",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNzZkeXhBM2VfQnJyLVRScUtYUHFXWEZ4WEg2eHl5UGoyRXpwUm5ickszRl83SHY4WE42UUhmMFVzNDV6cEZha0IzbjE4YzBET0xocVFuU3dReGQzLXVlaHJYelE0ZjVBZTRaZ21qUG9peVRmTVUtYnpvRlVfMjk1THNza0pZOFZsdS1NRWJRZkNra08xNU1tS2FqbDFrSmw2SUtKVEtvakdNaVlLekY3ajNvcWNxdF9qRDRB?oc=5",
+      "published": "2026-11-30T01:44:09+00:00",
+      "sentiment": 0.459
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    84.54,
+    84.6,
+    83.06,
+    83.57,
+    82.73,
+    83.58,
+    84.65,
+    83.47,
+    81.3,
+    79.42,
+    79.24,
+    79.72,
+    78.09,
+    78.73,
+    79.13,
+    80.9,
+    79.74,
+    78.83,
+    76.39,
+    75.97,
+    75.51,
+    73.64,
+    73.74,
+    74.38,
+    72.8,
+    70.69,
+    71.8,
+    70.34,
+    71.34,
+    71.08,
+    70.82,
+    71.69,
+    70.5,
+    69.6,
+    68.88,
+    66.35,
+    66.49,
+    69.0,
+    67.5,
+    67.54,
+    67.34,
+    68.42,
+    68.2,
+    69.9,
+    70.41,
+    70.4,
+    71.5,
+    71.7,
+    71.07,
+    69.8,
+    68.92,
+    69.3,
+    68.24,
+    68.2,
+    68.9,
+    67.4,
+    66.69,
+    67.24,
+    67.96,
+    69.58,
+    68.35,
+    68.25,
+    67.74
+   ]
+  },
+  {
+   "symbol": "TMPV",
+   "name": "Tata Motors Passenger Vehicles Ltd.",
+   "sector": "Automobile and Auto Components",
+   "price": 260.1,
+   "final_score": 0.8567,
+   "model_score": 0.9312,
+   "news_score": 0.1169,
+   "forecast": {
+    "2w": {
+     "q10": -0.057,
+     "q50": 0.0185,
+     "q90": 0.1081,
+     "p_beat_nifty": 0.5138
+    }
+   },
+   "reasons": [],
+   "risk": {
+    "volatility_63d": 0.3499,
+    "atr_pct": 0.0361
+   },
+   "news": {
+    "n_articles": 32,
+    "headlines": [
+     {
+      "title": "Titan, RIL, BSE see biggest EPS upgrades in Nov; TMPV, AEL face up to 33% cuts",
+      "source": "Business Today",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbnEwVWp5cHZYdlJrNVNCTUhVcXpFV0NuSXVBeVpERGk5VUsyNHU0WFo3TzQ1UDlySGNuaU1Cb0lDSWlTVVhkd293REtjd3pScXY2dHZ1ekRTN1NOYXlvX21jTGpBOFJRX25WNFNOVzhfZlNoemRzQThCUjI4cnA1MWlfX1FLZXJyT3UtQk1ORTJzUTlwellVNnFZUDhIZDNXSUtMS0d1Mmh0WWQ3bDMxNTNCck55UDBXeG1iUWJhY2JDbXI5c3c3MndRM2ktc1FtWno0NlRnODPSAd4BQVVfeXFMTWlBOWdKX1pmWmNraVl1T0NqVWlOZi1wNm9rUFRTZjdHUFI0aXllbXUtT0hiMEswYnhmRDY5dFRpaEN1NUZjQkV3NUl6ODF1QldKZVZUZlY5b29KVnA0Nzl1OFpJekY1OHZsenpYTVFyb3Ntbmtud1NrbmxHOXBZTXFCN3JhRkU1NFkyNHZSd2MzZEtMUi13QUpTVWNTVm84T2VyRVU4VXF0aXlmeUNTLUNldUJtTDBQbWR4MFVTRWFDeS01NTU1VllGaS12RmJia1hJMXdxN2JCTF9tdmNR?oc=5",
+      "published": "2026-12-03T08:50:24+00:00",
+      "sentiment": -0.296
+     },
+     {
+      "title": "Tata Motors Share Price Fall Streak in Focus Today",
+      "source": "Univest",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQLXhfdTRGckV0Q3pEdzQ4dzA3NmJFODFQLVk0YWhHbGFIRk11T3ZMVm9wOERGQ18zZTN3X2JFa0FxSEs1bDJkc1A0S0stQUFBTXEwWGl2M2ZnRVJERmxCbWJibXNiRUI1Q2FOUDQ3dU9kUnpyM2hqZ1VGbFNPOHZoOWpB?oc=5",
+      "published": "2026-12-03T07:35:00+00:00",
+      "sentiment": 0.296
+     },
+     {
+      "title": "Tata Motors Share Price Today: Price Fall and Valuation",
+      "source": "Univest",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE85N0xVYVJRREhVTW9yMVppX3BuLU5xdkpfV3NaOWUxczY4cjM3UEFoVjZSYi1sbFEzMTJueWNyRHpJekM2cE9uNEVIb0pWT0RQaWlPZmxvQjVqNklJcTNoczdBQzdOWW4yRjFjZGxaSzc4QUVfazVXRFdR?oc=5",
+      "published": "2026-12-03T03:38:59+00:00",
+      "sentiment": 0.296
+     },
+     {
+      "title": "Tata Motors Share Price - Live NSE: TMPV Stock Price & Chart",
+      "source": "Upstox",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tRUNlRENKdi05NTFRNHg0VEZ1TURMZzlEWGg1Y2M2QnM0ZThZdHdRVzRpbG8yR0Z4NFV1dzNTdzJOZkFOUEZtaWFQMEJ5MFlMcmNiWkpWRFFmNVpoblVkMk1Qckx3TDcxX250eGdxMTY?oc=5",
+      "published": "2026-12-02T07:42:38+00:00",
+      "sentiment": 0.296
+     },
+     {
+      "title": "Tata Motors Passenger Vehicles sales surge 5% to 62,158 units in November",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcTJKaTM4eVA3X1AyTVg1eXhNWHJsVVdSUm54VFZBX3huX3lWMWw3MzV6NjFseW9UZlM3ZlpSZlRydk0ySkoyenVuLUlFUzhjYWhEN0tSMzE2MmxWWWtRa3ItN2VZZWdsU3pMenVmYm1JWTY0VmUwb2pGS0dlaVVoOG56VXBoOE9ETUZwVHg0aWVTQXhTVVZJbWlkWU9GWGFFbHR2QkZ5ZzNfVm9CWlVpdWp4N1d4YmZTT0VSbHZFdUFqcnJPcjl0eS1sY01Pb053RWxlaWplbTjSAd4BQVVfeXFMT1lnVmljOGYxX0l0RkZXVVlORnA2Q1ZqUDhCMF9kQjVTakdielByUGRvTng0cXBYcjZER1A3WnB0RDV6Y0ZBOWpnd2NBS3FOenNIeVEzQ2tmNl9DVnlZT0dWMjlDblpEczVEZWFtckhQdkhnLThNRjRiMnZkVzJIRm03TVZmQTdSR0tRYk9QYUpNOENXMG4wZVZ6c2Y5RjVhV1FINzhqRjVsY2dNQ3VhY2pYaXZUOERDeVUtTm9pOWFEdGE5SElzYnNkZXc4a2d1TVNvVUdSb2VObWY0UGl3?oc=5",
+      "published": "2026-12-01T09:35:52+00:00",
+      "sentiment": 0.459
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    310.0,
+    312.75,
+    312.0,
+    311.5,
+    307.0,
+    306.45,
+    303.0,
+    300.5,
+    301.1,
+    303.6,
+    301.0,
+    314.5,
+    303.8,
+    301.65,
+    300.05,
+    300.5,
+    295.0,
+    290.45,
+    281.75,
+    280.95,
+    283.5,
+    279.4,
+    288.65,
+    285.8,
+    283.0,
+    273.0,
+    279.9,
+    284.45,
+    285.85,
+    283.8,
+    287.05,
+    286.85,
+    278.0,
+    275.7,
+    270.0,
+    264.6,
+    263.7,
+    261.2,
+    263.6,
+    266.0,
+    265.4,
+    272.4,
+    276.7,
+    278.5,
+    293.7,
+    292.0,
+    295.0,
+    299.25,
+    297.25,
+    287.4,
+    262.4,
+    259.2,
+    252.55,
+    263.5,
+    266.35,
+    259.0,
+    262.1,
+    262.0,
+    258.0,
+    260.85,
+    269.85,
+    262.85,
+    260.1
+   ]
+  },
+  {
+   "symbol": "MAHABANK",
+   "name": "Bank of Maharashtra",
+   "sector": "Financial Services",
+   "price": 97.67,
+   "final_score": 0.8351,
+   "model_score": 0.906,
+   "news_score": 0.1036,
+   "forecast": {
+    "2w": {
+     "q10": -0.0637,
+     "q50": 0.018,
+     "q90": 0.1009,
+     "p_beat_nifty": 0.5123
+    }
+   },
+   "reasons": [
+    "Up +3.7% over the last week",
+    "MACD positive: short-term momentum turning up",
+    "Volume 1.4x its 6-month average",
+    "Strong 6-month momentum (+26%, top 15% of universe)",
+    "Outperforming Nifty by +12% over 3 months"
+   ],
+   "risk": {
+    "volatility_63d": 0.3785,
+    "atr_pct": 0.0336
+   },
+   "news": {
+    "n_articles": 30,
+    "headlines": [
+     {
+      "title": "\u200bKalyan Jewellers, Persistent Systems among 7 midcap stocks showing consistent sales growth over 5 years",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPTHJsTTBrekMtR184eVdYcE8zbHd4QnZaamQtZ3hhOTZUeWdGc1RpYWtMM1djSFNSX01FcTNzeldjTXZnaURDbHJXQ0lJVjdkSkRuMWJMRVk0UTNBcWlzV1d3Ymo0clM3ZE5NNHotdlNidTNEYkNfWFZuQ1ZOblR0dEhoaTJ4Z0hGamxiaWxsN2IwOGRDdlV2RnRiOE1aZXhlYWcxNnZwX1U4RHRRc2VJeWM1MG02SHh0ZkVDNHRlUUFVaDl4bWx0Q1pQeFpYNVE5bEVVUnRoczJuM09maXVUOU9tTjJRQzBOazBBYjN1R2FWRVhlN3R2RkZVVVU5Mkw1cnFvOEFYY1oxRzZQd240Vk80UnM4cU04VmdJNg?oc=5",
+      "published": "2026-12-03T06:22:13+00:00",
+      "sentiment": 0.296
+     },
+     {
+      "title": "Bank strike on December 3: BoB, Union Bank and others may face disruptions",
+      "source": "Business Standard",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMjVwSjNGTHp6NUVPMlR0U3JxNGd5R25mYmozcXVyWHh3dk1BRVhVSGlVWFIxaG8yc3NTZUJHcWNWbEl6QkhBdXZYLVlNWGVjd2htRV9Mdmh3Z2NhWkswNlprLTZNbmtzNzVNUWhUV1BlbGNtVFpNcEFSbUg2RUQ2LVdKUG9FREZseHRESGRTT3RtbFZWZ0hhNEphWjRiWWZHYUw4YllUdGg3UTJBLXZISHhwem5tTFpqTXVtZ1JhdW55enNsd1IwcTl6UlhJZEc0NVdyY0JRaGhBRHfSAeABQVVfeXFMTndvSkpjM3VLOUxOaUt4dGYxVHBvXzMzSDJLdFk1T3ljVUplUlk2NW83d2ZhNUpjUDVicm5HMV9uc1hfdjJiM2FvME14TTIyU1U4S05fUmY3V3JQSWxJY3J1dTdDMUY1RTY4alJQdThxQzRENlI4NnprOWE0azIzSXMzMVFHVmdrdHZnTUJ1V3g0bDI5ZjN0c0xycEJfY3VGUW1XMkxqVmZuQzU3M0ZaTHVDR0VNbVEyQzFXMWxlTUgwcTU2YTFVN19jM1VWcVVZZlEtcHdQd1pnR09XSklJN3Q?oc=5",
+      "published": "2026-12-03T04:59:58+00:00",
+      "sentiment": -0.44
+     },
+     {
+      "title": "Bank Strike On 3 December May Disrupt Operations At Six Public Sector Lenders",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeUdZdnhWNXdqLUNBTVNFNDA2QURnbjFhM1RhRWdhdjJoZEh4UGNfcmJUdjl5MXFWS0ZOeDVycFlUMzBzWUVzRndkLUplR3RRckxkVXUwMGRNQnFQQkMtNWlrWGZpZmdBM0hqZE5IdEdXU0lBSkNPWjJldDk0VXZ3Z3dDSzJOTjR3YWdNY0tlS2NON3JEeEp6RVJzem9FZHJyam1jZUloSktSZWhJQUpiZkV1X1prN05iazV0T2JvcDRLanlFckFmRWpzN3FrMWM?oc=5",
+      "published": "2026-12-02T13:29:11+00:00",
+      "sentiment": -0.128
+     },
+     {
+      "title": "Bank strike on December 3: Bank of Baroda, Union Bank, IDBI and other branches to remain open on closed on...",
+      "source": "Moneycontrol.com",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSVM4TkpnekhZRFBVTTdjY3Q5bXAzd21SckpNdTV1SVk0a0tNd25CbjFHazlsZk5JclBIUjJjQU9MRGdDTzRzMUZzaEZKRjRuYzFfMlFCMW1feDZEdXhZUm5LMlMxNXlyRE5GTXk3ZEhmS3RfcmJOMUh5YTFtcTRlYzNTZEtkMms0RWV2T3RvVUV2dEZsdGlYOERfSVo3RXdySm52Y0Z5NXJXTkNuWXdXQy01ZDFzUklENW5xSkhVOEJVQlpyNmEtdEdyT0pNZnBrTldtMENNZ05RZkxNa1hSV1J5X0tjSnlhVnB1UEZtZFhnUzZCU1HSAfsBQVVfeXFMTktxWUJycXNCVFdpWl9XaVFrMFBxZk5MTDh3NDkwQzZqb0txRi0wLU1pT0t5VWpITUlLOTZ0UTQxc0JBSXVMc0lRVzgyRFZ2ekdaRlA0TjhIZ3VNWnJyOEh1VFAzZFh3UC1KeWdWam9RY3hpaTZpdjdvdjdXWTg2cWwxMEpYMkxia0JxWHA4WWsxZEZRay1sZmdkRXpVMEdIenhtOHM1RVZxcFVDVFNHQlVSeVlpVTgtR2N6THJBV042SVZGOTZZSnljMkN0RUc3aXhmc01TblJ1Z0FmYm1pXzZSSjFHSG8tNk5JQzk2Tzlxc09oZDYtclhhelU?oc=5",
+      "published": "2026-12-02T13:05:09+00:00",
+      "sentiment": -0.128
+     },
+     {
+      "title": "Bank of Maharashtra announces one-day strike on December 3, 2026",
+      "source": "scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM0RoRDY1bkE0Tjlqek1obUt0TjFIZ3BES1NhQ2g0NC1tNG5sWEVMMEw1TVQ2WVA2TlhWQ2ZTMkdxb2d1Z3YyeVpWV3hFeUZ5Qnl3eGt4OFZSVTdJMVlaRUtjejJ3TTNWTDJqQm91Yy1tSk1UaXJ2WlVqNjV0YzhzaDNBQ1FFbC1nRXBFTjN4Qm5OQzJDcjdnbXhhaHFKeEx0NzY4dGJXMEg2UQ?oc=5",
+      "published": "2026-12-02T08:47:32+00:00",
+      "sentiment": -0.128
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    82.7,
+    82.4,
+    86.32,
+    85.95,
+    85.0,
+    84.79,
+    84.56,
+    84.35,
+    84.2,
+    79.56,
+    80.21,
+    80.8,
+    83.54,
+    82.2,
+    82.4,
+    84.11,
+    82.38,
+    84.88,
+    80.85,
+    79.16,
+    79.37,
+    80.5,
+    80.9,
+    80.8,
+    84.15,
+    82.05,
+    83.16,
+    83.0,
+    83.74,
+    83.1,
+    80.16,
+    79.79,
+    80.96,
+    79.04,
+    78.48,
+    75.32,
+    76.12,
+    80.0,
+    79.95,
+    81.0,
+    81.36,
+    78.99,
+    80.6,
+    79.61,
+    85.1,
+    86.91,
+    87.68,
+    90.2,
+    91.79,
+    91.7,
+    92.0,
+    95.99,
+    96.0,
+    97.98,
+    99.45,
+    97.56,
+    98.71,
+    94.2,
+    95.73,
+    98.9,
+    99.72,
+    99.6,
+    97.67
+   ]
+  }
+ ],
+ "backtest": {
+  "horizon": "2w",
+  "period_start": "2021-11-18",
+  "period_end": "2026-11-18",
+  "n_weeks": 248,
+  "avg_pick_return": 0.016193191025906294,
+  "avg_pick_excess": 0.012625988990938228,
+  "avg_universe_return": 0.00845118991400306,
+  "avg_benchmark_return": 0.0035672020349680656,
+  "pick_hit_rate": 0.5873655913978495,
+  "pick_beat_benchmark_rate": 0.5725806451612904,
+  "weeks_top5_beat_benchmark": 0.625,
+  "mean_ic": 0.039778749861580164,
+  "ic_t_stat": 3.4185224825249487,
+  "q10_q90_coverage": 0.8162073330520331,
+  "chained_cagr_picks": 0.3765941092208598,
+  "chained_cagr_benchmark": 0.07950147673749597,
+  "decile_excess": {
+   "0": 0.003477231681922037,
+   "1": 0.0024431124478608798,
+   "2": 0.00377803152834647,
+   "3": 0.0035370945538709415,
+   "4": 0.0023219105594305296,
+   "5": 0.004994139087635897,
+   "6": 0.004787965682267103,
+   "7": 0.006753887504718838,
+   "8": 0.0078858957485508,
+   "9": 0.008246498240263786
+  },
+  "trend_check": {
+   "top5": {
+    "downtrend": {
+     "n": 147,
+     "avg_excess": 0.013034355001488947,
+     "avg_return": 0.02548430096969019,
+     "share_positive": 0.6394557823129252,
+     "p10_return": -0.05136635823457609
+    },
+    "no_downtrend": {
+     "n": 597,
+     "avg_excess": 0.012123439981347276,
+     "avg_return": 0.013503433711147372,
+     "share_positive": 0.5778894472361809,
+     "p10_return": -0.06461593630078713
+    }
+   },
+   "high_score": {
+    "downtrend": {
+     "n": 1606,
+     "avg_excess": 0.007301540945012734,
+     "avg_return": 0.019381968420378905,
+     "share_positive": 0.6008717310087173,
+     "p10_return": -0.05992536110084079
+    },
+    "no_downtrend": {
+     "n": 9451,
+     "avg_excess": 0.008103087082327825,
+     "avg_return": 0.009873890965944303,
+     "share_positive": 0.546079779917469,
+     "p10_return": -0.060944583977868394
+    }
+   }
+  },
+  "round_trip_cost": 0.004
+ }
+}

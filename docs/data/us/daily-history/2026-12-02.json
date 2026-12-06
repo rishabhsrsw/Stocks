@@ -1,0 +1,476 @@
+{
+ "market": "US",
+ "generated_at": "2026-12-02T17:57:23+00:00",
+ "as_of": "2026-12-02",
+ "horizon_days": 10,
+ "eligible_size": 470,
+ "picks": [
+  {
+   "symbol": "PSX",
+   "name": "Phillips 66",
+   "sector": "Energy",
+   "price": 252.8,
+   "final_score": 0.8685,
+   "model_score": 0.9399,
+   "news_score": 0.1657,
+   "forecast": {
+    "2w": {
+     "q10": -0.0714,
+     "q50": 0.0119,
+     "q90": 0.0921,
+     "p_beat_nifty": 0.5526
+    }
+   },
+   "reasons": [
+    "Up +6.7% over the last week",
+    "MACD positive: short-term momentum turning up",
+    "Holding near its 20-day average in an uptrend",
+    "Strong 6-month momentum (+38%, top 7% of universe)",
+    "Price above rising 200-day average (uptrend, golden-cross alignment)"
+   ],
+   "risk": {
+    "volatility_63d": 0.3516,
+    "atr_pct": 0.0312
+   },
+   "news": {
+    "n_articles": 37,
+    "headlines": [
+     {
+      "title": "Phillips 66 (NYSE:PSX) Stock Rating Raised to Buy at The Goldman Sachs Group",
+      "source": "MarketBeat",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYWx4a1RIbVh5STNsbmthNmxKVi1VX01nUUxCMk81MUhmVjh4QksyeEp3c2VjRHlNdWdaMWtYS1ZQLV9aWkpqdGNzWG1hZlE3bzN5RlFYaTBOZHZhT3JrU3RqWkVHdWVQWm1uTlY0d3NRLTkySVVZcUVvS01nVFVOX1FONnpEc0ZoX2U3dXdkUGZ6QjVOREhwRXJaM3owbmR1d1JhSFpBUHBseWF1SzkxVXAyXzM1VkZtTUVGSndxanpnMzY3dnV3dlJTZHVOV1EtWXc?oc=5",
+      "published": "2026-12-02T13:08:48+00:00",
+      "sentiment": 0.296
+     },
+     {
+      "title": "Phillips 66 (PSX) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE80dS13bzUtQzcxejQzSF9oRzRNQXJRd2ctN01LSHYyVGJydDN3Q0RGUUlSR3JWOGlBV3cwWjFCY2o2Wk1yVDhoRGlLY1FZRTI5?oc=5",
+      "published": "2026-12-02T12:53:43+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Phillips 66 upgraded by Goldman with a new price target",
+      "source": "Quantisnow",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWWN6OFRONTlfN2ZmMUI0TkZBRE5tWmtrWkd1TEwtZ3BHZTNVZTRGcXo0N0k2ZVdrSFhqOHhFRi1qYUdkN2FZNWRwbERjclRNQXZUYUJxQmxpdlhzTGZxZDNFRVgyUXBaUDYzbzRNWGRldXgyX2tBV19KUko5N0NLajFwcER3bG5vZzgwd3p6RHFkZzBBbF9aeExDWWxKQm8?oc=5",
+      "published": "2026-12-02T12:32:08+00:00",
+      "sentiment": 0.542
+     },
+     {
+      "title": "Phillips 66 stock rating upgraded by Goldman Sachs on refining, midstream outlook",
+      "source": "Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQjZ4VTZWdEFzVDg0LUNnUVFYX3VqRE9NNHZxbGt6NEw2MGV5eFZMM1FXWF8yQ1Z3aWNBRUNweURmUTZpazdmRFo5OUxzckVUSjY1OUpIWlprY3pTMG5VdVdHSldvM2dyVzNnTUprMVUzcWxHUG0xNlRrOHl2Zk5YcndmUmVnRS10el8wVVBNZDFXV0g3eHVaQnpMRVY0WDVpYlhuZTNVdDY1bzdWcDB3aWE3djlxUE1udWJkQ1UzTTVaZ2d6U2htWkt4VHhLUTRYWEtEdnhkVQ?oc=5",
+      "published": "2026-12-02T08:28:26+00:00",
+      "sentiment": 0.542
+     },
+     {
+      "title": "Wrapped Phillips 66 Tokenized Stock (xStock): Funding, Investors, Team and Key Events",
+      "source": "CryptoRank",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QLTl2S29jakp3WWlOUmF0RmhNM2ZoZ3k3LUFpdTVCVURJMl9sU2dhdzBCS3Bka0NuRExKV3A0QWhZN18xN0hoV3RaZklldUhSWUdMOUVkLWJwR0NqVGptQVhUY0xfbkwybmRNNWs2a0U2bHluUHFORWdR?oc=5",
+      "published": "2026-12-01T12:53:12+00:00",
+      "sentiment": 0.0
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    253.36,
+    253.79,
+    257.82,
+    259.45,
+    257.19,
+    258.15,
+    255.75,
+    263.58,
+    263.28,
+    272.81,
+    271.74,
+    260.41,
+    255.47,
+    255.17,
+    254.56,
+    254.44,
+    252.26,
+    250.96,
+    254.01,
+    262.88,
+    263.23,
+    268.34,
+    268.41,
+    270.23,
+    280.16,
+    276.76,
+    280.03,
+    291.24,
+    295.77,
+    287.72,
+    291.67,
+    289.07,
+    289.54,
+    288.59,
+    283.18,
+    281.73,
+    287.38,
+    267.16,
+    272.36,
+    272.21,
+    281.39,
+    273.64,
+    270.55,
+    258.31,
+    245.78,
+    244.47,
+    251.73,
+    249.42,
+    257.36,
+    261.57,
+    263.55,
+    259.29,
+    256.93,
+    244.83,
+    242.71,
+    239.33,
+    237.22,
+    236.95,
+    236.08,
+    242.12,
+    245.92,
+    250.83,
+    252.8
+   ]
+  },
+  {
+   "symbol": "OKTA",
+   "name": "Okta, Inc.",
+   "sector": "Information Technology",
+   "price": 214.25,
+   "final_score": 0.8592,
+   "model_score": 0.9198,
+   "news_score": 0.2334,
+   "forecast": {
+    "2w": {
+     "q10": -0.129,
+     "q50": 0.0143,
+     "q90": 0.1743,
+     "p_beat_nifty": 0.5565
+    }
+   },
+   "reasons": [
+    "Up +8.1% over the last week",
+    "MACD positive: short-term momentum turning up",
+    "Strong 6-month momentum (+72%, top 0% of universe)",
+    "Outperforming S&P 500 by +35% over 3 months",
+    "Price above rising 200-day average (uptrend, golden-cross alignment)"
+   ],
+   "risk": {
+    "volatility_63d": 0.7317,
+    "atr_pct": 0.0723
+   },
+   "news": {
+    "n_articles": 40,
+    "headlines": [
+     {
+      "title": "Is Okta a Buy After Its Q3 Report?",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakRMaHFhVU4wQUdEbmtTV0oyQm85RXhJSUx4MUZLb3VOZjN3dWZoa0VidTFzZzkzaUFwbEdvaG5CMEN0YUxTU2RHekRNZmlhdlYtS3Q2TDZfbGlJRlg1MXdUemNnOFF6b3dkWHV2eXRaNjlFTUlUc3pnRHF6M0lmR0Z6OUZHYzVELTdz?oc=5",
+      "published": "2026-12-02T16:37:03+00:00",
+      "sentiment": 0.296
+     },
+     {
+      "title": "Okta, Inc. Stock 12\u2011Month Price Target Raised to $225, Implies 9% Upside",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWjRjUEI4SHVjVmwzMlpOcG9mWjY3ZG9ZcnVLNUpfQVAxVnhWLUtrdkNSS19XR09INUpRY19XTXJ3WGhPVFdOcnp1dW5oUUVSdERyblNjdUN1bUhjdlY4dFZpWG84bGozbkJFN1hONTFaWGlYSlJBbmMxVXRaY3lEV0NPRE53UjVrcmdCN01VMm1SR2lJemRuV0cyTEFrY3dCOFR4c1NrU3lia21QQ08zN1pEZVZPUkZpWm1iWXdrSllPenlJRDljSw?oc=5",
+      "published": "2026-12-02T16:20:00+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Okta stock gains as Q3 earnings beat expectations",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRVhnUDRzUjRiOXdrUDN1MXAwaGtaWXlXMlc3NFZITkRZSUZtT3FIcEJiM1NrbHFHYzFDLS1lRGR2eDNLeldKN3hmQXFOMVJEV3hlZEdlaWtRS3hIdHlMcHo0MWZSdVh1RjhVRmx5LWJmNlByR0oxMzhpZVJqMENPanF5RzN5TEo3b2ZQSFU0OWVZREVCcjJZaEZHWU5EbmRvaXctaXBVTllUdw?oc=5",
+      "published": "2026-12-02T15:27:08+00:00",
+      "sentiment": 0.637
+     },
+     {
+      "title": "Okta Stock Slumps After \u2018Solid\u2019 Q3 Results: Stifel Says Wall Street\u2019s Bar Was Too High, While Citi Watches For \u2018More Visible And Durable Topline Inflection\u2019",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPZEJCRUplWGZodXg2NHFpTDVDNXpYOFN3Mmhadm5qbGttc24zSnhyMlB3X2lfYlhnVlhoZVJpRkJzdFdCUWYzQmJKVWNyMUdPR3UwZkJUbVBucUY2Sl83U2NGZmNpdklQSzZNclJLMDZORkNSRXlVS3phNWY4Z18zNWM3VlFVc3hyS05LbmpEbU5vcUJ4NndzcGEtU3Z2Sms1UjVFM0lfZVF2WmdCLUlHSDB5RElYZWs2c09wY3hFbkNfRXFiUlE3bkdKVkF0VkZnSkpTNVY5WkZ6SjFERDBNczBpX3J0aEVhWXlZVWItQXpIWms0Y2J4U1ZGbkw4Z251azdkM0YzT3JsZ1hBLXR2UWZoR2FiZVV6aGVOdDE0d2JzYUYzbEpCSGJZX0otRm1qbFZCeHlB?oc=5",
+      "published": "2026-12-02T15:22:08+00:00",
+      "sentiment": -0.494
+     },
+     {
+      "title": "Why is Okta stock sliding today?",
+      "source": "Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYTF4cjZ6WUloM093LXhiRThKT1AxdmpidXRtVThJMktOb0NyM0syaFNjR093UDR6bzRWTWZSbFhVWE0tcFNwOFpWUWJpV29ZWWRYdFAyQWZDNDhuZ1NZdFlLMUdJb1Rna3V0MXMyX0JWQWRfSnJfQzdPajNsVzBYZlgyNGxhbTNUOHRwRDdKX1dTT2pPUmRBbA?oc=5",
+      "published": "2026-12-02T14:45:57+00:00",
+      "sentiment": 0.0
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    170.42,
+    170.6,
+    167.6,
+    172.74,
+    171.11,
+    166.5,
+    186.45,
+    190.45,
+    188.12,
+    190.02,
+    182.37,
+    191.33,
+    196.62,
+    205.36,
+    206.64,
+    195.19,
+    202.18,
+    204.88,
+    209.11,
+    212.63,
+    211.49,
+    218.29,
+    218.67,
+    218.0,
+    220.21,
+    232.13,
+    227.08,
+    226.53,
+    211.91,
+    208.52,
+    187.26,
+    189.93,
+    194.02,
+    208.64,
+    201.33,
+    213.05,
+    220.01,
+    226.07,
+    222.66,
+    221.86,
+    208.24,
+    184.87,
+    189.68,
+    191.05,
+    171.16,
+    168.69,
+    177.57,
+    178.36,
+    182.25,
+    182.54,
+    182.87,
+    178.22,
+    174.54,
+    195.61,
+    206.85,
+    191.46,
+    206.28,
+    198.12,
+    201.77,
+    207.46,
+    216.2,
+    206.28,
+    214.25
+   ]
+  },
+  {
+   "symbol": "CRL",
+   "name": "Charles River Laboratories",
+   "sector": "Health Care",
+   "price": 363.47,
+   "final_score": 0.8376,
+   "model_score": 0.8998,
+   "news_score": 0.1776,
+   "forecast": {
+    "2w": {
+     "q10": -0.0867,
+     "q50": 0.0162,
+     "q90": 0.1205,
+     "p_beat_nifty": 0.5642
+    }
+   },
+   "reasons": [
+    "Up +8.1% over the last week",
+    "MACD positive: short-term momentum turning up",
+    "Strong 6-month momentum (+102%, top 0% of universe)",
+    "Outperforming S&P 500 by +28% over 3 months",
+    "Price above rising 200-day average (uptrend, golden-cross alignment)"
+   ],
+   "risk": {
+    "volatility_63d": 0.5127,
+    "atr_pct": 0.0411
+   },
+   "news": {
+    "n_articles": 22,
+    "headlines": [
+     {
+      "title": "Charles River Laboratories at Evercore HealthCONx: recovery gains pace By Investing.com",
+      "source": "Investing.com India",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVGtBZjNYZzdrX0p0UjM0Y21tTEtQQXZUOUZNNUM1ekpFYUxhWEJ4TEpZU01RM250eWNjelA0eUpBQXRyTWZPVDN2QlByYmpTS0Fydk9jYW5MdmdOeXNtWWMzXzhfZ2JuekU5OWZWWXE0T3IwekM0cWlONWo1b3Z6bUJLNklqanRfTjdPTzhDR20weTJlZHYyZldheE1MeDQ0aGtxNXpteFVleGFiV2RzTVdldWN3LXE4bUpTd0tsUDFRNnZNdmxhZ1VB?oc=5",
+      "published": "2026-12-02T16:22:07+00:00",
+      "sentiment": 0.296
+     },
+     {
+      "title": "Charles River Laboratories (CRL) Stock Looks Reasonable Following A 97% Run",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMHFmSjZxQjA3SmdHeEd0X0RuZEFmTWcyUkg5TDZCMTFIZ0NwcWxWYlRZNmJKMlVoa0xweUxoMUJmN2EtMHZmMGpzR0I0cDU4d29RT2xWYVBqdHFieEYxSlhoeWxLRU5fUUdoWVNPV1FETHNZcHFOTUV3RWJGSC1CTXZsaFU4MG5QTGkzUWNFbDR4V09obDVBZjFQVlhmdjcyRnNF?oc=5",
+      "published": "2026-12-02T15:13:57+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Charles River Laboratories stock forecast: Bullish momentum could persist unless $372.38 resistance holds",
+      "source": "Traders Union",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUHJMUVoxb1JIdXRKVHFUT2NCODNibWtrVTB4YWVJRXMySm5UdUtDNnJ1YVhYTGdFM3J2LWY0eDZLMTU3eGY4QVREVlc4REx3YmZVSDBIcUpMb0x2M1l3VHhRVEh1b2xKS1BrS0JJQjhlaUtNd1JTeWcxZkhkaXlyMU9MZ0N4TWMyOTlOeS00SDRxa1FqX1A1YzEwRQ?oc=5",
+      "published": "2026-12-02T14:58:33+00:00",
+      "sentiment": 0.459
+     },
+     {
+      "title": "Form 4 Charles River Laboratories International, Inc: Victoria L. Creamer (EVP & Chief People Officer) For: 27 November",
+      "source": "Investing.com UK",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNbFR3clhfZFNuSXhtX2Zyd3VSaG14bjZDZ25IaTZlVnFLbm9MSHhzcVhrMUpsa1NwZDBMYUdNVDBhLVJxemJBWjdiZXdHTTZmOWFBd0VCVG9aRXB1YllFclNVUnppa2x1OUdBVlVfY1F4WWN5U2xIS0pRbnBpWkluX3BZQ0laUnhzUVpzSmI4SkVDOGZwMWJ4UUM3VWFlSGZmMDZxM0h2aE1nZFJUMURyZk1RS19rRUNNTHVpRVBfc2JSM0xZZm9tdjYzcG9ZMm1tS0dQZWs5Y05oejVCTjhVTkh0aWdsX2NFMWUxaXEyZTFib0lXMVRkbjRRcWhyeDhhMG5B?oc=5",
+      "published": "2026-12-02T10:32:57+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Charles River Laboratories International (CRL) Expands Microbial Capacity, Is The Stock Fully Valued?",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNd3pIYllfNTJZQXlfZGtrdmhvN0pZd3NkYnBmeU9nRno2SDVleHJoQXFRT25PcTYwWHRseE9DRzBFOEJ0S21ZOXRncnhTNDZDQk1Vdk9rTldlR01CcG42dnVHTHF6UnBiTXR1VEM5RHhPNEVMSS0tb1VMMlk1ZldUYjRGeV9lc0U2STM3OUI3bURXQ2g3MkdFQmtpVDM5dzh3dzh3Wmo4WVVCblFBQmc?oc=5",
+      "published": "2026-12-02T10:09:20+00:00",
+      "sentiment": 0.556
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    293.35,
+    288.5,
+    280.76,
+    278.35,
+    273.0,
+    278.26,
+    273.11,
+    272.88,
+    273.41,
+    281.67,
+    278.06,
+    279.01,
+    285.11,
+    277.33,
+    294.44,
+    292.84,
+    294.59,
+    295.96,
+    295.01,
+    286.83,
+    290.19,
+    310.77,
+    304.96,
+    300.3,
+    298.0,
+    301.79,
+    301.86,
+    299.02,
+    302.0,
+    306.24,
+    300.15,
+    300.02,
+    315.45,
+    344.87,
+    339.66,
+    345.37,
+    357.27,
+    358.84,
+    373.98,
+    376.1,
+    359.41,
+    338.54,
+    351.87,
+    326.29,
+    313.02,
+    337.52,
+    353.34,
+    345.8,
+    342.69,
+    340.81,
+    337.97,
+    335.52,
+    332.16,
+    333.25,
+    327.93,
+    314.32,
+    338.26,
+    336.13,
+    332.08,
+    337.39,
+    346.64,
+    344.8,
+    363.47
+   ]
+  }
+ ],
+ "backtest": {
+  "horizon": "2w",
+  "period_start": "2021-11-23",
+  "period_end": "2026-11-17",
+  "n_weeks": 251,
+  "avg_pick_return": 0.0070215094888810324,
+  "avg_pick_excess": 0.0028292748886528853,
+  "avg_universe_return": 0.005297506834101388,
+  "avg_benchmark_return": 0.004192234600228147,
+  "pick_hit_rate": 0.5139442231075697,
+  "pick_beat_benchmark_rate": 0.4926958831341301,
+  "weeks_top5_beat_benchmark": 0.5338645418326693,
+  "mean_ic": 0.006883323867364607,
+  "ic_t_stat": 0.379265711642647,
+  "q10_q90_coverage": 0.8522753446744102,
+  "chained_cagr_picks": 0.12596907713939665,
+  "chained_cagr_benchmark": 0.09605608413741451,
+  "decile_excess": {
+   "0": 0.0015719063173623604,
+   "1": 0.00127924298154247,
+   "2": 0.000795478348697476,
+   "3": 0.00048421888916134586,
+   "4": 0.0004987643070638401,
+   "5": 0.0012969074670839283,
+   "6": 0.001228387757664391,
+   "7": 0.0014522986134907685,
+   "8": 0.0013169184193266442,
+   "9": 0.0010904352256288687
+  },
+  "trend_check": {
+   "top5": {
+    "downtrend": {
+     "n": 274,
+     "avg_excess": 0.007064188983913301,
+     "avg_return": 0.015713699187462914,
+     "share_positive": 0.5985401459854015,
+     "p10_return": -0.0932018018823854
+    },
+    "no_downtrend": {
+     "n": 479,
+     "avg_excess": -0.0010026548110917822,
+     "avg_return": 0.000639906479511976,
+     "share_positive": 0.4968684759916493,
+     "p10_return": -0.1109350649854378
+    }
+   },
+   "high_score": {
+    "downtrend": {
+     "n": 9074,
+     "avg_excess": 0.005074611185756891,
+     "avg_return": 0.014500324937711636,
+     "share_positive": 0.594225258981706,
+     "p10_return": -0.07637847544120907
+    },
+    "no_downtrend": {
+     "n": 17864,
+     "avg_excess": -0.0004245864461386597,
+     "avg_return": 0.0017410207444108513,
+     "share_positive": 0.5115875503806538,
+     "p10_return": -0.08211726316975126
+    }
+   }
+  },
+  "round_trip_cost": 0.002
+ }
+}
