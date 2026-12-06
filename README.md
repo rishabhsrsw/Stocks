@@ -1,6 +1,6 @@
 # NSE Weekly Picks
 
-A self-updating site that tracks Indian stocks (Nifty 200 by default) and, every week, publishes the
+A self-updating site that tracks Indian stocks (Nifty 500 for the weekly picks, Nifty 200 for the daily ones) and, every week, publishes the
 **5 stocks most likely to do well over the next 5 months**, with 3-, 4- and 5-month forecasts for each.
 
 It combines three sources:
@@ -51,7 +51,7 @@ average buy price and optionally the buy date. For each one it shows:
 * how each verdict actually performed in the backtest, so you can judge how much to trust it
 
 Verdicts are forward-looking: the buy price is only used for P&L and tax, because what you paid doesn't change what the
-stock does next. Picks still come from the Nifty 200, but the holdings review covers **every NSE- and BSE-listed company**:
+stock does next. Weekly picks come from the Nifty 500 (the scheduled run passes `--index nifty500`; the command-line default and the daily picks stay on the Nifty 200), and the holdings review covers **every NSE- and BSE-listed company**:
 
 * Nifty 500 stocks (`--coverage`) are scored with 12 years of history, as the model was trained and tested on.
 * Every other listed company (the full NSE list including SME, plus BSE-only companies, matched by ISIN) is scored each
@@ -109,7 +109,7 @@ python -m http.server -d docs 8000   # open http://localhost:8000
 ```
 
 Options: `--index nifty500` (wider universe, slower), `--no-news`, `--no-fundamentals`, `--no-backtest`.
-A full run on Nifty 200 takes about 10–20 minutes, mostly model training.
+A full run on Nifty 200 takes about 10–20 minutes, mostly model training; Nifty 500 takes longer (the weekly workflow allows 150 minutes).
 
 ## Run it automatically every week (free, on GitHub)
 
