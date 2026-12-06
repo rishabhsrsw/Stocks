@@ -691,16 +691,16 @@ function renderHoldings() {
       const price = latest(h.symbol, DAILY && DAILY.prices && DAILY.prices[h.symbol]);
       const c = document.createElement("div");
       c.className = "card";
-      let money = "";
+      let figures = "";
       if (price) {
         const v = price * h.qty, pnl = v - h.price * h.qty;
         cost += h.price * h.qty; value += v;
-        money = `<div class="kv"><div>Price<b>${money(price, 2)}</b></div><div>Your avg<b>${money(h.price, 2)}</b></div><div>Qty<b>${num(h.qty)}</b></div>
+        figures = `<div class="kv"><div>Price<b>${money(price, 2)}</b></div><div>Your avg<b>${money(h.price, 2)}</b></div><div>Qty<b>${num(h.qty)}</b></div>
           <div>Value<b>${money(v)}</b></div><div>Profit / loss<b class="${cls(pnl)}">${pnl >= 0 ? "+" : "−"}${money(Math.abs(pnl))}</b></div><div>Return<b class="${cls(pnl)}">${pct(pnl / (h.price * h.qty))}</b></div></div>`;
       }
       c.innerHTML = `<div class="rank">${esc(u.exchange ? u.exchange + ": " : "")}${esc(h.symbol)}</div><h3>${esc(u.name)}</h3>
         <p class="muted">${u.kind && u.kind !== "stock" ? "Fund with not enough trading history yet for a trend summary." : "No verdict: not enough recent trading history (listed less than a year ago, suspended, or rarely traded)."}${price ? "" : " No recent price either."}</p>
-        ${money}<button class="link" data-remove="${i}">Remove</button>`;
+        ${figures}<button class="link" data-remove="${i}">Remove</button>`;
       cards.appendChild(c);
       continue;
     }
@@ -928,7 +928,8 @@ loadData().then(({data: d, stale}) => {
     : `<tr><td class="muted">The track record fills in as weekly picks age.</td></tr>`;
   document.getElementById("h-cards").innerHTML = '<p class="muted">Loading stock data…</p>';
   // Older data files carried the stock list inside latest.json.
-  loadData("stocks").then(({data}) => setupHoldings(data)).catch(() => setupHoldings({as_of: d.as_of, stocks: d.stocks || []}));
+  // Only a failed download falls back to the old format; a bug while drawing the holdings must show up, not be hidden.
+  loadData("stocks").then(({data}) => data, () => ({as_of: d.as_of, stocks: d.stocks || []})).then(setupHoldings);
   loadData("daily").then(({data}) => renderDaily(data)).catch(() => {}).finally(() => { whenVisible("holdings", refreshLive); livePicks(); });
 }).catch(e => {
   const b = document.getElementById("err");
