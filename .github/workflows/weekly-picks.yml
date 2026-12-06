@@ -7,7 +7,7 @@ on:
     inputs:
       index:
         description: "Universe (nifty100 | nifty200 | nifty500)"
-        default: "nifty200"
+        default: "nifty500"
 
 permissions:
   contents: write
@@ -37,7 +37,7 @@ jobs:
       - name: Generate picks
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}  # optional: enables the Claude news analyst
-        run: python -m stockpicker run --index "${{ github.event.inputs.index || 'nifty200' }}"
+        run: python -m stockpicker run --index "${{ github.event.inputs.index || 'nifty500' }}"
       - name: Save market history
         if: always()
         uses: actions/cache/save@v4
