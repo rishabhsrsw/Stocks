@@ -1,0 +1,475 @@
+{
+ "market": "US",
+ "generated_at": "2026-12-08T08:02:46+00:00",
+ "as_of": "2026-12-07",
+ "horizon_days": 10,
+ "eligible_size": 470,
+ "picks": [
+  {
+   "symbol": "KMI",
+   "name": "Kinder Morgan",
+   "sector": "Energy",
+   "price": 33.03,
+   "final_score": 0.9059,
+   "model_score": 0.9766,
+   "news_score": 0.246,
+   "forecast": {
+    "2w": {
+     "q10": -0.0693,
+     "q50": -0.0206,
+     "q90": 0.0515,
+     "p_beat_nifty": 0.6509
+    }
+   },
+   "reasons": [
+    "Up +3.3% over the last week",
+    "MACD positive: short-term momentum turning up",
+    "Outperforming S&P 500 by +10% over 3 months",
+    "Price above rising 200-day average (uptrend, golden-cross alignment)",
+    "Trading within 5% of its 52-week high"
+   ],
+   "risk": {
+    "volatility_63d": 0.2558,
+    "atr_pct": 0.0227
+   },
+   "news": {
+    "n_articles": 40,
+    "headlines": [
+     {
+      "title": "KMI Dec 2027 35.000 call (KMI271217C00035000) interactive stock chart",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GQlFwV040QTVhdklKMGUyN0xSY0REZmNwcW1PSDJRU0o5SXRUenhWRnZ1Q1d5ckMyeGVNQlYwdWZzajFOQ1NIMGxJdXFZMHhrY3JJdkZoTDlVNGdQdXZ0QllERXN5dnUtRkdRRQ?oc=5",
+      "published": "2026-12-07T22:57:39+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "KMI Dec 2027 28.000 call (KMI271217C00028000) stock historical prices and data",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwUi1RSXRMMV9hLW9YRDM1RVVvQ0k1WTQ2Tmp0UXgzWlF6VC04bl9RRy1ael91WVdiR2Q2OEZNaFlsV0R0Zkk2S2dDTG9uc1p6emg0QndwdXpEWHFVb3ozc3VOWVRXVkIzbDNlc25RcjhTUVFU?oc=5",
+      "published": "2026-12-07T22:56:19+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "KMI Dec 2026 34.000 call (KMI261224C00034000) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ySjUxdlJGZnJuY05GTW5CUDhoMnRlQmV0RW4tTG40bVpuVS0xYk5kOWhuZTZSMkI1c1J5bkJiS3BCQUlFNVlMdHYza0pDWjlSQkRua3FHUG9XXzZMckVCQlp6QUg?oc=5",
+      "published": "2026-12-07T17:37:43+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "KMI Dec 2026 36.000 put (KMI261231P00036000) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TZGRGMG9oLUExY0Q0NGU5OHpjRlpmTk9HWUlnTG53bjduOE5SalE1U2xlOGhzeGJ3dm5pYTZDQVlob1pQRFU3RjFySDNTWFlwNkFGTWdJY3g3aEVVcnBRZ0hQZ3g?oc=5",
+      "published": "2026-12-07T15:25:16+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "KMI Jun 2027 38.000 call (KMI270617C00038000) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5GNmlDd0xSNTZIbUxFMVdMZ1I0QUgyX184VllEQk9ncFJQQ3FsYjctNjZyWnd1cTRBbWpEdXhobXpiX0taaXZKMVhONWNtUmxSbDJ1Y1R0RlFZNll0VFMyQ1VFZkw?oc=5",
+      "published": "2026-12-07T13:45:11+00:00",
+      "sentiment": 0.0
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    31.13,
+    30.68,
+    30.59,
+    30.69,
+    30.5,
+    30.46,
+    31.03,
+    31.56,
+    31.44,
+    30.99,
+    31.09,
+    30.98,
+    30.48,
+    30.36,
+    30.18,
+    29.88,
+    30.26,
+    30.8,
+    31.13,
+    31.88,
+    31.54,
+    31.97,
+    32.2,
+    32.79,
+    33.14,
+    33.06,
+    32.53,
+    33.9,
+    33.1,
+    33.27,
+    33.67,
+    33.42,
+    34.13,
+    33.64,
+    33.55,
+    33.26,
+    33.67,
+    33.57,
+    32.71,
+    32.87,
+    31.52,
+    30.19,
+    29.96,
+    30.57,
+    31.19,
+    31.59,
+    32.01,
+    31.92,
+    31.42,
+    31.7,
+    31.36,
+    31.09,
+    30.36,
+    30.57,
+    31.08,
+    31.69,
+    32.07,
+    31.98,
+    32.82,
+    33.5,
+    33.11,
+    33.23,
+    33.03
+   ]
+  },
+  {
+   "symbol": "ACGL",
+   "name": "Arch Capital Group",
+   "sector": "Financials",
+   "price": 105.11,
+   "final_score": 0.8965,
+   "model_score": 0.9659,
+   "news_score": 0.2379,
+   "forecast": {
+    "2w": {
+     "q10": -0.075,
+     "q50": -0.0205,
+     "q90": 0.0561,
+     "p_beat_nifty": 0.6325
+    }
+   },
+   "reasons": [
+    "Short-term dip (-3.7% this week) inside a long-term uptrend",
+    "Outperforming S&P 500 by +16% over 3 months",
+    "Price above rising 200-day average (uptrend, golden-cross alignment)",
+    "Lower volatility than most peers"
+   ],
+   "risk": {
+    "volatility_63d": 0.2099,
+    "atr_pct": 0.0217
+   },
+   "news": {
+    "n_articles": 19,
+    "headlines": [
+     {
+      "title": "ACGL Jan 2027 100.000 put (ACGL270115P00100000) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VZ1ZCX2Y3ajdxaFJQeDBQaGlEVFF6NE82TnJEWWdtbWFNdkVqckFFQ0JHc3psNnFjMFFlRDVDdXhHMFh4cUtFS2pDUktfejg4T1pFbER1UUpJS3h4RXBwTGNxVXA1Zw?oc=5",
+      "published": "2026-12-05T05:34:35+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Arch Capital (ACGL) Upgraded to Buy: Here's What You Should Know",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZXN6Q1dCMEFjUjQ2V2N0RUxubVRuVU8zQ2ZDV1ZDRWQ4aVMzZmU2bXJ5LWJBYmlYNDBCTDRyUjYzRmdQNWtMWWloTmpGN0VuZTZXbk5MWWZ2V3lIMVd6MlJWbTNvU1lpZkowclNtOGIyaVFEUjk2b05sbjU2d1FkbWZLSkZtU2FCa0hMX016WEdhV3NPUENRTnd2SQ?oc=5",
+      "published": "2026-12-04T16:00:06+00:00",
+      "sentiment": 0.691
+     },
+     {
+      "title": "ACGL vs. TKOMY: Which Stock Is the Better Value Option?",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQUszX2o3b19WSy1VZkJhcURnT1dTODA3YkhUZ2hzU0ZhMnpyTmhIZGVZenMzaDVCMnNPNEY5VHV5TTBaUjVBTWkyblp5bzZHNnFyOVNDaTNHMGpMS0FiWTVPRi1KNFFRLS1pZk1VZ25FSnEyckhlaWtoTUdLYTdNdldUbzZuSEtIbGxBYTdIUE5Na3FkRmhNeC1vOEZLcWcyRWZZ?oc=5",
+      "published": "2026-12-04T15:40:02+00:00",
+      "sentiment": 0.649
+     },
+     {
+      "title": "Top Arch Capital Group (ACGL) Competitors 2026",
+      "source": "MarketBeat",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObnFOOE9mNjVLTWwtdWNwN0hpb3NwYWtrVUhGSk54V3M0aXZJOEpvQTVlLWtmZ3NMaEJvZjB5UVBYX09rVVpwOTVERkNlMW9aalBPbTA0TDhyYm5FZmljLTc0MU1ZZUxZYWk0RS1iVDFQTXBBdVJhN0JRMDdxSVVVLQ?oc=5",
+      "published": "2026-12-04T08:00:00+00:00",
+      "sentiment": 0.202
+     },
+     {
+      "title": "FY2026 Earnings Estimate for ACGL Issued By Zacks Research",
+      "source": "MarketBeat",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZHRNdk5DUTEzLUpYRHhkMl9JWGQ1RHFpQnh6RnZfNUlZclRVRlhTdThZcE41d1Y5TTYteGwwczFxUWZpcDF5dkRhQUh5NlgwR2JNNzlmYjdwYTBVWnlmRzhGLVRnd3dxaHBaazZRMW43RUJPUVFtZnBPdFQ0NlNsVGR2cktab2lZeUI3MTNib3Vyb0duZVZ5UzlrQmoxZlRjMlgwRkJXWjBLbnBGSFU4TmRjV0J6ajZBWUVIanpxVQ?oc=5",
+      "published": "2026-12-03T12:01:13+00:00",
+      "sentiment": 0.0
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    96.12,
+    96.2,
+    96.09,
+    97.95,
+    97.04,
+    96.97,
+    96.7,
+    96.89,
+    95.78,
+    94.95,
+    95.16,
+    95.02,
+    94.66,
+    94.9,
+    95.12,
+    92.36,
+    94.26,
+    93.6,
+    94.36,
+    94.82,
+    94.33,
+    96.08,
+    95.57,
+    97.16,
+    96.85,
+    97.6,
+    99.31,
+    101.27,
+    100.48,
+    101.29,
+    100.28,
+    102.69,
+    101.69,
+    102.34,
+    100.34,
+    102.5,
+    103.94,
+    106.36,
+    109.31,
+    107.79,
+    110.68,
+    110.57,
+    107.28,
+    108.12,
+    109.14,
+    109.17,
+    109.24,
+    109.61,
+    110.89,
+    109.22,
+    108.62,
+    108.16,
+    108.82,
+    108.63,
+    109.69,
+    110.29,
+    110.33,
+    109.11,
+    105.62,
+    106.23,
+    104.36,
+    105.36,
+    105.11
+   ]
+  },
+  {
+   "symbol": "REG",
+   "name": "Regency Centers",
+   "sector": "Real Estate",
+   "price": 75.66,
+   "final_score": 0.8944,
+   "model_score": 0.9746,
+   "news_score": 0.1474,
+   "forecast": {
+    "2w": {
+     "q10": -0.0575,
+     "q50": -0.0201,
+     "q90": 0.0476,
+     "p_beat_nifty": 0.626
+    }
+   },
+   "reasons": [
+    "MACD positive: short-term momentum turning up",
+    "Volume 1.7x its 6-month average",
+    "Outperforming S&P 500 by +7% over 3 months",
+    "Volume 1.7x its 6-month average (accumulation)",
+    "RSI 54: momentum without being overbought"
+   ],
+   "risk": {
+    "volatility_63d": 0.1689,
+    "atr_pct": 0.0194
+   },
+   "news": {
+    "n_articles": 39,
+    "headlines": [
+     {
+      "title": "REG - RNS - Final Announcement Released",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd1o4OERWZHN3dnN0b0FUYVNuMkxGU3BMVHFWODlEOEhNMlExWHBHWmVDX3o5eHBvYkpjSUo3TzcxMWFXUVJsYjlkTWoxYWo5TXFnTTVGVUY1WUFndTV6ajc0dDlRRmJSOGxYaTZFZTYtQUVpN1NZTE5HdVJIM1o2RWl3TDVpbkN5OFR4dkUyaDFDbzhTejJlLUJobE9OMVpob3NwNnE0alk3SXYyMzZYXw?oc=5",
+      "published": "2026-12-07T18:30:11+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "REG - City Natural Res PLC - Sale of Shares from Treasury",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOa1IxdHF4ZU9kS2pPRWZnTXV1clJBeFlFSEtYZlJGWmJyS2x1Ri02QmRrM0ZFUnppOXhIYm5INVJhZFBVZHg0WUdmNEE3M0R2RkhfUVdwcmRiOHA1TFRiaEdGUHNLRERhVF9jampyMU5WZGdmeVQ0elM2Q204MTFVZGhiNk9PR2RvbTRHVXBCNE9QTC1ycklmWjZCYlBRRTZva1p4TWJET19BTHpJS1cyRVRxUkNCNnBnbERuVU5tSlM4ZVdrNWVLXw?oc=5",
+      "published": "2026-12-07T16:33:21+00:00",
+      "sentiment": 0.67
+     },
+     {
+      "title": "REG - Hollywood Bowl Group - Director/PDMR Shareholding",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcWUyRHdNM2Y4cUt2djZnRllWTnVidEdiVjY3bDhyMUhqQ295WGY0QUJFWDVia3JrNGwxNjl2MzF4ZFFBMmd2Z2NEQ1VpQ1VUZHhlY21zaHk2cU93bEhSaFR0c2psdWlPazNZNmxiNUF3MHRuckIyTHJwem1Pc2NUQ0c3WUZzV0VGWHdVb0tZZm5teF9XUWszN3VtbWhXbGVCd2pPR0RXZ3MtMlA0WmF3ZHNBbXBQRTJ1MHpCZ0VOOTF4VXM2U2c?oc=5",
+      "published": "2026-12-07T14:41:27+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Valiant Eagle Files $20M Reg A Tier 1 Offering Of Common Stock At $0.001 A Share",
+      "source": "Crowdfund Insider",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBKdDBHNFYzaEl5d1N3UURWckoyM2dPN2dxM3Q3UHpaV0p0QjdlcG54bDBMNklmZ3FiUUFpaGZSLWd0UGNUeWpuNDd3dzFMRTVGSjRZcWE1VTc0V3pEWEVVVV9oMXYtbkhybHZ3RXphQVUxb3pnOXZ4ajdB?oc=5",
+      "published": "2026-12-07T12:00:31+00:00",
+      "sentiment": 0.296
+     },
+     {
+      "title": "360 ONE Liquid Reg Gr (0P000101S1.BO) Stock Forum & Discussion - Yahoo Finance",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXUzhpanBYeTVzQ3RsblBwVjNsZXVkNDdoVXFWRVRBUjV1ZzFGd3IzeERLeEVYQndBdHRSQXM0cFJiM1RId3YtbkxaMlVrX0Y3MkVkSmdPb1BPNXVfcV8tNmJhd0s5azA0RGJB?oc=5",
+      "published": "2026-12-07T09:51:40+00:00",
+      "sentiment": 0.0
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    74.58,
+    74.56,
+    74.62,
+    74.53,
+    74.05,
+    73.26,
+    73.12,
+    72.95,
+    72.92,
+    73.53,
+    72.73,
+    72.92,
+    73.23,
+    73.33,
+    72.66,
+    71.88,
+    71.8,
+    71.6,
+    71.33,
+    71.42,
+    70.8,
+    71.48,
+    72.05,
+    71.71,
+    71.65,
+    71.77,
+    73.04,
+    73.24,
+    72.41,
+    73.2,
+    72.22,
+    74.38,
+    73.98,
+    73.67,
+    74.28,
+    73.19,
+    74.98,
+    74.59,
+    75.58,
+    75.17,
+    76.84,
+    76.28,
+    74.84,
+    76.11,
+    76.54,
+    76.18,
+    75.74,
+    76.11,
+    76.58,
+    75.42,
+    75.18,
+    74.04,
+    73.64,
+    73.73,
+    74.94,
+    75.52,
+    75.78,
+    73.87,
+    73.8,
+    74.75,
+    75.05,
+    76.22,
+    75.66
+   ]
+  }
+ ],
+ "backtest": {
+  "horizon": "2w",
+  "period_start": "2021-11-29",
+  "period_end": "2026-11-20",
+  "n_weeks": 251,
+  "avg_pick_return": 0.0053370995609133415,
+  "avg_pick_excess": 0.0012230912176353704,
+  "avg_universe_return": 0.005259398067667276,
+  "avg_benchmark_return": 0.004114008343277971,
+  "pick_hit_rate": 0.5298804780876494,
+  "pick_beat_benchmark_rate": 0.4833997343957503,
+  "weeks_top5_beat_benchmark": 0.49800796812749004,
+  "mean_ic": -0.011700858457363739,
+  "ic_t_stat": -0.6472314461515742,
+  "q10_q90_coverage": 0.8345637307407102,
+  "chained_cagr_picks": 0.16264527843978938,
+  "chained_cagr_benchmark": 0.09181489875675264,
+  "decile_excess": {
+   "0": 0.00266204418478474,
+   "1": 0.002410203923658237,
+   "2": 0.0010571654873024747,
+   "3": 0.0013915863659178002,
+   "4": 0.000997507124220975,
+   "5": 0.0016729230026291343,
+   "6": 0.0007212921974966716,
+   "7": -0.00040454321108969145,
+   "8": -0.0010605316274586096,
+   "9": 0.0019505259420631567
+  },
+  "trend_check": {
+   "top5": {
+    "downtrend": {
+     "n": 249,
+     "avg_excess": 0.007230691547775894,
+     "avg_return": 0.011783256074768595,
+     "share_positive": 0.5502008032128514,
+     "p10_return": -0.09006984784719034
+    },
+    "no_downtrend": {
+     "n": 504,
+     "avg_excess": -0.002090043404018191,
+     "avg_return": 0.0018072973008769076,
+     "share_positive": 0.5198412698412699,
+     "p10_return": -0.10599703727850916
+    }
+   },
+   "high_score": {
+    "downtrend": {
+     "n": 8982,
+     "avg_excess": 0.004042099771656989,
+     "avg_return": 0.01018662839280911,
+     "share_positive": 0.558895568915609,
+     "p10_return": -0.08552717894185848
+    },
+    "no_downtrend": {
+     "n": 19252,
+     "avg_excess": -0.0018392379669694252,
+     "avg_return": 0.0019728759601752343,
+     "share_positive": 0.5105443590276335,
+     "p10_return": -0.07742191605533495
+    }
+   }
+  },
+  "round_trip_cost": 0.002
+ }
+}
