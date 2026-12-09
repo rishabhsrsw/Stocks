@@ -1,0 +1,471 @@
+{
+ "market": "US",
+ "generated_at": "2026-12-09T07:17:54+00:00",
+ "as_of": "2026-12-08",
+ "horizon_days": 10,
+ "eligible_size": 470,
+ "picks": [
+  {
+   "symbol": "TWLO",
+   "name": "Twilio",
+   "sector": "Information Technology",
+   "price": 184.47,
+   "final_score": 0.8935,
+   "model_score": 0.986,
+   "news_score": 0.0473,
+   "forecast": {
+    "2w": {
+     "q10": -0.1071,
+     "q50": 0.0293,
+     "q90": 0.1477,
+     "p_beat_nifty": 0.581
+    }
+   },
+   "reasons": [
+    "MACD positive: short-term momentum turning up"
+   ],
+   "risk": {
+    "volatility_63d": 0.6791,
+    "atr_pct": 0.05
+   },
+   "news": {
+    "n_articles": 40,
+    "headlines": [
+     {
+      "title": "Our Twilio Stock Pick Keeps Rising\u2014and Is Now in the S&P 500. Hold It.",
+      "source": "Barron's",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcjhjOFlCQk9zcy1nM1k0MVFfbVpWTnRkZWIzbWVpbGhmWDBydmVKQm5yN2I3VExkTDFZc0hEZTlhMVdBelFLZmRSTzJhX2g3XzNXemM3c3ZkRTNERUdkcldtVHppOVJFM3ZWaWEtRk1mQWdDWlRIeUdTbmsxMG00ZW9rYWhsMVBs?oc=5",
+      "published": "2026-12-09T06:17:00+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "TWLO Jan 2029 320.000 call (TWLO290119C00320000) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xRVhYQ3lUZFFzN09oY3VOenptRHRWVm95a1ppckR2VmNENzRpSGszWTBPbHc3MXFFSVQ0ZTdOMm9ZSXhOMkJTaHpnYU1aZVBfR0xFVHNtLXZJblVGWktKREI3YWRvdw?oc=5",
+      "published": "2026-12-08T04:17:51+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "TWLO Feb 2027 430.000 call (TWLO270219C00430000) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53eWxhNU9FOU1rbnhkTnJ2VzV5LUZqX2Z3Zk5nSmhCMjN4N21lMkFtNlRFM1FaTXhXd01oWUVrMmtyaDV3T2dLbHFQZFNrWGJCSWNpMkRDckk4U2pXNHFTbms4akhPZw?oc=5",
+      "published": "2026-12-06T14:57:35+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "TWLO Dec 2026 177.500 put (TWLO261211P00177500) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uSFhrenVoeE40ckNDTWRQZUQ3Y3g2RjRRZWRhTHpodWJYMnNkNHlIRzJiQ2xkLVZCVnA2N1FqNVdRTHhTWk9Wc0E0RHQ1MnpOZnRCYk84OGJzYjNFMk5jakpaOC16dw?oc=5",
+      "published": "2026-12-05T23:51:54+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "TWLO Dec 2026 172.500 put (TWLO261211P00172500) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42VVZYaEtyLWlKUEpuNjY4TklNMzFHZ3pZR1R0ODN3a0VKUkc2S3d3bmRtRzBjNXBwclZxOVNxNU83U1lQczAwTEhIMm9CRG91YUJ2RjRSWDVLNnpPRFdmWlZqc2dxdw?oc=5",
+      "published": "2026-12-05T23:47:35+00:00",
+      "sentiment": 0.0
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    231.13,
+    227.35,
+    231.88,
+    242.16,
+    238.88,
+    246.24,
+    243.84,
+    266.06,
+    284.53,
+    290.7,
+    299.66,
+    275.8,
+    286.98,
+    290.78,
+    292.46,
+    301.27,
+    294.58,
+    300.91,
+    280.41,
+    273.0,
+    275.77,
+    289.47,
+    282.66,
+    281.59,
+    271.12,
+    273.4,
+    244.37,
+    257.29,
+    258.69,
+    266.68,
+    253.63,
+    261.79,
+    263.65,
+    254.56,
+    253.77,
+    241.9,
+    205.03,
+    207.6,
+    213.77,
+    213.5,
+    200.96,
+    202.02,
+    206.64,
+    214.21,
+    219.48,
+    212.21,
+    211.21,
+    199.42,
+    194.13,
+    195.93,
+    178.78,
+    172.1,
+    184.43,
+    180.61,
+    180.79,
+    185.61,
+    187.48,
+    191.81,
+    194.1,
+    192.28,
+    188.73,
+    182.08,
+    184.47
+   ]
+  },
+  {
+   "symbol": "SWK",
+   "name": "Stanley Black & Decker",
+   "sector": "Industrials",
+   "price": 107.15,
+   "final_score": 0.8929,
+   "model_score": 0.9886,
+   "news_score": 0.0199,
+   "forecast": {
+    "2w": {
+     "q10": -0.0622,
+     "q50": 0.0272,
+     "q90": 0.1068,
+     "p_beat_nifty": 0.5814
+    }
+   },
+   "reasons": [
+    "Short-term dip (-3.9% this week) inside a long-term uptrend",
+    "Strong 6-month momentum (+36%, top 9% of universe)",
+    "Outperforming S&P 500 by +23% over 3 months",
+    "Price above rising 200-day average (uptrend, golden-cross alignment)",
+    "RSI 49: momentum without being overbought"
+   ],
+   "risk": {
+    "volatility_63d": 0.3867,
+    "atr_pct": 0.0343
+   },
+   "news": {
+    "n_articles": 40,
+    "headlines": [
+     {
+      "title": "Stanley Black & Decker Inc. stock underperforms Tuesday when compared to competitors",
+      "source": "MarketWatch",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSG5SNlc1dk5ibXVBcE5nQ3ZhYTJHb2V4NTdfNl9FTXozcm9aeGFHVkR5RmtMRUowOC1Nem85UFRDLXl4aHY5MkNieWtyZExlUWpkSUhkelZHYjBWU1dFbFdmWnFIYkRZN3I2QmpGZmptQkhneGtrQmhQUjl2aFIybGVpSHVOVkVPVlAteEtzbHNWQnc1MkNUZ2FqbkVtQkRJTjM2eG1YNWtLOHR1UUEwZXJycWhVWTRpaVZ4RHl3eFdQaDFLN0h1RHJ3SXM5Z09TWUtmWjBqc194TDE4bXZlV2RQd29HNk1OSkluRVA4aHE?oc=5",
+      "published": "2026-12-08T22:13:00+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Stanley Black & Decker Completes Sale of Excel Industries to Bad Boy Mowers",
+      "source": "Briefs Finance",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN3M4T1RIYUhsZEMwQlVVamVBRFdKbHU3WTRwZUZocWZqWkdLbUVPN3lYTF85bFBUUEUxdGFXRURYbEk2WEJxaEREcFQ5OFJIdHRKNDV5VUEyUGM0RDlXR3FrckJCR05HMmJmOC0xRlN2S1pWRUlGSWJFRy1PVzBBWTZuUF9UU1ZfM2k4UDFwckpJQQ?oc=5",
+      "published": "2026-12-08T14:25:00+00:00",
+      "sentiment": -0.128
+     },
+     {
+      "title": "SWK Dec 2026 125.000 call (SWK261218C00125000) interactive stock chart",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mNmtwYlQtZWhsRGxveWRjVDBtVnhMOWd0V3drWDYyQ19xWjhrUFROVmJXVTBkUVNIT0lGc29NV1EwMEx0R2JNdjZaWmFiNjNpQThPb2x0VmFiYTJSd0p6NWRYUjB0QnJMSDV6SQ?oc=5",
+      "published": "2026-12-08T04:58:16+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Stanley Black & Decker, Inc. (SWK) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90UGpaVkR1d0Z3WGlRdTBLVy1zSUh4ODVtTHJkYS1rVG9KRTZQdEtzR0txMC1XSlR4STdaMXp0cEZPbFJ5c0pBaXpfNU5UaTlp?oc=5",
+      "published": "2026-12-07T23:26:58+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Stanley Black & Decker, Inc. Completes Sale of Excel Industries",
+      "source": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTmxtaVczNUhJSFA1VnkxeC1Va19vV2tMSGoyM1hZZUQxbUg1YUdGalU2ZVBmWHRXRm9LYzhJU0pQX2I0amM2WWgyb2pxMUVrNTRwWjdjU3B5NGptQm9VYTVkN2pZMmRVbmZTV1JXT0FJeThGaERfVDBPRktBaGllUkwwSDd1cko5emlYeG5XektqUQ?oc=5",
+      "published": "2026-12-07T21:58:00+00:00",
+      "sentiment": 0.459
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    88.55,
+    88.56,
+    88.21,
+    87.9,
+    88.37,
+    88.44,
+    88.9,
+    88.0,
+    91.43,
+    91.06,
+    89.48,
+    90.7,
+    88.05,
+    88.11,
+    87.91,
+    88.91,
+    90.64,
+    89.0,
+    89.3,
+    87.64,
+    88.49,
+    87.89,
+    87.97,
+    90.02,
+    89.6,
+    92.04,
+    91.77,
+    90.49,
+    93.37,
+    94.71,
+    98.22,
+    98.48,
+    98.61,
+    98.56,
+    99.6,
+    102.82,
+    102.65,
+    105.9,
+    103.82,
+    117.43,
+    114.39,
+    113.97,
+    117.2,
+    115.55,
+    114.74,
+    112.16,
+    112.41,
+    112.06,
+    107.98,
+    109.98,
+    106.82,
+    105.81,
+    109.9,
+    108.42,
+    108.39,
+    110.07,
+    109.29,
+    111.54,
+    111.86,
+    109.36,
+    109.58,
+    109.94,
+    107.15
+   ]
+  },
+  {
+   "symbol": "MPC",
+   "name": "Marathon Petroleum",
+   "sector": "Energy",
+   "price": 362.08,
+   "final_score": 0.8725,
+   "model_score": 0.9626,
+   "news_score": 0.0247,
+   "forecast": {
+    "2w": {
+     "q10": -0.0747,
+     "q50": 0.0276,
+     "q90": 0.1279,
+     "p_beat_nifty": 0.5723
+    }
+   },
+   "reasons": [
+    "Short-term dip (-4.7% this week) inside a long-term uptrend",
+    "MACD positive: short-term momentum turning up",
+    "Strong 6-month momentum (+41%, top 5% of universe)",
+    "Price above rising 200-day average (uptrend, golden-cross alignment)"
+   ],
+   "risk": {
+    "volatility_63d": 0.4376,
+    "atr_pct": 0.0383
+   },
+   "news": {
+    "n_articles": 40,
+    "headlines": [
+     {
+      "title": "MPC Jan 2029 240.000 call (MPC290119C00240000) stock price, news, quote and history",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE15M21hWjBMb3hvYTRRYUZzWXBBQnBjZHlGRG1NbEV3bzJiOWhDcnhCQmRiT2lmZU9jR203U1FUamJZbll5eWZEcVRQSmMtclFGX2g0QTdEampzSzdGb05LTEdqdjU?oc=5",
+      "published": "2026-12-09T00:08:21+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Marathon Petroleum Corp. stock underperforms Tuesday when compared to competitors",
+      "source": "MarketWatch",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbzl0U1NiaDI2RFJ6Z0xUTGxqUDJRa0xMYVBFOVBJYThMNnNwVDY5MjFReTNQb3ZwQ2Fnd2w1cllGZFhwdmd3QTBlYzI3SkpDdnpndVo5ZEY2a2ZYa01xNVBQdk5wd3ZOdTlDNkdIbHRuam5CV01Ea3dLWEQ5QVRJby1ZTFRTU0tsaVlBX2E1QzlGQy1DdTYzay04aTZDSTlaSjdLZmJjVENTTEMxX2xJZG5CcVQ0QjZzTTB1SmFkTlJOMzc0WnNOQTVDRG5xV1cyRDN3SUVGYlBKTVFnSXUtSXItRExwaEFBeGJPcnNHbw?oc=5",
+      "published": "2026-12-08T21:40:00+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "MPC Dec 2026 600.000 put (MPC261218P00600000) interactive stock chart",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE01VWR5Qmg4Y1VacFBCMDJGZUNlcFVuSXpPdzFWWGlwNlBCN0ltSVRtMnpCYTc2N1hqbDQ2aHlHZldxeHVra1NMaVJjZjd3dVh5R1prc0dwNGs2ZEVsdVV6aUE0enFDWmE1WndKXw?oc=5",
+      "published": "2026-12-08T14:00:29+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "MPC Dec 2026 600.000 put (MPC261218P00600000) stock price, news, quote and history",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EUmdZTmhBcllhdG1WUE9NLVJiRl9zT0F3YmJjZ3lvNUlMQ1lySmpwWVRwMjAzMUh2eWJDYzZfSXVuQ0JSZ0tDbnB1TmpTc1FFVlF4TFhaTzlhU2xJTi1lWUhNcUQ?oc=5",
+      "published": "2026-12-08T13:29:58+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "MPC Jun 2028 170.000 call (MPC280616C00170000) stock price, news, quote and history",
+      "source": "Yahoo Finance Australia",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZZEk2SHJrTWlnYjBkU1dJSzhJZU5JZkZicDFHaHU1YzQ5TzM1Z3U4Z2lVbXdPOWp1N2ZEN1Vod0FCR04yTUJTWExicC0zOFQwLXJFWmhVNkh5ZnFCQ3FmZ0N5eHQ?oc=5",
+      "published": "2026-12-08T08:14:00+00:00",
+      "sentiment": 0.0
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    391.33,
+    394.83,
+    395.35,
+    409.7,
+    412.77,
+    420.79,
+    423.71,
+    401.26,
+    388.6,
+    387.3,
+    389.86,
+    392.43,
+    388.36,
+    390.94,
+    394.32,
+    418.98,
+    421.16,
+    432.26,
+    431.16,
+    441.03,
+    462.05,
+    453.76,
+    457.53,
+    475.65,
+    483.57,
+    475.59,
+    476.74,
+    472.37,
+    473.72,
+    466.68,
+    458.0,
+    455.95,
+    469.33,
+    434.77,
+    439.54,
+    431.31,
+    443.49,
+    429.19,
+    426.15,
+    391.59,
+    376.27,
+    371.7,
+    388.8,
+    388.47,
+    401.72,
+    411.7,
+    413.5,
+    401.07,
+    394.51,
+    373.86,
+    367.93,
+    367.19,
+    357.69,
+    355.16,
+    346.27,
+    359.8,
+    371.64,
+    379.86,
+    378.74,
+    375.78,
+    376.21,
+    370.3,
+    362.08
+   ]
+  }
+ ],
+ "backtest": {
+  "horizon": "2w",
+  "period_start": "2021-11-30",
+  "period_end": "2026-11-23",
+  "n_weeks": 251,
+  "avg_pick_return": 0.009734286563914538,
+  "avg_pick_excess": 0.005556224878879669,
+  "avg_universe_return": 0.005349453820090713,
+  "avg_benchmark_return": 0.004178061685034868,
+  "pick_hit_rate": 0.5112881806108898,
+  "pick_beat_benchmark_rate": 0.49933598937583,
+  "weeks_top5_beat_benchmark": 0.49800796812749004,
+  "mean_ic": 0.009812528587674717,
+  "ic_t_stat": 0.4985739272062831,
+  "q10_q90_coverage": 0.8101672571475653,
+  "chained_cagr_picks": 0.2867493735164268,
+  "chained_cagr_benchmark": 0.09704939116104239,
+  "decile_excess": {
+   "0": 0.0009261506847511429,
+   "1": 0.0007429486302901462,
+   "2": 0.001241982959135683,
+   "3": 0.0007902139689713992,
+   "4": 0.00021198635364236948,
+   "5": 0.0008560102617763195,
+   "6": 0.0011489824745943536,
+   "7": 0.0009639426114240481,
+   "8": 0.0021093509434924676,
+   "9": 0.002672785997780152
+  },
+  "trend_check": {
+   "top5": {
+    "downtrend": {
+     "n": 243,
+     "avg_excess": 0.0013829961910806826,
+     "avg_return": 0.008832860891779485,
+     "share_positive": 0.5102880658436214,
+     "p10_return": -0.09126579745298354
+    },
+    "no_downtrend": {
+     "n": 510,
+     "avg_excess": 0.005709136619286888,
+     "avg_return": 0.008328280396858352,
+     "share_positive": 0.5117647058823529,
+     "p10_return": -0.10640571536978241
+    }
+   },
+   "high_score": {
+    "downtrend": {
+     "n": 8556,
+     "avg_excess": 0.005746182769864402,
+     "avg_return": 0.013250903608449948,
+     "share_positive": 0.571645628798504,
+     "p10_return": -0.08345720506925414
+    },
+    "no_downtrend": {
+     "n": 19243,
+     "avg_excess": 0.0006090654097546468,
+     "avg_return": 0.0029997680267553144,
+     "share_positive": 0.5115626461570442,
+     "p10_return": -0.07574267096301775
+    }
+   }
+  },
+  "round_trip_cost": 0.002
+ }
+}
