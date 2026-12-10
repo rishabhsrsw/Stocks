@@ -1,0 +1,469 @@
+{
+ "market": "US",
+ "generated_at": "2026-12-10T10:58:11+00:00",
+ "as_of": "2026-12-09",
+ "horizon_days": 10,
+ "eligible_size": 469,
+ "picks": [
+  {
+   "symbol": "SN",
+   "name": "SharkNinja",
+   "sector": "Consumer Discretionary",
+   "price": 248.93,
+   "final_score": 0.8741,
+   "model_score": 0.9506,
+   "news_score": 0.1361,
+   "forecast": {
+    "2w": {
+     "q10": -0.0671,
+     "q50": 0.0274,
+     "q90": 0.116,
+     "p_beat_nifty": 0.5888
+    }
+   },
+   "reasons": [
+    "MACD positive: short-term momentum turning up",
+    "Volume 1.4x its 6-month average",
+    "Strong 6-month momentum (+94%, top 0% of universe)",
+    "Outperforming S&P 500 by +58% over 3 months",
+    "Price above rising 200-day average (uptrend, golden-cross alignment)"
+   ],
+   "risk": {
+    "volatility_63d": 0.398,
+    "atr_pct": 0.043
+   },
+   "news": {
+    "n_articles": 40,
+    "headlines": [
+     {
+      "title": "SharkNinja, Inc. (SN) latest stock news and headlines",
+      "source": "Yahoo Finance Australia",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FOTVpaXZvczhPVjdpREpWb0ZrTDVCbllKczlGZGZ1UDNJZlBQYlpNeXB4YjRKOU93cm5fOWFKMEp4OWpFRm9nZEJQT0VVdER0bHVsdWZn?oc=5",
+      "published": "2026-12-09T23:01:17+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "SharkNinja, Inc. (SN) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jMWN1VGdNaEZaWHlXUWdwU1oycFB2azRQMnh1NWIzNmEtWXQyUjRxeDRmMnBLMWVNMk5xTG9LMWVoNVMzcnN5YThBdWJJVUU?oc=5",
+      "published": "2026-12-09T13:00:22+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "MBI Arbitrage Fondo de Inversion (CFIMBIAR-I.SN) Stock Forum & Discussion - Yahoo Finance",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rNG05Uks3dkE1cVZlOUlxQ25jVXFrRjZNT295cVpVaEdXekNDODZGVXMwTWg5cUtNcU83ZVhlakNPX3RKM1BZZkVSVjZjWWlMU2Q2Xzd3Mm1JZ0VlTEI1Ym1ibEljM1VRVXpj?oc=5",
+      "published": "2026-12-09T07:17:04+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Smith & Nephew plc (SN.L) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTaDZNVERWanNoeHZvSDliU2RvN25FUk9iZ2hDbXJrWlpCSnlkNzU5SVdzZGdmaTZOSHpLZ1pCQmVFeHFHd0Z2Z1E2OVV5MDFzOUE?oc=5",
+      "published": "2026-12-09T06:46:04+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "PUNTILLA.SN Purchase Info | Investment Information for El\u00e9ctrica Puntilla S.A. Stock - Yahoo Finance",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0yYTFLbjZkWDFTbWZrV3JVY21wLTIxRGFVT0dURDNMSjlQc3pwWjM5V1RrN1NqdVh1bFkxUGx5LXdGQTIwbFFaYXVTb1hwZE0wMmZFSXFMY0UzVmVxM2U3UUdhZ0hoYVloTlZLb3hB?oc=5",
+      "published": "2026-12-09T02:03:48+00:00",
+      "sentiment": 0.0
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    160.8,
+    169.62,
+    167.09,
+    170.68,
+    166.16,
+    165.75,
+    167.5,
+    169.01,
+    168.49,
+    176.94,
+    177.74,
+    181.99,
+    182.44,
+    180.12,
+    179.78,
+    182.57,
+    182.69,
+    184.72,
+    185.19,
+    184.87,
+    184.98,
+    189.98,
+    188.8,
+    186.32,
+    193.68,
+    186.51,
+    188.94,
+    198.72,
+    197.58,
+    199.16,
+    196.38,
+    198.63,
+    197.53,
+    198.17,
+    209.12,
+    208.0,
+    213.22,
+    210.59,
+    219.25,
+    217.13,
+    222.95,
+    229.51,
+    226.5,
+    226.93,
+    220.14,
+    226.39,
+    223.29,
+    220.12,
+    230.09,
+    216.8,
+    212.64,
+    225.37,
+    228.93,
+    232.5,
+    236.98,
+    235.7,
+    240.42,
+    256.05,
+    257.99,
+    262.71,
+    264.23,
+    254.95,
+    248.93
+   ]
+  },
+  {
+   "symbol": "TWLO",
+   "name": "Twilio",
+   "sector": "Information Technology",
+   "price": 180.92,
+   "final_score": 0.8729,
+   "model_score": 0.9619,
+   "news_score": 0.0338,
+   "forecast": {
+    "2w": {
+     "q10": -0.1068,
+     "q50": 0.0283,
+     "q90": 0.1453,
+     "p_beat_nifty": 0.5838
+    }
+   },
+   "reasons": [
+    "MACD positive: short-term momentum turning up"
+   ],
+   "risk": {
+    "volatility_63d": 0.6787,
+    "atr_pct": 0.0524
+   },
+   "news": {
+    "n_articles": 40,
+    "headlines": [
+     {
+      "title": "Twilio Inc. (TWLO) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kb1otOGJFMTQ0WWc1Z3o1RmJuQjdDUEVqam5BSEI0djRkSE9rTi10Sl9xZDV5b0tlY05WYWx4eHowUWhaRWJscTJLcjhJaExubGc?oc=5",
+      "published": "2026-12-09T16:53:43+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Twilio Inc. (TWLO) Interactive Stock Chart - Yahoo Finance",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xaVAzU2tWaTZrY0ZNWVhNNWptWjJMcXBDLTFlYUhra0ZoTkFCLU1WRl96bE9reTVVZlVmSzJ4Y052RzRDQ09oSzlNRGdXaWRaaXFrc0duU0lEdw?oc=5",
+      "published": "2026-12-09T16:50:10+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Twilio Inc. (TWH.F) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzOU9aZUF6bHJBNHpiUTNyNjN1VlFJSktydkMxbU1hUFU2WkJoTFIxODV5ejBqeEhUTWNDSFM2RHRhekpoaU84MTNIdW04UlFoM2Nr?oc=5",
+      "published": "2026-12-09T16:47:03+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Twilio (TWLO) Positioned to Monetize AI Agent Activity Across Digital Engagement Channels",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVVgzVkhLbjI2U2xRUmY5dVNBQlZrdkhOZWUzN2VsXzdVN19mbFBoSWIwRTFDR2pXZ0pObW5IOHlEeEFkeGdZS3dOdS1qQzY0YTAxUzUtOTB1T2ZsS0ZhUDQzMk4zLW5WX0tOTzF5V0NDMWxtQ0NqamNLTDg0czBZMFB0bHJmTG1vMUFKZTZhaEFUNTRoMnJQcjRBRThFdEpT?oc=5",
+      "published": "2026-12-09T15:35:55+00:00",
+      "sentiment": 0.459
+     },
+     {
+      "title": "TWLO Jun 2027 140.000 call (TWLO270617C00140000) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WUzB2dUZVY1Z6R2dZeDB5WVRkZmhwQTdJQldYQTdZRk5NdkZiaDAtV0J3ZHB0Ykg2bHhaZEVPNTRXNWxiaTZHSk96YmlVb2RESjNnVGtjQXk5WHE4Rmh4YmtPMExodw?oc=5",
+      "published": "2026-12-09T14:33:33+00:00",
+      "sentiment": 0.0
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    227.35,
+    231.88,
+    242.16,
+    238.88,
+    246.24,
+    243.84,
+    266.06,
+    284.53,
+    290.7,
+    299.66,
+    275.8,
+    286.98,
+    290.78,
+    292.46,
+    301.27,
+    294.58,
+    300.91,
+    280.41,
+    273.0,
+    275.77,
+    289.47,
+    282.66,
+    281.59,
+    271.12,
+    273.4,
+    244.37,
+    257.29,
+    258.69,
+    266.68,
+    253.63,
+    261.79,
+    263.65,
+    254.56,
+    253.77,
+    241.9,
+    205.03,
+    207.6,
+    213.77,
+    213.5,
+    200.96,
+    202.02,
+    206.64,
+    214.21,
+    219.48,
+    212.21,
+    211.21,
+    199.42,
+    194.13,
+    195.93,
+    178.78,
+    172.1,
+    184.43,
+    180.61,
+    180.79,
+    185.61,
+    187.48,
+    191.81,
+    194.1,
+    192.28,
+    188.73,
+    182.08,
+    184.47,
+    180.92
+   ]
+  },
+  {
+   "symbol": "FCX",
+   "name": "Freeport-McMoRan",
+   "sector": "Materials",
+   "price": 53.89,
+   "final_score": 0.8647,
+   "model_score": 0.9512,
+   "news_score": 0.0375,
+   "forecast": {
+    "2w": {
+     "q10": -0.0766,
+     "q50": 0.0249,
+     "q90": 0.123,
+     "p_beat_nifty": 0.5967
+    }
+   },
+   "reasons": [
+    "MACD positive: short-term momentum turning up",
+    "RSI 46: momentum without being overbought"
+   ],
+   "risk": {
+    "volatility_63d": 0.4778,
+    "atr_pct": 0.0466
+   },
+   "news": {
+    "n_articles": 40,
+    "headlines": [
+     {
+      "title": "Freeport-McMoran Inc. (FCX) Stock Price and Data",
+      "source": "Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4M0wtWFlhMUdyNldjN3BhSkpTN0hZeExwUllMWHhtYkNDbGNtYmVrYS05MEVpelYtdXMtUW5ZLUlTNHZ3Z0JBZFFRQW5CTU83TEtPZkdMX243aE5XQU9lWU1hU1RFQ1U?oc=5",
+      "published": "2026-12-10T07:19:25+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "FCX May 2027 57.500 call (FCX270521C00057500) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFByVmo3MldDSFVJdml2ajJYdmktSXdOeUlfNWpiUnFQUVNxSUQ1UW4wVTJwamJQcFN2MHpJV29jRFBiUFZOYTA0TGQ0cXRkbV9oSzMxUVlSS1FYUnp2Z09ZbGIzRjM?oc=5",
+      "published": "2026-12-10T00:16:59+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Freeport-McMoRan Inc. stock underperforms Wednesday when compared to competitors despite daily gains",
+      "source": "MarketWatch",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNSE01UGZHN25yb2J6TTJPMllieUVDUVhIZ2VtQU10aDRWaFl2aENjWlUwckhLLXFOWUg1WkFmLVNXQlJ2MVZGb0JoLVVremh5Si16MWxxQTFNaWktc3EwX1ZKRTY2UThaVnFfY05lNXZnNkE4YlEwQzBwajRVR2psWl9la1FoZW81RHpNbDlTUXA1TGR6ODU2V05FbFNCd09FYlN4WjdvdmNrWVR3T2x1RDQ4bkFXZXRZcVBMRm1IVnVZNkdkNko0OEk5bHBmaTNtLUJOdU11ZE5FQW5IQnROV3ZjeUMyY050RTV4YTlYOEFxNEpuNFBHN0wtUU1wY2JydklqOVUxX1k?oc=5",
+      "published": "2026-12-09T21:45:00+00:00",
+      "sentiment": -0.224
+     },
+     {
+      "title": "The Best Materials Stocks to Buy for 2027",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcDhfSS1tU1V0RVVIeU9MbjNoOHJmaEFFSkFFanBFandYc2plZ1g0Yi1IQjFudnk5TXJwc0pDUlRqSGhBZ3ZCdEZSQXpSVVU4cV9vWlNnckRrbUNYU2VxZGk1S2ZSVFVPcnZzS0lyVWhKYWpqM1F3Zm9HeWtxNExRa0FhQkM2dkt0N2xLcDU5cngxLWx1QXlEMDlLUQ?oc=5",
+      "published": "2026-12-09T17:20:02+00:00",
+      "sentiment": 0.751
+     },
+     {
+      "title": "FCX Dec 2026 76.000 call (FCX261211C00076000) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BdGJnQWxGc3ZNWGNoRGJkLUgwNEVKNkRzWTdhWEtNUUw2N19ENTZpdzhBckRXZWN1c25meFdDd1NXcU9XdUstQVlNMHA0LUNBcDBkT2hWbEh5YmNFbFBWdXI4TDQ?oc=5",
+      "published": "2026-12-09T14:38:18+00:00",
+      "sentiment": 0.0
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    70.92,
+    69.19,
+    69.23,
+    69.09,
+    70.7,
+    71.39,
+    72.0,
+    74.19,
+    72.42,
+    71.92,
+    72.15,
+    71.8,
+    70.64,
+    69.85,
+    69.13,
+    71.88,
+    72.44,
+    72.4,
+    71.71,
+    70.99,
+    73.53,
+    73.13,
+    72.26,
+    69.47,
+    70.06,
+    69.54,
+    69.75,
+    68.87,
+    68.9,
+    64.59,
+    65.18,
+    65.16,
+    65.95,
+    66.6,
+    66.14,
+    62.47,
+    62.97,
+    61.77,
+    62.6,
+    57.9,
+    59.42,
+    62.33,
+    60.31,
+    62.12,
+    60.45,
+    59.24,
+    55.19,
+    55.3,
+    51.45,
+    49.12,
+    45.99,
+    49.71,
+    47.73,
+    48.55,
+    50.77,
+    50.71,
+    52.42,
+    53.09,
+    53.82,
+    54.06,
+    52.54,
+    52.81,
+    53.89
+   ]
+  }
+ ],
+ "backtest": {
+  "horizon": "2w",
+  "period_start": "2021-12-01",
+  "period_end": "2026-11-24",
+  "n_weeks": 251,
+  "avg_pick_return": 0.0007291294482713624,
+  "avg_pick_excess": -0.0034755537898373723,
+  "avg_universe_return": 0.005403021007487378,
+  "avg_benchmark_return": 0.004204683238108734,
+  "pick_hit_rate": 0.49800796812749004,
+  "pick_beat_benchmark_rate": 0.46746347941567057,
+  "weeks_top5_beat_benchmark": 0.47808764940239046,
+  "mean_ic": 0.004835884730789981,
+  "ic_t_stat": 0.26239717021281933,
+  "q10_q90_coverage": 0.8411315035091765,
+  "chained_cagr_picks": -0.12279891599026382,
+  "chained_cagr_benchmark": 0.09969029181144662,
+  "decile_excess": {
+   "0": 0.0017639149528877651,
+   "1": 0.0017763767905620389,
+   "2": 0.0007797377751472491,
+   "3": 0.0009609290335883021,
+   "4": 0.000227611386104875,
+   "5": 0.0008143725542170605,
+   "6": 0.001739225451929153,
+   "7": 0.0016546393350776293,
+   "8": 0.0014796952541225835,
+   "9": 0.0007563041893562096
+  },
+  "trend_check": {
+   "top5": {
+    "downtrend": {
+     "n": 244,
+     "avg_excess": 0.007876788090835335,
+     "avg_return": 0.012426772807195107,
+     "share_positive": 0.5819672131147541,
+     "p10_return": -0.1249783133462777
+    },
+    "no_downtrend": {
+     "n": 509,
+     "avg_excess": -0.005745039819309599,
+     "avg_return": -0.001705884205352637,
+     "share_positive": 0.5127701375245579,
+     "p10_return": -0.12232724327205363
+    }
+   },
+   "high_score": {
+    "downtrend": {
+     "n": 8755,
+     "avg_excess": 0.004984446246154713,
+     "avg_return": 0.012902521799610742,
+     "share_positive": 0.583438035408338,
+     "p10_return": -0.08063841354259445
+    },
+    "no_downtrend": {
+     "n": 18486,
+     "avg_excess": -1.9190236167134806e-05,
+     "avg_return": 0.0023168936241973305,
+     "share_positive": 0.5139024126365899,
+     "p10_return": -0.08039683326159158
+    }
+   }
+  },
+  "round_trip_cost": 0.002
+ }
+}
