@@ -1,0 +1,472 @@
+{
+ "market": "US",
+ "generated_at": "2026-12-11T11:56:51+00:00",
+ "as_of": "2026-12-10",
+ "horizon_days": 10,
+ "eligible_size": 469,
+ "picks": [
+  {
+   "symbol": "BBY",
+   "name": "Best Buy",
+   "sector": "Consumer Discretionary",
+   "price": 99.23,
+   "final_score": 0.8707,
+   "model_score": 0.8731,
+   "news_score": 0.7225,
+   "forecast": {
+    "2w": {
+     "q10": -0.1052,
+     "q50": -0.0174,
+     "q90": 0.0898,
+     "p_beat_nifty": 0.5821
+    }
+   },
+   "reasons": [
+    "Short-term dip (-5.0% this week) inside a long-term uptrend",
+    "Strong 6-month momentum (+32%, top 10% of universe)",
+    "Outperforming S&P 500 by +18% over 3 months",
+    "Price above rising 200-day average (uptrend, golden-cross alignment)",
+    "RSI 47: momentum without being overbought"
+   ],
+   "risk": {
+    "volatility_63d": 0.4089,
+    "atr_pct": 0.0363
+   },
+   "news": {
+    "n_articles": 37,
+    "headlines": [
+     {
+      "title": "Best Buy Co. Inc. stock outperforms competitors despite losses on the day",
+      "source": "MarketWatch",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSndxSzJjRFhmNnp1RUwxT0dSbGlQd1pfeVgwbXJMNEdmQ3ZfRFJKRUhvZGNqVGhwMUctcFVNTkZwMjE2YmQ1aXdWSjJZTFJPMDdrUlNOLWZRczFuZ2VHWDlPTVVtOFhvR3B3MlJiM3ppTzNMVFlsTWJMWnUzaGwxWFZvejFwRjViUzhSN2llUDRnZjNDNmtYa2cwZ1dDSzlTcWV6N1QxeVJOVGFUYWkwRzFNTkVxMGxfNnpKNjN6TElvc0FXYW5OeEZSaUtSN3FNNE9oNjFwMTBxV21CeU9sQVBsOA?oc=5",
+      "published": "2026-12-10T22:05:00+00:00",
+      "sentiment": 0.818
+     },
+     {
+      "title": "\u2018The Single Best Buy Here Is Apple,\u2019 Dan Ives Says. He Calls It a $450 to $500 Stock. Here\u2019s What That Would Mean for a 67-Year-Old With 500 Apple Shares",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPN29Uak9EclJ3WXFXNjh4UEVXbXJvdFR4X1RMdExYQ2FFYWFCWDdPNzV6aTRqa1BXN0FtNFpFSmpkWk5tNlZna2ZlY0lYLTk0aGhfZTcyUXBFNlU2V20ya1hsdjV2ZnRqdTA5RDBoTk0xd1N1MzhNMmlISDFxUVFPMnRkdTgwYTBNb0VnNDh0MGU0YTZV?oc=5",
+      "published": "2026-12-10T17:13:15+00:00",
+      "sentiment": 0.823
+     },
+     {
+      "title": "Best Buy Climbs More Than 30% in Six Months: Should You Book Profits?",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSTQxaFNjZWI5dTVhZzR4SWxLRDFuaHBrdHEzV3NzTVJzOEx1RHVfRTZNOWN6VjRpOGtqUTcxUXZZVDVwOEtoRUw4TnZIY1FLdHlXbzdJMFI3ZHpZTXl3aVBRRzhJV2Z2a3dVOVB1cGp2Tk1nemJSdm42bXQzMVVtTWhER2dNdFFWeEdOMGQtY0w2dw?oc=5",
+      "published": "2026-12-10T14:27:00+00:00",
+      "sentiment": 0.852
+     },
+     {
+      "title": "AMD, Broadcom, or Nvidia: Which AI Chip Stock Is the Best Buy for 2027?",
+      "source": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUTc2ZWhFRERWX0M4WWdoVDhnM2h1VzR6ZjR1OURfQ19qTWlhR1M3RjZ6dG5KSDZGRUxRS01vNWFvTmE2SXR1d0JWWlAydEFGSFBwNURxTzZfY0J2ZVFsZXJGUl9QLVVWUzM3Zl84c1dySy1DOW5xcjIwNGdoRXhIWjh4LTZEOTBOZHZJZFRHVmZzdw?oc=5",
+      "published": "2026-12-09T20:50:00+00:00",
+      "sentiment": 0.751
+     },
+     {
+      "title": "Best Buy (BBY) Stock Still Looks Undervalued After Its 59% Run",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbFlYdXBSemZsTUI0U29YMnNvV1U0Wnl4NDg1cHFDOFJsT2dxWXg4ZUpVeUE4c1dwaFVmUmFucWx1SGN6RmlJUlBnaVpTREQ3ZjUwWXBVeVA2YVZEVnEyOEdIcXFUZ0FFNTlERExWa25xaDBDZUVLeWhPeXBBTEFzbk53ZTh4dTRlSEhSeXZ4dG8xQUU?oc=5",
+      "published": "2026-12-09T15:09:19+00:00",
+      "sentiment": 0.751
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    93.85,
+    92.27,
+    91.49,
+    94.56,
+    92.85,
+    93.22,
+    94.82,
+    90.8,
+    91.0,
+    90.51,
+    89.91,
+    88.75,
+    88.24,
+    87.7,
+    87.97,
+    87.39,
+    84.85,
+    84.59,
+    88.4,
+    87.01,
+    86.99,
+    87.96,
+    89.1,
+    94.17,
+    92.63,
+    91.13,
+    93.89,
+    94.12,
+    99.83,
+    99.87,
+    97.95,
+    98.5,
+    96.96,
+    100.39,
+    95.65,
+    96.14,
+    93.87,
+    101.36,
+    99.4,
+    99.63,
+    106.28,
+    104.1,
+    105.16,
+    103.41,
+    104.07,
+    103.35,
+    98.4,
+    100.31,
+    99.27,
+    97.95,
+    97.0,
+    99.62,
+    102.58,
+    104.18,
+    102.75,
+    103.59,
+    103.82,
+    104.43,
+    105.61,
+    102.68,
+    101.75,
+    100.92,
+    99.23
+   ]
+  },
+  {
+   "symbol": "TWLO",
+   "name": "Twilio",
+   "sector": "Information Technology",
+   "price": 169.13,
+   "final_score": 0.8699,
+   "model_score": 0.9586,
+   "news_score": 0.0305,
+   "forecast": {
+    "2w": {
+     "q10": -0.1171,
+     "q50": -0.0189,
+     "q90": 0.1476,
+     "p_beat_nifty": 0.6173
+    }
+   },
+   "reasons": [
+    "MACD positive: short-term momentum turning up",
+    "RSI 32: oversold, bounce candidate"
+   ],
+   "risk": {
+    "volatility_63d": 0.6895,
+    "atr_pct": 0.0533
+   },
+   "news": {
+    "n_articles": 40,
+    "headlines": [
+     {
+      "title": "Twilio Inc. (TWLO) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kb1otOGJFMTQ0WWc1Z3o1RmJuQjdDUEVqam5BSEI0djRkSE9rTi10Sl9xZDV5b0tlY05WYWx4eHowUWhaRWJscTJLcjhJaExubGc?oc=5",
+      "published": "2026-12-11T09:59:25+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Twilio (TWLO) Stock Dropped, What Is Driving Attention Now?",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPa1BsbmZqMmcxQ1RtcmZ6M0xVa0lDajJwS21UcWJnSHdzV3oyR3B2dG1fZ1FGZlVFRzZhaXVuenRlUDd5eDI1MDhuOVpDMGQybUdZcHFoVnBkNGVpWkFSQmJXSkh5Z0RKOVkxWmZMeTdqSkh1TUVLYUhpemNSWUx4M1Joa3YtTnRRZmpnWGltSDNGbjJkUmN4STF4N3NRS1k?oc=5",
+      "published": "2026-12-11T04:30:00+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "TWLO Jan 2027 130.000 put (TWLO270122P00130000) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9kWElJQmlPazhZRTU3b0dQS0VjTzZUakk2T2l4dUNlSjNhbW1zUGZCelVIZjBCU1VfRl9KYzVnXy1hdkNIVHpTcGR2OGxtWWo2bkJzYk84Uk1QdVd4WS1UZVNSRVFKdw?oc=5",
+      "published": "2026-12-11T04:03:15+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "How Long Should You Wait For Twilio Stock To Recover?",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQckM2Q0MxRE54OGpJZkJlVTRUVEtVWWxCUWV0LWpzRHhwT2FEOXJMS09xdGxFMjBCNXBCbUJIMmZMVjdXTHJjUzVBd3kzX1VjMWw5eEZRQVE2VGctSkN5NkRaaml6amlqdlQyZnExbGJIR0R1RzBWWlZOTjZ5TEpZX05aZ2NPUkp3Skg4d1k0dmJsd1ZxSTB0TXNlMA?oc=5",
+      "published": "2026-12-10T14:12:39+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "TWLO Dec 2026 235.000 put (TWLO261224P00235000) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5uTmEzdGtla2ZCNFUwLWZQZWkzX2dhZTRLYUNJV3pNb0o1QV9LbndabXlHaF94NDZfZ0hrSl9wLXVhUXROTkg4OU8tdm5QMUs4Q1pBdnNqRzhCWEx1NnNVOFAyVWdBZw?oc=5",
+      "published": "2026-12-10T02:06:49+00:00",
+      "sentiment": 0.0
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    231.88,
+    242.16,
+    238.88,
+    246.24,
+    243.84,
+    266.06,
+    284.53,
+    290.7,
+    299.66,
+    275.8,
+    286.98,
+    290.78,
+    292.46,
+    301.27,
+    294.58,
+    300.91,
+    280.41,
+    273.0,
+    275.77,
+    289.47,
+    282.66,
+    281.59,
+    271.12,
+    273.4,
+    244.37,
+    257.29,
+    258.69,
+    266.68,
+    253.63,
+    261.79,
+    263.65,
+    254.56,
+    253.77,
+    241.9,
+    205.03,
+    207.6,
+    213.77,
+    213.5,
+    200.96,
+    202.02,
+    206.64,
+    214.21,
+    219.48,
+    212.21,
+    211.21,
+    199.42,
+    194.13,
+    195.93,
+    178.78,
+    172.1,
+    184.43,
+    180.61,
+    180.79,
+    185.61,
+    187.48,
+    191.81,
+    194.1,
+    192.28,
+    188.73,
+    182.08,
+    184.47,
+    180.92,
+    169.13
+   ]
+  },
+  {
+   "symbol": "CRL",
+   "name": "Charles River Laboratories",
+   "sector": "Health Care",
+   "price": 327.65,
+   "final_score": 0.8507,
+   "model_score": 0.9312,
+   "news_score": 0.0573,
+   "forecast": {
+    "2w": {
+     "q10": -0.109,
+     "q50": -0.0196,
+     "q90": 0.1307,
+     "p_beat_nifty": 0.5965
+    }
+   },
+   "reasons": [
+    "Short-term dip (-8.9% this week) inside a long-term uptrend",
+    "Strong 6-month momentum (+74%, top 0% of universe)",
+    "Outperforming S&P 500 by +26% over 3 months",
+    "Price above rising 200-day average (uptrend, golden-cross alignment)"
+   ],
+   "risk": {
+    "volatility_63d": 0.5244,
+    "atr_pct": 0.0484
+   },
+   "news": {
+    "n_articles": 39,
+    "headlines": [
+     {
+      "title": "Charles River Laboratories International, Inc. Completes Offering of Convertible Senior Notes",
+      "source": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMm9mUzBuVXpNaU1wYXpiWTI4aTZsbmw3NFFDSl9pRW0wQ1owX1ptT1NvSkFqRmdQOWlMeUlkb3BIbkMtN2xLczlLVldabHJHLUZ2VGtQRjloWXgybzFZVlA3bzZVamlqNGtzZDVEMnRUMGFoRFFLUmJnWVBTeDVwVXZqSVFYNHp5R0RMc0xYR1RHb0puMWxJTUNsMW5FckpDeWNydVkzLV9xZ3lSZ1ZQelNYZlV5b21SQUpaZg?oc=5",
+      "published": "2026-12-11T01:08:00+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Charles River Completes $1.15B Convertible Notes Offering",
+      "source": "StockTitan",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcFdSMW1ORTU4OHZsRkpEeThRMmhXdW1CNGlpNWsxT3NWWmVaNHRFV1BnenRhMm5haHNCVHNiMm9HTVNIRUNIZGNBb1h2aDJGcGJGaFB3NGpvTHU2VEJiQmFMaEF0RUJvdEVMR283OWpoNEVEd3FiUFdidjNobkdUbGxzbThCYk5fUWdUUUhaUnZnTDdVSE9Pd3VmN193enRjdWNOdUdiVWZtOHRIajh5RzJPVWZtZ3VCbEF3d2h5RVZ4bXI2SnVYaDhn?oc=5",
+      "published": "2026-12-10T21:35:44+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Charles River Laboratories International, Inc. (CRL) stock price, news, quote and history",
+      "source": "Yahoo Finance Singapore",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE10anZRcEZid2Y2NFRlMXUtek03YjZ5d2JyUmI3ZHgteGFhb1Y4SUh2ZlcwMHRZaW1KcjhyQ2tQWlc1OG12eEhGaE5WU0M4X3pS?oc=5",
+      "published": "2026-12-10T16:08:11+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "CRL Feb 2027 195.000 put (CRL270219P00195000) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QdjF3Sm5DTE0wYlpEMUkzMlNCdlBTN0N3dlVlSVdGUFdkUzBCbU1sZHhwZThqNW9xbUlPNW50c21Qb05NNGhZd21PT2ItUDhiY2p2MEY5NDdxSHBzZjZ3dGZKQm4?oc=5",
+      "published": "2026-12-10T11:25:07+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "KR,CRL,ATO,BIIB,MAR | Stock Prices | Quote Comparison - Yahoo Finance",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQcDBDNDVuZlAzdmtzVl9fUEZfZjhMMENzZkN5T3FuWnlWckZMVEZPZHItcjE1dUYyTndCRlVDbFhnRFNMakJQaUQtLUhUNkY3a0lsVW01WGMyelFsQ2tmMHJrYXRiQk0?oc=5",
+      "published": "2026-12-10T03:28:37+00:00",
+      "sentiment": 0.0
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    273.11,
+    272.88,
+    273.41,
+    281.67,
+    278.06,
+    279.01,
+    285.11,
+    277.33,
+    294.44,
+    292.84,
+    294.59,
+    295.96,
+    295.01,
+    286.83,
+    290.19,
+    310.77,
+    304.96,
+    300.3,
+    298.0,
+    301.79,
+    301.86,
+    299.02,
+    302.0,
+    306.24,
+    300.15,
+    300.02,
+    315.45,
+    344.87,
+    339.66,
+    345.37,
+    357.27,
+    358.84,
+    373.98,
+    376.1,
+    359.41,
+    338.54,
+    351.87,
+    326.29,
+    313.02,
+    337.52,
+    353.34,
+    345.8,
+    342.69,
+    340.81,
+    337.97,
+    335.52,
+    332.16,
+    333.25,
+    327.93,
+    314.32,
+    338.26,
+    336.13,
+    332.08,
+    337.39,
+    346.64,
+    344.8,
+    362.55,
+    359.54,
+    363.49,
+    344.0,
+    341.69,
+    341.34,
+    327.65
+   ]
+  }
+ ],
+ "backtest": {
+  "horizon": "2w",
+  "period_start": "2021-12-02",
+  "period_end": "2026-11-25",
+  "n_weeks": 251,
+  "avg_pick_return": 0.006693497038193889,
+  "avg_pick_excess": 0.0026649015970017288,
+  "avg_universe_return": 0.005193094744747296,
+  "avg_benchmark_return": 0.004028595441192161,
+  "pick_hit_rate": 0.5338645418326693,
+  "pick_beat_benchmark_rate": 0.49933598937583,
+  "weeks_top5_beat_benchmark": 0.5099601593625498,
+  "mean_ic": 0.006104728734257861,
+  "ic_t_stat": 0.31957319771481857,
+  "q10_q90_coverage": 0.83519371287822,
+  "chained_cagr_picks": 0.044408725806769134,
+  "chained_cagr_benchmark": 0.09012793782503437,
+  "decile_excess": {
+   "0": 0.00026087335977933177,
+   "1": 0.0015755339018184422,
+   "2": 0.0005700770388435082,
+   "3": 0.001552819422400388,
+   "4": 0.0019134687672953481,
+   "5": 0.0008891171051983758,
+   "6": 0.0014501314597954674,
+   "7": 0.0007448394177361179,
+   "8": 0.0014323234670207657,
+   "9": 0.0012598500583891365
+  },
+  "trend_check": {
+   "top5": {
+    "downtrend": {
+     "n": 249,
+     "avg_excess": 0.006821926264603119,
+     "avg_return": 0.013315725752081042,
+     "share_positive": 0.5582329317269076,
+     "p10_return": -0.12160023614258879
+    },
+    "no_downtrend": {
+     "n": 504,
+     "avg_excess": -0.0011333670957241373,
+     "avg_return": 0.0016773001559339871,
+     "share_positive": 0.5138888888888888,
+     "p10_return": -0.11686733856787451
+    }
+   },
+   "high_score": {
+    "downtrend": {
+     "n": 8674,
+     "avg_excess": 0.005041504359012135,
+     "avg_return": 0.010343228073072875,
+     "share_positive": 0.5539543463223426,
+     "p10_return": -0.08047301338054895
+    },
+    "no_downtrend": {
+     "n": 18625,
+     "avg_excess": -0.0002945228151096207,
+     "avg_return": 0.002911036943264156,
+     "share_positive": 0.5168859060402684,
+     "p10_return": -0.07446936492746603
+    }
+   }
+  },
+  "round_trip_cost": 0.002
+ }
+}
