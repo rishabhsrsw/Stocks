@@ -1,0 +1,475 @@
+{
+ "market": "US",
+ "generated_at": "2026-12-12T12:06:29+00:00",
+ "as_of": "2026-12-11",
+ "horizon_days": 10,
+ "eligible_size": 470,
+ "picks": [
+  {
+   "symbol": "SN",
+   "name": "SharkNinja",
+   "sector": "Consumer Discretionary",
+   "price": 241.23,
+   "final_score": 0.9168,
+   "model_score": 0.9933,
+   "news_score": 0.2212,
+   "forecast": {
+    "2w": {
+     "q10": -0.091,
+     "q50": 0.0251,
+     "q90": 0.1123,
+     "p_beat_nifty": 0.6345
+    }
+   },
+   "reasons": [
+    "Short-term dip (-8.2% this week) inside a long-term uptrend",
+    "Volume 1.4x its 6-month average",
+    "Holding near its 20-day average in an uptrend",
+    "Strong 6-month momentum (+80%, top 0% of universe)",
+    "Outperforming S&P 500 by +49% over 3 months"
+   ],
+   "risk": {
+    "volatility_63d": 0.3899,
+    "atr_pct": 0.0424
+   },
+   "news": {
+    "n_articles": 40,
+    "headlines": [
+     {
+      "title": "SN Jun 2027 105.000 put (SN270617P00105000) Interactive Stock Chart - Yahoo Finance",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91QTVDSlJ6cXE2OUJ4VnUxcFFsQWpjY0RLRmdEUzFzWTRxckwxZ1FKLUViU2tCVmYxX0hfQ2otQnl3M1Z2alR4Q3I4dl8tNGM4SlJUM3ZpZHZWanY4UGJWRmhXYW5ZT29WV2dn?oc=5",
+      "published": "2026-12-12T04:55:55+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "SharkNinja\u2019s CEO Just Sold $190 Million of Stock in 3 Days",
+      "source": "24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOEY1SjRMVk5KQkRWNjFSQ3gzMTZFVE1CWlNrMUlaUXdSby1feGVXY1o0aVhWT0FWVGpGTV9GVE1oaDhad3ZzQ1pvVzBpVTVlNTRQNkhMdFVUUWJPZ2N0X3IzWFlQbVF3ZFN5ZXNmY0tUcFppT2I1SEZza1FYT2V5dWt3OUZ0RTJlWTVOQzJad2I3RXpRV01yTjNORzgyOUtUeEE?oc=5",
+      "published": "2026-12-11T18:02:00+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "SharkNinja\u2019s Huge Sales Have Institutions on a Buying Spree",
+      "source": "FXEmpire",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYzJlUXlEa0hPXy1FSV8tTUZzbUY0VnRrZ1N0anVwa29XaHhXZG1wTFEwYzQtTTR6NU1senhfMW9wcUk2bE9faXBEY05PaWJhTm1SQTRtZG1VOXU3b3F0dzBDN0dhSHdnV3plVUpfTnAwcTdsc3hYNHJLOWJuQjBIc0w3UW1RVk1LYzlpNktOZ1UydGxvT0w1enprRkM1UWNXNWI0Y010aXN6WWViVFE?oc=5",
+      "published": "2026-12-11T12:24:25+00:00",
+      "sentiment": 0.318
+     },
+     {
+      "title": "F TRUST MERCADO PAGO CREDITOS F (CFIFTMPI-E0.SN) interactive stock chart",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5za1pQR1BYNWpfZll6ZzYtekVXeTNRTGhMR1lCQlBQYTlhaE9Va0V0VE1tSklzak9yOURmWnl2dDMwSXBjNlBWbnlVQmRtZ1M4c24wb3dSZlpFR1BUdTUtQ0I0MFJoUnc?oc=5",
+      "published": "2026-12-10T23:33:44+00:00",
+      "sentiment": 0.617
+     },
+     {
+      "title": "F TRUST MERCADO PAGO CREDITOS F (CFIFTMPI-E0.SN) Latest Stock News & Headlines - Yahoo Finance",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VdS1GX3JLNFNYczd2NFlGZ002eDlGZTVXQ1hicXhwb3Q3dnpTZTlxT3BfWjltOUJ5bENlT1ZOZGVtUHl3M04tcEtzTTZQN045aTkyc2hoRGtHUVVkY0ZmZXJodUxXdw?oc=5",
+      "published": "2026-12-10T22:50:23+00:00",
+      "sentiment": 0.617
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    167.09,
+    170.68,
+    166.16,
+    165.75,
+    167.5,
+    169.01,
+    168.49,
+    176.94,
+    177.74,
+    181.99,
+    182.44,
+    180.12,
+    179.78,
+    182.57,
+    182.69,
+    184.72,
+    185.19,
+    184.87,
+    184.98,
+    189.98,
+    188.8,
+    186.32,
+    193.68,
+    186.51,
+    188.94,
+    198.72,
+    197.58,
+    199.16,
+    196.38,
+    198.63,
+    197.53,
+    198.17,
+    209.12,
+    208.0,
+    213.22,
+    210.59,
+    219.25,
+    217.13,
+    222.95,
+    229.51,
+    226.5,
+    226.93,
+    220.14,
+    226.39,
+    223.29,
+    220.12,
+    230.09,
+    216.8,
+    212.64,
+    225.37,
+    228.93,
+    232.5,
+    236.98,
+    235.7,
+    240.42,
+    256.05,
+    257.99,
+    262.71,
+    264.23,
+    254.95,
+    248.93,
+    246.83,
+    241.23
+   ]
+  },
+  {
+   "symbol": "CRWD",
+   "name": "CrowdStrike",
+   "sector": "Information Technology",
+   "price": 231.4,
+   "final_score": 0.8983,
+   "model_score": 0.9786,
+   "news_score": 0.1544,
+   "forecast": {
+    "2w": {
+     "q10": -0.1315,
+     "q50": 0.0254,
+     "q90": 0.1477,
+     "p_beat_nifty": 0.5974
+    }
+   },
+   "reasons": [
+    "Short-term dip (-13.4% this week) inside a long-term uptrend",
+    "MACD positive: short-term momentum turning up",
+    "Volume 1.3x its 6-month average",
+    "Holding near its 20-day average in an uptrend",
+    "Strong 6-month momentum (+36%, top 6% of universe)"
+   ],
+   "risk": {
+    "volatility_63d": 0.6722,
+    "atr_pct": 0.0745
+   },
+   "news": {
+    "n_articles": 36,
+    "headlines": [
+     {
+      "title": "CrowdStrike (CRWD) Stock Gets Fair Value Bump As Zscaler Deal Debate Builds",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPenUxeXd3emVQaTh5YktXaUlzWUNFTEhPR01OOXVoRXBRcXFqc0VXVkdBRG5BRk9nUkpsNG5vZC1GekpoM3F1Y3JWWUVkN2RBUjc4RVVwTzctX0kyVkNrSzlIVEhfZDhQLVpUY0F3aElqWnBBYWRhSEp2S2xoNEhwaWo2M1ZDQnZ3WUtXQUh4VVBiLWozdlFGZG81VHg4QQ?oc=5",
+      "published": "2026-12-12T00:13:00+00:00",
+      "sentiment": 0.572
+     },
+     {
+      "title": "Thinking of Buying CrowdStrike Stock? Here's What Bulls and Bears Should Consider.",
+      "source": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYWtOWXZXUDdkSi13b1hNYl9HS2RiWFlicUpXMkYxTzdyMUFlVjhYelNwTGEtWmI4Q1lucExkRmNmQks2VzNPRXJUd0JZbGpYUS1jV3Jsa1RQeVF6aTJ2SEMxckl3TWo5RDZjdU13TWV4UG5aa2hZRk14bkR3UHFwbzVwUDhYS1pFajBENkdXVUdlTWZIaUxQR1hTNjVkSlRzV0JlbGJqMWxpZDVI?oc=5",
+      "published": "2026-12-11T14:22:00+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Why Is Everyone Talking About CrowdStrike Stock Right Now?",
+      "source": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQzNvc1hQb0JxcTlVZ2hSaHlSam5LdjctMnpfaW1xaVA5WmZWeG5OQWg3WjZyeFBTQlNVMUthalNqcEdUU1dVYWdaZmV5MFRRMWQzVDdnbkdFclJycUY1Ym5CWjVjM0dUaEpuTDdYNDU3cV9QU0Zzb09xZGJRZGlucVpBZUhnYmZhbFpDZDVaaw?oc=5",
+      "published": "2026-12-10T21:49:00+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "CrowdStrike Stock Faces Another Big Test on Dec. 18 as the Zscaler Deal Looms Large",
+      "source": "Barchart.com",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQakFqSGI2STU3MGxXeFFrTk8tNndEUkZsMFlnTmVVVWZRTEJWbmRiaHVVMlM5LVBYRWw1aC02OUZXY1dRSFUtbVNsblFqNVk3TVk3NzFGZXNwVTFPZVAxaEo5SkYtNF9DeEllRXBKUnVhSDNlZC1za3NzWXYtS2VmUXNSSl9NR2cwTUxhYjBzMmlKaERtb2ZpYnZLR1dVUEhlTEpNUml6WGtFNmxsVTVua25QXzg5YWlEMk5reVlfOFlwcDF5?oc=5",
+      "published": "2026-12-10T20:15:02+00:00",
+      "sentiment": -0.153
+     },
+     {
+      "title": "Why Is CrowdStrike Stock Falling Wednesday?",
+      "source": "Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONGM0MTJac1hxVmo1VG9Rdzl4bVZFLWRpTjJLTkQyZmdoTFJTR2VsVExFaldhazY4eHI0MVA3M2Y1b2UxcHFqNWZ3c21TLVBKdlItNmh4ZnRpTjVSVFhRTUpFbXFGd2R0US12T2QtbURXeDdLdFpDbF9jLWFJckZwck9Ic1BmcDAydm5YTmVDNmtyVHBvZDBGSW1yRUJEZjF0NWxwWVR5NnU?oc=5",
+      "published": "2026-12-09T13:39:54+00:00",
+      "sentiment": -0.153
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    242.49,
+    241.36,
+    245.7,
+    237.65,
+    249.35,
+    250.06,
+    262.49,
+    259.67,
+    252.13,
+    259.25,
+    262.74,
+    264.75,
+    266.09,
+    270.04,
+    272.67,
+    278.86,
+    265.44,
+    263.01,
+    275.04,
+    263.01,
+    261.21,
+    249.29,
+    244.57,
+    227.39,
+    228.1,
+    227.37,
+    239.34,
+    237.94,
+    257.57,
+    261.83,
+    268.02,
+    266.66,
+    261.15,
+    250.43,
+    241.81,
+    244.68,
+    241.0,
+    217.2,
+    216.9,
+    228.58,
+    225.76,
+    229.06,
+    229.87,
+    226.61,
+    223.21,
+    219.58,
+    237.03,
+    243.46,
+    229.44,
+    208.97,
+    210.86,
+    209.3,
+    217.2,
+    235.24,
+    232.97,
+    239.25,
+    271.62,
+    267.31,
+    245.47,
+    257.23,
+    246.37,
+    234.57,
+    231.4
+   ]
+  },
+  {
+   "symbol": "CRL",
+   "name": "Charles River Laboratories",
+   "sector": "Health Care",
+   "price": 326.71,
+   "final_score": 0.8939,
+   "model_score": 0.9833,
+   "news_score": 0.0728,
+   "forecast": {
+    "2w": {
+     "q10": -0.102,
+     "q50": 0.0208,
+     "q90": 0.1234,
+     "p_beat_nifty": 0.6097
+    }
+   },
+   "reasons": [
+    "Short-term dip (-10.1% this week) inside a long-term uptrend",
+    "Strong 6-month momentum (+74%, top 0% of universe)",
+    "Outperforming S&P 500 by +27% over 3 months",
+    "Price above rising 200-day average (uptrend, golden-cross alignment)"
+   ],
+   "risk": {
+    "volatility_63d": 0.5227,
+    "atr_pct": 0.0466
+   },
+   "news": {
+    "n_articles": 39,
+    "headlines": [
+     {
+      "title": "Charles River Laboratories International, Inc. (CRL) Latest Stock News & Headlines - Yahoo Finance",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBzX2plQUYwTVZNSEpqWjZscEpKbWE2V0R1UUgwMlYtbld6MGlmN19sdm91Nkp0NUJBakRoMF91dDhJNlRLajNHd3gxTkFXR2t3ZTBVd3JGYw?oc=5",
+      "published": "2026-12-12T11:52:22+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "CRL Feb 2027 320.000 put (CRL270219P00320000) interactive stock chart",
+      "source": "Yahoo Finance Australia",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94N3FZU1lONXJKSnFfMHZPam1zMVJocTdFZXd0NW81eHBSbFpfYi00UHMyLVNteDY5WmJCYVNQZlRtTGdjR1BDVjZRT2ZHOXBBZkhtY05hNVNja00zaURlMnpVS3cxVS1DWXhTaQ?oc=5",
+      "published": "2026-12-11T16:23:10+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "CRL Feb 2027 320.000 put (CRL270219P00320000) Interactive Stock Chart - Yahoo Finance",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wX25CWHBzZUV0Uk1XT3JtRzlTU3NuUElJc0I0c1ljMk5FWnR5V3lRU2I2dm1NUWxUUjJiMzZDZ2JuaG5kQ2FaYjE2SmNCcUd0Nm9vWVBVckU0blBVNzFfS3lLcTRtcVJxZFJiZw?oc=5",
+      "published": "2026-12-11T16:19:51+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Charles River Laboratories International, Inc. (CRL) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWNjZiX1RHMlVLSnZGeFZLNDV0Z1pYZnNYYlYyR3BwQ2FHZjlEMWwtdUhpUWZOS3A4cGNJNmM4TThIX2t0SHdpcnJwdTFEa2J5?oc=5",
+      "published": "2026-12-11T06:47:51+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Charles River Laboratories International, Inc. Completes Offering of Convertible Senior Notes",
+      "source": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMm9mUzBuVXpNaU1wYXpiWTI4aTZsbmw3NFFDSl9pRW0wQ1owX1ptT1NvSkFqRmdQOWlMeUlkb3BIbkMtN2xLczlLVldabHJHLUZ2VGtQRjloWXgybzFZVlA3bzZVamlqNGtzZDVEMnRUMGFoRFFLUmJnWVBTeDVwVXZqSVFYNHp5R0RMc0xYR1RHb0puMWxJTUNsMW5FckpDeWNydVkzLV9xZ3lSZ1ZQelNYZlV5b21SQUpaZg?oc=5",
+      "published": "2026-12-11T01:08:00+00:00",
+      "sentiment": 0.0
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    272.88,
+    273.41,
+    281.67,
+    278.06,
+    279.01,
+    285.11,
+    277.33,
+    294.44,
+    292.84,
+    294.59,
+    295.96,
+    295.01,
+    286.83,
+    290.19,
+    310.77,
+    304.96,
+    300.3,
+    298.0,
+    301.79,
+    301.86,
+    299.02,
+    302.0,
+    306.24,
+    300.15,
+    300.02,
+    315.45,
+    344.87,
+    339.66,
+    345.37,
+    357.27,
+    358.84,
+    373.98,
+    376.1,
+    359.41,
+    338.54,
+    351.87,
+    326.29,
+    313.02,
+    337.52,
+    353.34,
+    345.8,
+    342.69,
+    340.81,
+    337.97,
+    335.52,
+    332.16,
+    333.25,
+    327.93,
+    314.32,
+    338.26,
+    336.13,
+    332.08,
+    337.39,
+    346.64,
+    344.8,
+    362.55,
+    359.54,
+    363.49,
+    344.0,
+    341.69,
+    341.34,
+    327.65,
+    326.71
+   ]
+  }
+ ],
+ "backtest": {
+  "horizon": "2w",
+  "period_start": "2021-12-03",
+  "period_end": "2026-11-27",
+  "n_weeks": 251,
+  "avg_pick_return": 0.013173929145085528,
+  "avg_pick_excess": 0.009192733714307703,
+  "avg_universe_return": 0.005180870160340638,
+  "avg_benchmark_return": 0.003981195430777823,
+  "pick_hit_rate": 0.5511288180610889,
+  "pick_beat_benchmark_rate": 0.49535192563081004,
+  "weeks_top5_beat_benchmark": 0.545816733067729,
+  "mean_ic": -0.010657911652845105,
+  "ic_t_stat": -0.582592333608989,
+  "q10_q90_coverage": 0.8074362734597703,
+  "chained_cagr_picks": 0.2318807250032151,
+  "chained_cagr_benchmark": 0.09258613184037556,
+  "decile_excess": {
+   "0": 0.0024655625529387544,
+   "1": 0.0019754179998189916,
+   "2": 0.002275888193776035,
+   "3": 0.001083189786854571,
+   "4": 0.0014354271784368803,
+   "5": -0.00036161023906873156,
+   "6": 0.0005288283913614826,
+   "7": 8.021607047534307e-05,
+   "8": 0.0008512984535773815,
+   "9": 0.0016139755891387414
+  },
+  "trend_check": {
+   "top5": {
+    "downtrend": {
+     "n": 212,
+     "avg_excess": 0.006195147245103283,
+     "avg_return": 0.00946389800171454,
+     "share_positive": 0.5047169811320755,
+     "p10_return": -0.10583928489065873
+    },
+    "no_downtrend": {
+     "n": 541,
+     "avg_excess": 0.0058560900076330335,
+     "avg_return": 0.010116468933648032,
+     "share_positive": 0.5452865064695009,
+     "p10_return": -0.10600658409217123
+    }
+   },
+   "high_score": {
+    "downtrend": {
+     "n": 8483,
+     "avg_excess": 0.004445822036982442,
+     "avg_return": 0.00886562103899825,
+     "share_positive": 0.5450901803607214,
+     "p10_return": -0.08532853785852164
+    },
+    "no_downtrend": {
+     "n": 19217,
+     "avg_excess": -0.0005498376200226766,
+     "avg_return": 0.0032849558920044425,
+     "share_positive": 0.5163136805953062,
+     "p10_return": -0.07733796292200486
+    }
+   }
+  },
+  "round_trip_cost": 0.002
+ }
+}
