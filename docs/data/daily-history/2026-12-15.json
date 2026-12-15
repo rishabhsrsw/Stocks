@@ -1,0 +1,469 @@
+{
+ "market": "IN",
+ "generated_at": "2026-12-15T10:24:59+00:00",
+ "as_of": "2026-12-15",
+ "horizon_days": 10,
+ "eligible_size": 191,
+ "picks": [
+  {
+   "symbol": "PNB",
+   "name": "Punjab National Bank",
+   "sector": "Financial Services",
+   "price": 145.15,
+   "final_score": 0.8973,
+   "model_score": 0.9566,
+   "news_score": 0.32,
+   "forecast": {
+    "2w": {
+     "q10": -0.0429,
+     "q50": 0.0173,
+     "q90": 0.0861,
+     "p_beat_nifty": 0.5499
+    }
+   },
+   "reasons": [
+    "Short-term dip (-3.3% this week) inside a long-term uptrend",
+    "Volume 1.5x its 6-month average",
+    "Strong 6-month momentum (+36%, top 9% of universe)",
+    "Outperforming Nifty by +14% over 3 months",
+    "Price above rising 200-day average (uptrend, golden-cross alignment)"
+   ],
+   "risk": {
+    "volatility_63d": 0.3131,
+    "atr_pct": 0.0288
+   },
+   "news": {
+    "n_articles": 39,
+    "headlines": [
+     {
+      "title": "Stocks to buy for short term: Bajaj Broking expert picks HDFC Bank, Tata Steel, LIC Housing, Infosys, PNB | Target, SL",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPUkhGWHhXMWVhQzk5VjVDRGw2eFZ5bDc4ZkdqTWlJUURseTVncUVRMEZsWDhVSFd3bHdDS2JLSkFMWHg5NEJmMzlqWlEwS0VVVEdGdFBwRV9Sd1M3cmNBZUxNdjhZYjVGa0VHRmVyOGowbC1WcWVHdnh4Z0FqY3RpcFQwTm5ySUMxOGJjbzZaVGtwU1RINnQtR0d5a1VGY0FoV01XZjFwSTkwZTJ2Y0MzcEpBV09Gbl9tUkNzQVNOcnhOSnhkVFZkQ012T0xpRTVSLVAya0NsVFBCdzdFYkxTNGtBLW9WV3Q3UjB2X2JsSno2eDROXzRFY0hwcldJOGdqX3JIUGNCN2dPbVQ00gGSAkFVX3lxTE04ZUtQMGF2TUFNa2ZxTFJUdnF5YnRIZFVXeDhMMlF2empDWTBwZVR0X05GTXozX1hmYWtreUUySVYyVEhVbTNobHhJN3FUc29DeWJQY3JyVTc4VktnVHdza291ZGV0dnR0WkhjU20zbHZ2TkNUMnppQjh6cVczWTFEbWZ5XzFNNmpJanZtMGRmTzNEdlNDbEljSDBJSldBRnExM2FHRktVbm85Wk5wQ1BQRWREeWtadHpoUDNrOHdDMWU5VnU3QXItQ2JabDkwcjQ5OWpQSHBiU0hZU1l3RFVJXzZBMm1aelJuWW9Ld3VoUE9ERERxQWFVREphc0JqS1BLSlF5cTA3WmxoWGVybERKU3c?oc=5",
+      "published": "2026-12-15T07:51:31+00:00",
+      "sentiment": 0.296
+     },
+     {
+      "title": "PNB Share Price",
+      "source": "Upstox",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WQkJNWC1Zd2FyaTR2VlF3bDg1bzAybHBMRGJmVkE0ekJhNjNtd2JNN0ZtalBieThrSGtKTEFZRHpONFd0RGNiQzNQN3pkVkFyUm8tYnhHU04yLVcyeEMzeVNWU1AyMUdJc1Fz?oc=5",
+      "published": "2026-12-14T16:46:10+00:00",
+      "sentiment": 0.296
+     },
+     {
+      "title": "PNB cancels Dec 14 investor meet for $1.5 billion EMTN raise",
+      "source": "scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN1BQeVU1MldLVUxzTmxNTlNyMFE0UEV3dWNKSWtHeWNSSW9WRGxfbGQwVjR0VEpoVjFXamRrRDlWaDJZUVR6TWRjTk1sVVFNazk2RDhHS2R6QkpQeGRKWUJyYjY5djZPbGJfRnB2WjY3RGVDQVhkUzRNbmNzenRBdWRUYnA0dzVHZHpGaDdieGI4NHByQVBPRFlEMzdtX1BNWFQ2Wml6SngxMDFHejk2NXptSnZRUU1vMXB4eEJUZVAzZw?oc=5",
+      "published": "2026-12-14T10:08:03+00:00",
+      "sentiment": -0.226
+     },
+     {
+      "title": "SBI, PNB, Bank of India: NIFTY PSU Bank falls 3% after SC revises pension norms; Morgan Stanley flags risks",
+      "source": "Upstox",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeWRsQzVPUEtmRHVMUWZ4LURGTFNVdGZEODFmR3h2X1ZnTDJvMkZNdGxPSDVtODRhdUYwaWJ1aGxhNnZBRWFsN1FwQjFXREt3Z2RrQ2NEMnRvRkR6S0xWV3o0RGZ5Z2dON2liOWJRMkF0QUJaS3FUcTkyNFMtSWM1bXV5WFo0M0RYTWhacDEzajJXeUduM1N0SV9Gb2d0MkZkWk9RZlNCbFRabkpIR014blhVdjFCNEJXZEFKNER5aGlpZXFOYmZTVHR3SHp0NGNQVjduY0s2cGlnTXpmcHVVUEhGenl3LWRaNFJtMmxpRFY5RWM?oc=5",
+      "published": "2026-12-14T08:20:25+00:00",
+      "sentiment": 0.034
+     },
+     {
+      "title": "Explained - How a Supreme Court pension ruling triggered a sell-off in PSU Banks",
+      "source": "CNBC TV18",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOb00xaUN5bFRsUF8talBOaWxUbzE3YnVJME1qSlRsTjJkZG5QS3Yxb0s5VmczMUItb1FRX2daejBXY053MDBFYmswUWJYTE9ubzBRX2hiWFRuRXBrc1VNZjMxdVFnWWw0cVhobVJIOVRQQ2xGNERUY3pKdUxvVmIybHdxVnBEVHNZU1h0NzNNWEJ0dUx2bV9XZ0ZzdXZlVTY0YzU3RmdRdUJQcnk1NEdHYXZXM21yWVZ2dGRob0pIS3BIYUxYeUlTUmlrTzViNVMyQ3lTMkxrbmN0bTBrRXA2VnZSUDhLOEd0Y3BFYTlaOVctaWtnVUFuQ3N30gH_AUFVX3lxTE01MjhxTjRMNWpKSmVFd3ZGYkRCc3lkaUg2TTd6b21zeEdFbmo4UnZVcHU1UWdvWEtKbUFBNlFMd1h6U2FadVluUXpFRUhKT2xxQUhVWUYzTkw0c0tOVE9EWnRvY21zM0lmNnhvMnZIZUtRNjl4WFpCdmhaMzVPNmhYZC1qS0o2S05RVHVJV0NIVENMTzBKNk92cnJoczY2ejlYZU9nRC1INmlGRGYtQlhqOVJmam1PWTc2djM1RmZqaFlHSnk1VjJGaWlLb2I3bFFXTVJKY2lmUHJ6WTF6M0l1TWx4ZUhSQU96TmVNSHZIZV9tY0s1bk16RHBpX0VxUQ?oc=5",
+      "published": "2026-12-14T06:52:14+00:00",
+      "sentiment": 0.557
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    116.75,
+    114.7,
+    116.8,
+    116.47,
+    117.27,
+    118.0,
+    117.0,
+    118.3,
+    117.12,
+    116.6,
+    112.6,
+    111.75,
+    113.06,
+    109.57,
+    112.35,
+    111.92,
+    114.59,
+    115.29,
+    116.98,
+    116.0,
+    116.55,
+    118.5,
+    115.05,
+    116.3,
+    121.9,
+    122.5,
+    122.5,
+    120.37,
+    120.89,
+    121.27,
+    120.31,
+    123.9,
+    122.85,
+    123.06,
+    120.97,
+    122.42,
+    126.1,
+    126.55,
+    132.17,
+    138.48,
+    141.79,
+    142.81,
+    144.59,
+    150.0,
+    149.57,
+    154.85,
+    155.33,
+    149.75,
+    148.61,
+    147.5,
+    146.5,
+    149.5,
+    150.14,
+    149.83,
+    145.7,
+    149.1,
+    151.8,
+    150.1,
+    153.52,
+    151.18,
+    150.95,
+    144.89,
+    145.15
+   ]
+  },
+  {
+   "symbol": "KEI",
+   "name": "KEI Industries Ltd.",
+   "sector": "Capital Goods",
+   "price": 3746.2,
+   "final_score": 0.8737,
+   "model_score": 0.9391,
+   "news_score": 0.2241,
+   "forecast": {
+    "2w": {
+     "q10": -0.061,
+     "q50": 0.0184,
+     "q90": 0.096,
+     "p_beat_nifty": 0.5011
+    }
+   },
+   "reasons": [
+    "MACD positive: short-term momentum turning up"
+   ],
+   "risk": {
+    "volatility_63d": 0.3675,
+    "atr_pct": 0.0333
+   },
+   "news": {
+    "n_articles": 39,
+    "headlines": [
+     {
+      "title": "KEI Industries - 10 fastest wealth creating smallcap multibagger stocks that delivered up to 99% return CAGR in 5 years. Do you own any?",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNV1FUY1lkbVRWQlhyNkhLem5mZFJJVmxrSVJwWl9OOVZlZnZBUkpDZ1c3b0N0QVVaVlBES3U1bDdkdjQ5OGZqd1F2a1dGTWQ3YWRKNE9XYXNDQW1RcEtKN2FJUUhaR1huVmtTbWdGeFJPY3F4R2VkU0NKcHhPWHhRbmR6YWNxbnpnUEMyVkxVQkZHbm1YUC1ta0x5eUNLcnRiOWc3U21nRWQzckp5TnJvbnY4M09QSnlwUGM1RHY0bWtJenA5WnZsTEIxWDQ0eElUdUhyaGZqcUNUOUZ4QTJxc01nYllSQ0RVUmVHbURmenF6MGFhaHo4RlBhUzhkTTVJck91VTdKMDd1MExvc2NyLV9iM3A1d3N5dlZvREJ5emdoOGkzcE9EZUhaVQ?oc=5",
+      "published": "2026-12-15T08:42:53+00:00",
+      "sentiment": 0.66
+     },
+     {
+      "title": "You Can Own A Kei Car In The US. But You Might Not Be Able To Drive It",
+      "source": "Motor1.com",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaDhHQ0RrYW9hVktxOGl2TVU1Zmk0d2t6c2c3bDRrVzBDd1hHbmNkOEN0X3hLZjBucjhYem9VUzBHTEZwazE2X3VsLWdJblVGWkZNV0VDYTUyT0ZIY0p2Z28tQlFkS3l6UUtETElnV2Z0N3AxZVI2Z0J0NFFYQk5idElaeEo3TktaLXZPNHdKQjJpd1k?oc=5",
+      "published": "2026-12-15T06:58:04+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "KEI Industries Limited (NSE:KEI) ESG Rating Score Rises to 77.7 From 72.8",
+      "source": "Kalkine India",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUUR5RFFFOExKaGNRQmZFVlltaHhuMzhTUFFHYWpaNUxLTG1kdHVxTjZGOHZIWkp1WlFhb1lmT0E1SFR3ZUUxd1RKX1NLS0tsa1FWc2JJaFBwYWhDUC1iOUo3Z01Wek5xNU5zMTVmUk1SUDd3YjlYWnRTVXVrV3VVVTlGVE9VR0lOUHZuWHFQNjc3QTBaTFRFY0tQemRfWFo0TWtMc1pNR2xXaEVXVEdwZUhubXU0bkEtTFFGUlR5UXV4MXNiNjVSZmZPMXhTMDNubmF6THJkT1BGOWJxYnh1QXoyQQ?oc=5",
+      "published": "2026-12-15T06:06:00+00:00",
+      "sentiment": -0.226
+     },
+     {
+      "title": "Stock Picks Today: Infosys, UltraTech Cement, Axis Bank, HDFC Life And More On Brokerages' Radar",
+      "source": "NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQRVEtaEROSDFGZGZ0eGVTQm02VG9uYU03S0xqdm82VEVBak02eHo2XzFSNF9XWWdKcFQxZnhFSEZRT1VHRFFnenJqY3hTdHBVOFBaV21rLXNtRzVqQ2s4R1FaVllmUmRsY2pDczRtRWFzMnR2NmdnbWVoNWI3OUtIbEdCckVocGo0a3JWWUxFSndWbkhGVDdfRTFHVjV3RnRsUmJtOTRMSVdLVjJHdVFxZkRVM3lRZERTUVhJLXNYZzRmMmRpNldrYm40RWtRQkxDR2M1Vm9MSnZDRjZQR25PSFlCTGFnOW01VjZuejAxSWYwTURZd2V6ZE92XzFucDdWWkw2MmpNcmtRR0t1ZEVfell0XzJRem43ZzdsYzNaa9IBpwJBVV95cUxOaDdUcWJjYU1ha3ZRNjVLWVplRXlsN3N0bGE3TWlCLV8xNVRKUkJOLUJLUFpCOVA2ZE54bmZ1YVRMczBhMktMVklGaDY4ZFpsRWdsQUpVRnJ0ejdOYld0Q0xxMXhBRVVCYkdCZC1VV3p0Y2lCd0VKY0g3UVpRcjBVRnR3MGdDVG1OaTRZa1BpN3hmemNHWUVZYzludUlIOFFoV0Jiam4ybU1HLXpiNEswWWhXUWtLYm03bmNTdUxCb2FTbGdUQXROdGRaWVVFN1lFaFpVUnRWdnZzS0txVW5fTkFRRHpsV2phQWk0dlI3MGdfa0huelh1Ml9aRHhvV0xreXVXSUlPREZEd3p6a1RwdkxVWk52VEtPZXVIa1l3NVkwMXlGN24w?oc=5",
+      "published": "2026-12-15T01:15:54+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "KEI Industries\u2019 ESG Score Upgraded to 77.7, Rating Symbol Reaffirmed",
+      "source": "TipRanks",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRklYNXBMYWF0ZkNvQXk5Z0xUMmQta2NocDRWYVBaUzVCQ2ttM3E2R2Rnam9OV1FzRWozTDdqRUNNVjlNY052VjZXblJqcDIzNEFrbmZWOVE1ZzdfRHVuNlVReHV6YjFsZk9aM184cWE5Z1dNbVJGQkNZN1JMMU9CWGhHbzEwM1NBbFZnRU43cTFtcDZieVZPZnlYQkRWNlFObnNlRHFQb3E2RWdTU0JlMVlDY1NLNE9ucnc?oc=5",
+      "published": "2026-12-14T22:19:57+00:00",
+      "sentiment": 0.542
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    4578.0,
+    4500.0,
+    4506.0,
+    4560.0,
+    4650.0,
+    4596.0,
+    4575.0,
+    4722.5,
+    4636.5,
+    4673.5,
+    4516.0,
+    4461.0,
+    4455.0,
+    4502.0,
+    4638.2,
+    4557.4,
+    4677.7,
+    4580.0,
+    4585.0,
+    4654.2,
+    4640.6,
+    4648.0,
+    4571.2,
+    4482.3,
+    4442.0,
+    4230.4,
+    3873.0,
+    3725.0,
+    3899.5,
+    3870.5,
+    3856.0,
+    3830.8,
+    3770.0,
+    3855.4,
+    3881.4,
+    3996.4,
+    4061.1,
+    3988.0,
+    4002.7,
+    4006.4,
+    4135.7,
+    4040.0,
+    4020.0,
+    3851.0,
+    3725.0,
+    3826.2,
+    3828.1,
+    3800.6,
+    3652.0,
+    3646.0,
+    3753.9,
+    3770.0,
+    3755.6,
+    3763.2,
+    3741.0,
+    3685.0,
+    3716.6,
+    3895.0,
+    3827.1,
+    3751.0,
+    3765.0,
+    3769.0,
+    3746.2
+   ]
+  },
+  {
+   "symbol": "TATASTEEL",
+   "name": "Tata Steel Ltd.",
+   "sector": "Metals & Mining",
+   "price": 160.0,
+   "final_score": 0.839,
+   "model_score": 0.9041,
+   "news_score": 0.1579,
+   "forecast": {
+    "2w": {
+     "q10": -0.0449,
+     "q50": 0.0153,
+     "q90": 0.0638,
+     "p_beat_nifty": 0.5078
+    }
+   },
+   "reasons": [
+    "Volume 1.5x its 6-month average",
+    "Volume 1.5x its 6-month average (accumulation)"
+   ],
+   "risk": {
+    "volatility_63d": 0.3027,
+    "atr_pct": 0.0184
+   },
+   "news": {
+    "n_articles": 40,
+    "headlines": [
+     {
+      "title": "Tata Steel APL Apollo Open Offer: 26% Stake Acquisition at \u20b92,301.40 per Share to Begin on 15 January 2027",
+      "source": "Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPb0N1dFZXei1WV2VseEtqSlZuWDVtaUJyTE02ajFiWlIwSjV1RVFiU2lya2NaS001MUdwdGFHUGJob3dXTloySV9tbWVSX29xRl80eDRjcWhrbUVOcHg1b2h3UWhudjkyOElmMHN1VEl6UlNfWUlSTGlJZHgzRko4cWhmZU5yanFHTUpiQXlxMWZBTVc2M09UTHFvMVU4MVF2Q09FMGRacndzdmhZNHpjRjVwQjJBZ0dDcXdFUXo2RzN4cWpfMGtFMVU3aUxRaUZ3M2xFa0lYSWRnU0dCMlNtMlFn?oc=5",
+      "published": "2026-12-09T06:30:19+00:00",
+      "sentiment": 0.421
+     },
+     {
+      "title": "Tata Steel sets open offer for Apollo on January 15",
+      "source": "The New Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSy1qOVhOZmszZWJMSklWaXJ1Y05PODhrUDN1MDk2N3N2cWlYT0E5dU1vbXJfci03MEpBUXQwY2x3bUdxWVVRS0xaNzNFVG9uelM5RndOZF9TNWp6N0dfNGsteTNxaF9zRXdmZ0pWc2Y1aktuMnNJbXk1T05oOU96VjdhQUV5Rmp0X1pIRHp6TnF4ZHBZdExRZGl1aEZiRm1ldGFGcHBJWWrSAbYBQVVfeXFMT2YzdU9tNmdZVmRLcFV1MzZaLTJnQmVBQm1UdHFGRWdLbldwaDVrZ1VaUkdwcmNvMXByTEJRb1FueEo3V054cDY2NW9KMG5VT1N2V1lRTnpIcFA0TnpHWndGTy1EV2tlc0c3ZmlteC1naTlHcnZseF91bU94Rzg2R2JrbDFtbEs3MkQwbmMyOVF2cE84OE9DNDJNZnhKend1YkloNVZsYThIX0c1YmdPd196dm1hdWc?oc=5",
+      "published": "2026-12-09T03:55:21+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Tata Steel to open Rs 16,756 crore offer for 26% stake in APL Apollo Tubes on Jan 15",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdm5OZVdLQmxLb3p5RjJ0MHp0UVlneXRLZ1lILWVNMkRkTWhZSXNZWS1DTHYwcl85RXpFR2RySUJiSG9UamZ5ZV9rbEY5RUgzcDNMY1VXdWZ6aHFhNFB6cC14MVdCQ0I2cjZsRGt0RzA5clRWb0dGWWE1cXlMc3h0WWg3TFNpaWVNSFUtOTVlLUNNb0J4MWN6MmlocU42R2NxNG82X0ItWDlwb1NZZnRhUmdrTk9uZFctdXVaYl9yNUwyR1M0RUdOMzUzbHZzWGNYR3QyX09uT3g1MVVPajkwdWxYVnplSGN6ZmpEV9IB8gFBVV95cUxNZGFRS2V1WlFCOTMyRVYwYWdaNmk2R09zNDNwX3BoNTdTZm5pT0t5NHdhQ2FwU21rekc5Wll1RVF4N0xUZkpfaTVoekFpamJOSk0xWElpSV81em5qd1E5dWpLRGJsekdBRmlBbFpNeXVybWJHaFpTUHpxOHdNdjJtbzlkdTVWNjllR3kySVU3aTBGNE1QcTVfVnlEWG0xV3V3cUFJaGVpa2tZSmVZVlk3dU5wQ29MTUxWcXN0TXg4VXJibV9Ha055ektmMEcwZWxHU3pXYXNPdFNvY3FzT3M0MTJlWmllcDNVWTBDMHVtTTRPdw?oc=5",
+      "published": "2026-12-08T12:12:13+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Stocks in news: Tata Steel, TVS Motor, IEX, Sky Gold, Paras Defence and Dr Reddy\u2019s Labs",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPanZLVHZXNlFOaW5OM2lBdEY1ZEVBTkdtY0g0a0N3SnJyeWlKUE5CbGVWbW9tdTNHOTZ6MG5fS1poeVZYN04yN0QyYkItZ3NkaEpPWVJfWmdlNVRMR29SekxVM29wckppYkFDVVdYQUREaVhnY1ZZdDhtdWVCNm9BQjc1eUs5T2ZZLWM1LUZkNmpwYUpqRGNHSmFUY3doMUNjemJOdDFINkl0Qzc1X1QxbGhvQklZU1pVTVROSU5OMllXWlY0N2kwU2VzUDBEODhsQk5pTmotX1RERGVFQjl5MWJFZEhuWnBydldz0gHwAUFVX3lxTFBmdWJPbjU1RUFZNXZ5dEZTNzdPTzRpdVF2b1IzUmwtakFjb2lHQlhUVjJhNFJBaHNfYzBoWnpKQ1ptdkI1cFZhcG15QnhGR0VWazhaSjc3bWtwMWxoSElGWjk5dTBpdll4MF9lWXlrWEl1LUZ2all0bW5LRTNkakJFbmxJdUVBekFYVjhvRHQ5S09aZHhTTUswUkk0ZTFqX3p0em1jY3VDWUxWaGppV2MxeHlYa3hYNlExcTJETXNWcDZ5RDgzcy1HcFdoWVNERkRQMnpIdktQTEx3cUpiZmVVMU5CaDZROW9vNkJ2eU45eA?oc=5",
+      "published": "2026-12-04T08:00:00+00:00",
+      "sentiment": 0.103
+     },
+     {
+      "title": "Tata Steel Share Price Trades Near 52-Week Low as CEO Outlines Funding Plans for APL Apollo Acquisition",
+      "source": "Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObmlYZmNVOXFvc3lPZU1BaWMtQU8xd0RNV1V4cFJqcmhLVG81LWJYYU8yRW5oM09fSWhVSTV3QmZKQ3pZZmJUaGhyejdGX0d0a29DUjhwUEVaeVlGQkRJejBHZFh2TkV5QTNDY3BGa2Rhd1ZnS1hzQW90QkUyOUpSZ3ZVRmlWLU8xY2tDNWtKdkVaRHhOS3RaaDczeGFyS0RZRHNPRmt1NDFUZlVoTkdHTmxxX05maHJ6RnVhS1JmZHM3V3JPdFdDVGpXVlJ5eGlBN243SmJTeTdhdw?oc=5",
+      "published": "2026-12-03T08:00:00+00:00",
+      "sentiment": 0.178
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    183.0,
+    183.65,
+    183.0,
+    187.29,
+    185.54,
+    183.4,
+    184.97,
+    190.82,
+    188.02,
+    187.97,
+    186.3,
+    188.0,
+    184.3,
+    178.0,
+    178.14,
+    178.69,
+    175.64,
+    171.96,
+    173.8,
+    172.24,
+    175.0,
+    174.49,
+    176.4,
+    175.5,
+    174.04,
+    172.45,
+    172.33,
+    167.67,
+    169.94,
+    171.42,
+    169.27,
+    169.46,
+    167.6,
+    177.37,
+    176.5,
+    179.93,
+    182.0,
+    186.3,
+    184.85,
+    189.28,
+    188.0,
+    186.68,
+    182.26,
+    181.5,
+    179.0,
+    180.89,
+    178.0,
+    163.0,
+    159.3,
+    163.54,
+    163.94,
+    165.75,
+    163.02,
+    161.4,
+    161.0,
+    161.9,
+    162.5,
+    165.6,
+    163.75,
+    162.16,
+    161.3,
+    161.0,
+    160.0
+   ]
+  }
+ ],
+ "backtest": {
+  "horizon": "2w",
+  "period_start": "2021-12-01",
+  "period_end": "2026-12-01",
+  "n_weeks": 248,
+  "avg_pick_return": 0.008227376251580489,
+  "avg_pick_excess": 0.004538523073640848,
+  "avg_universe_return": 0.008607327698633606,
+  "avg_benchmark_return": 0.0036888531779396424,
+  "pick_hit_rate": 0.5376344086021506,
+  "pick_beat_benchmark_rate": 0.5080645161290323,
+  "weeks_top5_beat_benchmark": 0.5241935483870968,
+  "mean_ic": 0.029932673387643816,
+  "ic_t_stat": 2.6714004971881984,
+  "q10_q90_coverage": 0.82354898828541,
+  "chained_cagr_picks": 0.18563248809267408,
+  "chained_cagr_benchmark": 0.0874720637815174,
+  "decile_excess": {
+   "0": 0.0039105458447261715,
+   "1": 0.0034562414708585853,
+   "2": 0.003035532510169859,
+   "3": 0.0024230142527917596,
+   "4": 0.0038822292181527832,
+   "5": 0.004838930735284411,
+   "6": 0.006376457193362918,
+   "7": 0.006822416095399901,
+   "8": 0.006367339563580073,
+   "9": 0.007390119630870298
+  },
+  "trend_check": {
+   "top5": {
+    "downtrend": {
+     "n": 170,
+     "avg_excess": 0.022588052326053553,
+     "avg_return": 0.03190614353233916,
+     "share_positive": 0.6411764705882353,
+     "p10_return": -0.05443211919192421
+    },
+    "no_downtrend": {
+     "n": 574,
+     "avg_excess": 0.005538822980255698,
+     "avg_return": 0.00756048022645525,
+     "share_positive": 0.5348432055749129,
+     "p10_return": -0.07585506493753007
+    }
+   },
+   "high_score": {
+    "downtrend": {
+     "n": 1598,
+     "avg_excess": 0.009461702255087736,
+     "avg_return": 0.023657350812084428,
+     "share_positive": 0.6226533166458073,
+     "p10_return": -0.06210211336436504
+    },
+    "no_downtrend": {
+     "n": 9235,
+     "avg_excess": 0.006427172647367478,
+     "avg_return": 0.008465818321160213,
+     "share_positive": 0.541959935029778,
+     "p10_return": -0.06662949099754628
+    }
+   }
+  },
+  "round_trip_cost": 0.004
+ }
+}
