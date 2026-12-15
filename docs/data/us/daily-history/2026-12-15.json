@@ -1,0 +1,468 @@
+{
+ "market": "US",
+ "generated_at": "2026-12-15T16:22:18+00:00",
+ "as_of": "2026-12-15",
+ "horizon_days": 10,
+ "eligible_size": 469,
+ "picks": [
+  {
+   "symbol": "TWLO",
+   "name": "Twilio",
+   "sector": "Information Technology",
+   "price": 174.82,
+   "final_score": 0.8952,
+   "model_score": 0.992,
+   "news_score": 0.016,
+   "forecast": {
+    "2w": {
+     "q10": -0.1229,
+     "q50": 0.0184,
+     "q90": 0.1323,
+     "p_beat_nifty": 0.6237
+    }
+   },
+   "reasons": [
+    "MACD positive: short-term momentum turning up"
+   ],
+   "risk": {
+    "volatility_63d": 0.6877,
+    "atr_pct": 0.0468
+   },
+   "news": {
+    "n_articles": 39,
+    "headlines": [
+     {
+      "title": "TWLO Dec 2027 120.000 put (TWLO271217P00120000) stock price, news, quote and history",
+      "source": "Yahoo Finance Singapore",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80alVKRmM1dlY1b2xoc2lsWGdjVmt6VDF5RTBKSzlYNWh5VXIxYzRPUjdwNXBMQkNNb3RiTndRdkFvMTRxbDBjQWhtaGJHX0RCUE4tVGVvMmMtVzdxT1A5d3NzLU1Odw?oc=5",
+      "published": "2026-12-15T04:28:28+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "TWLO Dec 2026 215.000 put (TWLO261218P00215000) stock price, news, quote and history",
+      "source": "Yahoo Finance Singapore",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BVHBaeWh5WXgtMjNMbUZDZk51Z21BLVY0bC1mQVhGYjhranRiUFdfMldNbFpqZmlINGJFaEQtajRFRFpWVWhac1RaMFNQd3JDQU41bHRnUjZQQTF5cmo4VXJaS25CUQ?oc=5",
+      "published": "2026-12-15T03:33:03+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Twilio Inc. (TWLO) stock price, news, quote and history",
+      "source": "Yahoo Finance Singapore",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aYkN0d0w5OGpjNU5TUHk4dkNuTXVNcVE3WXhYMmJwR1hxbUJldjVodkJ5YkJmdWJZQ2tBY1IyNGJxNUtpTXhkYnlLVThydC1FdHc?oc=5",
+      "published": "2026-12-14T19:31:02+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "TWLO Dec 2027 135.000 call (TWLO271217C00135000) Interactive Stock Chart - Yahoo Finance",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tazFtaEpjTlhMZEJtRFVfbGpuOHRndklpT3VmWWdBdUVmd2daZnFEbEhnV2FwTHB6RFMtNjNZSTdaWjRnaWF0eFF0RGtpMmRFVTM2UW5EM3NMaXdmUjQ4YlJFRkNEa3JPblBJN0xR?oc=5",
+      "published": "2026-12-13T18:35:28+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "TWLO Jan 2029 130.000 call (TWLO290119C00130000) interactive stock chart",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xbzAtNW03LUM3SXR4VURkWjBPT2tBbHRlSm54a3VDM3NaUk95YU4wSEdrVjVGMVZVN3QyRFl6djAybE5RVEczZUNfdEJNSlh1dkRWZl9EYmtSYmJINFVveHJzVGZ6eDhiRW9CdlVB?oc=5",
+      "published": "2026-12-12T22:32:06+00:00",
+      "sentiment": 0.0
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    246.24,
+    243.84,
+    266.06,
+    284.53,
+    290.7,
+    299.66,
+    275.8,
+    286.98,
+    290.78,
+    292.46,
+    301.27,
+    294.58,
+    300.91,
+    280.41,
+    273.0,
+    275.77,
+    289.47,
+    282.66,
+    281.59,
+    271.12,
+    273.4,
+    244.37,
+    257.29,
+    258.69,
+    266.68,
+    253.63,
+    261.79,
+    263.65,
+    254.56,
+    253.77,
+    241.9,
+    205.03,
+    207.6,
+    213.77,
+    213.5,
+    200.96,
+    202.02,
+    206.64,
+    214.21,
+    219.48,
+    212.21,
+    211.21,
+    199.42,
+    194.13,
+    195.93,
+    178.78,
+    172.1,
+    184.43,
+    180.61,
+    180.79,
+    185.61,
+    187.48,
+    191.81,
+    194.1,
+    192.28,
+    188.73,
+    182.08,
+    184.47,
+    180.92,
+    169.13,
+    165.49,
+    169.37,
+    174.82
+   ]
+  },
+  {
+   "symbol": "FCX",
+   "name": "Freeport-McMoRan",
+   "sector": "Materials",
+   "price": 48.13,
+   "final_score": 0.8897,
+   "model_score": 0.9766,
+   "news_score": 0.084,
+   "forecast": {
+    "2w": {
+     "q10": -0.0891,
+     "q50": 0.0124,
+     "q90": 0.1118,
+     "p_beat_nifty": 0.6165
+    }
+   },
+   "reasons": [
+    "MACD positive: short-term momentum turning up",
+    "RSI 34: oversold, bounce candidate"
+   ],
+   "risk": {
+    "volatility_63d": 0.4904,
+    "atr_pct": 0.0403
+   },
+   "news": {
+    "n_articles": 38,
+    "headlines": [
+     {
+      "title": "Can Freeport-McMoRan's Growth Projects Power Its Next Production Boom?",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQenVCcnBZbkQ4Wm5ubTBJbWZaNnBUZFRmcExaMXJ0QnhRZVhObDRjeHZ5WHlqek1pQld5bW1JZ1hCU08tdlR4NTNkdE94Q0JqSTZZbm9ZSWdJUWE0WHY3MDVFUGZqaGJTenR3QThVS2pkb3R3Z0E2YjFNakRTZlg5N2VMeHVEcVhrTHNhWFZIRjBjTXRuNlNSSEdjX0J2UU01WUVTUl9EanFDU243NXJzV21nUVFuczVZbGNtckc5aWg0RzQ?oc=5",
+      "published": "2026-12-15T13:16:00+00:00",
+      "sentiment": 0.296
+     },
+     {
+      "title": "Freeport-McMoRan Inc. stock underperforms Monday when compared to competitors",
+      "source": "MarketWatch",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQWRQTkNBUTV5a2ViazYxYW13SnRNaFh5eEF6ZWRnSWZwUGh1MFJUZ0lzVFU0TUoyeHMtenl1dWdJOEw4SUVjcG9ZSGE3anVzUUh1bE1seWVkNnNON3ZuTzhaMXdDQXRuRFN2UVVjYUZfTXRwcU1ablQzbWRDTmNoakExSmtkSFJ1Y29ReEduanczZmFhcVhMT3ZLWC04bGZTbXJySHR1dF9tQTVnMUZPM3g4ei1KMU9EOFM5dW9iWFZHc01PNmUyeWhid29ZVEFDemc?oc=5",
+      "published": "2026-12-14T21:45:00+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "symbol__ Stock Quote Price and Forecast",
+      "source": "CNN",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiZ0ZWM3BMMlc4T1lZbWk1dDhfSW1iV0RYdk44VjRTSmNPT3NGSjVIdkhNWkVKOHFVTEh5N0h1cGdQVndDX1FmVHNudlMzVk0?oc=5",
+      "published": "2026-12-14T12:42:12+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Why is Freeport-McMoRan stock sliding today?",
+      "source": "Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOM29FYklheEF5WVBZRXdMc2tjZjdfaDM3aXVTV1dURzd4eVNsdy1MYjJYLTljdC1wUnQ0bkg5dWRzbkZjbnZrb0ViSkxfcVJUQ1RISWJIWXlXOHhjRFBocGhWY2p2MnVIckItS1hMVjJEY09BMUMtWGNDSTJTQ2ZtbWNoVm5IRFQxMnY0ektxWDJMdDdneW5vT0tLUkEyQU9ERld3QWgwWQ?oc=5",
+      "published": "2026-12-14T11:23:56+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Freeport-McMoRan Inc. (FPM.F) interactive stock chart",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uS3RZUUpka3B4NWQ1WVc2OExVTlhtcFRGR0dDMmdYazZCdjROT3dCZmhjaDJ3TVBxOVcyZFN0TlFQODhjdkdLbG5vOW9SM2p0aU5Yd08wMHQxbDg?oc=5",
+      "published": "2026-12-14T02:53:55+00:00",
+      "sentiment": 0.0
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    70.7,
+    71.39,
+    72.0,
+    74.19,
+    72.42,
+    71.92,
+    72.15,
+    71.8,
+    70.64,
+    69.85,
+    69.13,
+    71.88,
+    72.44,
+    72.4,
+    71.71,
+    70.99,
+    73.53,
+    73.13,
+    72.26,
+    69.47,
+    70.06,
+    69.54,
+    69.75,
+    68.87,
+    68.9,
+    64.59,
+    65.18,
+    65.16,
+    65.95,
+    66.6,
+    66.14,
+    62.47,
+    62.97,
+    61.77,
+    62.6,
+    57.9,
+    59.42,
+    62.33,
+    60.31,
+    62.12,
+    60.45,
+    59.24,
+    55.19,
+    55.3,
+    51.45,
+    49.12,
+    45.99,
+    49.71,
+    47.73,
+    48.55,
+    50.77,
+    50.71,
+    52.42,
+    53.09,
+    53.82,
+    54.06,
+    52.54,
+    52.81,
+    53.89,
+    51.36,
+    51.04,
+    48.78,
+    48.13
+   ]
+  },
+  {
+   "symbol": "CRL",
+   "name": "Charles River Laboratories",
+   "sector": "Health Care",
+   "price": 323.68,
+   "final_score": 0.8866,
+   "model_score": 0.9653,
+   "news_score": 0.1435,
+   "forecast": {
+    "2w": {
+     "q10": -0.1133,
+     "q50": 0.0101,
+     "q90": 0.1419,
+     "p_beat_nifty": 0.644
+    }
+   },
+   "reasons": [
+    "Short-term dip (-5.3% this week) inside a long-term uptrend",
+    "Strong 6-month momentum (+75%, top 0% of universe)",
+    "Outperforming S&P 500 by +26% over 3 months",
+    "Price above rising 200-day average (uptrend, golden-cross alignment)"
+   ],
+   "risk": {
+    "volatility_63d": 0.5241,
+    "atr_pct": 0.0418
+   },
+   "news": {
+    "n_articles": 37,
+    "headlines": [
+     {
+      "title": "Moderna, Glaukos, Kymera lead mega-cap healthcare stocks with top momentum grades",
+      "source": "Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX1ZLeE9zUWpHamIzM0xRekIyazVFaW95TjhJckowaGllUWZTSmlURGhfVTdiSG9NQVV6cFNDcUZ4UmF2V3VKUFpMRzd4QklpOXdvdFVGLXRUMjBmWHkzWTlYQi1yOXBfTzlQUGhUTEFlMEdBZ0I4RVhtNVdkdE0zODhHbFB4V0xMc2lKUHEzbTd4cFM3cDNjaWNWYzRzUVNjeE81em1PbGFNSXBtVDVCWTZ3YWRoNUtO?oc=5",
+      "published": "2026-12-15T15:00:03+00:00",
+      "sentiment": 0.202
+     },
+     {
+      "title": "Charles River Endotoxin Test Supports LEO Pharma EU Approval",
+      "source": "StockTitan",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQkF0X25nQjBSZUYtZ1c2UXVpdTJKOG0zdE11cnhZWVN5bndvNjJkS0ZjQnJCNHVmSWI4TWlYX3BWdTYyUEZ5OXpvUEE4aFJmeHNpWnlicC1uQzZkcktOQXFfTEo0UE5Vb2FSY1pPX2E0cFpQaVpPNkxtMmdEOTJ2ZGhXeXVXTTJyRWdHeVV0dEx5Vkh2ME9OT1kxa1lUamN6dVltc1JweTlxVnRzWXBSSEN0dw?oc=5",
+      "published": "2026-12-15T13:00:00+00:00",
+      "sentiment": 0.612
+     },
+     {
+      "title": "Charles River Laboratories International Inc. stock underperforms Monday when compared to competitors",
+      "source": "MarketWatch",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVWtUYVBndHJCUUIyZWF6WDhydy1UM0pfWFBhY1FZR3Z2SndrZVMwc0IwM2M2cktMY2lmM2FUd0NFZ1Rwd1pBVlBFSFR6bXpZdURlXzNKS0ZhR2VsLWs4QmdxSVM3ZDRaa0VkUm1fOEFCRkhJT2pfYVVySEZ2c1JnYjNpRmZMb1drM0FxN3BIRE5sM1c3aEJmUXN2N05OQWEwTExCY1lDcW45TnZJLVFSQl9LNlVFR1JwSUtnck9Rd2tsbV80a1oyZF9FTVRlc1lkdThiNV9zSGx0LUxrWUFfUHZ3QVV5djJ2V2Utd2hOa2xUdw?oc=5",
+      "published": "2026-12-14T22:12:00+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Charles River Laboratories International, Inc. (CRL) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWNjZiX1RHMlVLSnZGeFZLNDV0Z1pYZnNYYlYyR3BwQ2FHZjlEMWwtdUhpUWZOS3A4cGNJNmM4TThIX2t0SHdpcnJwdTFEa2J5?oc=5",
+      "published": "2026-12-14T21:37:18+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "AnaptysBio Says FDA Issues CRL for Imsidolimab Over Manufacturing Issues",
+      "source": "TradingView",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcGFsb2V1a21FVXdoZFFDdTRuZk5DSXZKZzRRZzg2Vmd2d0J4akhFRG5QeHAyblVrSUlxLVJ1WW9TZmhOd1BzSzNmaFBtQXJGVDN4azNhMXBWMlBQQnEtdGZBbEVzdTFiUUh3YkEwcG9IR3dCaWlJWlBBaENKcThzZXZQRlhTck02ZnF0SUx2c3V5QklUNlJlTHA5WjZnRzhzZDRiN2xXVUFVc3QxWFZDX2hoOVFGelVMNHlPNHJkVVVrbjN4UmNDeGdOendXcEk?oc=5",
+      "published": "2026-12-14T18:23:00+00:00",
+      "sentiment": 0.0
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    281.67,
+    278.06,
+    279.01,
+    285.11,
+    277.33,
+    294.44,
+    292.84,
+    294.59,
+    295.96,
+    295.01,
+    286.83,
+    290.19,
+    310.77,
+    304.96,
+    300.3,
+    298.0,
+    301.79,
+    301.86,
+    299.02,
+    302.0,
+    306.24,
+    300.15,
+    300.02,
+    315.45,
+    344.87,
+    339.66,
+    345.37,
+    357.27,
+    358.84,
+    373.98,
+    376.1,
+    359.41,
+    338.54,
+    351.87,
+    326.29,
+    313.02,
+    337.52,
+    353.34,
+    345.8,
+    342.69,
+    340.81,
+    337.97,
+    335.52,
+    332.16,
+    333.25,
+    327.93,
+    314.32,
+    338.26,
+    336.13,
+    332.08,
+    337.39,
+    346.64,
+    344.8,
+    362.55,
+    359.54,
+    363.49,
+    344.0,
+    341.69,
+    341.34,
+    327.65,
+    326.71,
+    321.46,
+    323.68
+   ]
+  }
+ ],
+ "backtest": {
+  "horizon": "2w",
+  "period_start": "2021-12-07",
+  "period_end": "2026-12-01",
+  "n_weeks": 251,
+  "avg_pick_return": 0.013608209607827508,
+  "avg_pick_excess": 0.00972757732175162,
+  "avg_universe_return": 0.005083151235438944,
+  "avg_benchmark_return": 0.0038806322860758884,
+  "pick_hit_rate": 0.545816733067729,
+  "pick_beat_benchmark_rate": 0.5351925630810093,
+  "weeks_top5_beat_benchmark": 0.5776892430278885,
+  "mean_ic": 0.013770550987693224,
+  "ic_t_stat": 0.6935830332106635,
+  "q10_q90_coverage": 0.8099801418907228,
+  "chained_cagr_picks": 0.24389525225680297,
+  "chained_cagr_benchmark": 0.08230611081351213,
+  "decile_excess": {
+   "0": 0.0011619655771908685,
+   "1": 0.0013204929570110548,
+   "2": 0.0005432493173616287,
+   "3": 0.0006675480418994527,
+   "4": -0.0011220754608698802,
+   "5": 0.0004685809139653322,
+   "6": 0.0012511428582321267,
+   "7": 0.0016178652816103852,
+   "8": 0.002710813917944302,
+   "9": 0.003333695813402786
+  },
+  "trend_check": {
+   "top5": {
+    "downtrend": {
+     "n": 254,
+     "avg_excess": 0.006636175984652059,
+     "avg_return": 0.013151537852674517,
+     "share_positive": 0.5275590551181102,
+     "p10_return": -0.11490059452953841
+    },
+    "no_downtrend": {
+     "n": 499,
+     "avg_excess": 0.010842427359217565,
+     "avg_return": 0.013381934767909828,
+     "share_positive": 0.5450901803607214,
+     "p10_return": -0.10488028289254132
+    }
+   },
+   "high_score": {
+    "downtrend": {
+     "n": 8632,
+     "avg_excess": 0.006567981864095497,
+     "avg_return": 0.013637652997351146,
+     "share_positive": 0.57483781278962,
+     "p10_return": -0.08386789784379184
+    },
+    "no_downtrend": {
+     "n": 18779,
+     "avg_excess": 0.0015447858879208398,
+     "avg_return": 0.004302993912792105,
+     "share_positive": 0.5168006816124394,
+     "p10_return": -0.07594170954174069
+    }
+   }
+  },
+  "round_trip_cost": 0.002
+ }
+}
