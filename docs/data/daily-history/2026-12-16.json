@@ -1,464 +1,70 @@
 {
  "market": "IN",
- "generated_at": "2026-12-16T06:13:01+00:00",
+ "generated_at": "2026-12-16T21:29:25+00:00",
  "as_of": "2026-12-16",
  "horizon_days": 10,
- "eligible_size": 136,
- "picks": [
-  {
-   "symbol": "MAHABANK",
-   "name": "Bank of Maharashtra",
-   "sector": "Financial Services",
-   "price": 93.4,
-   "final_score": 0.7995,
-   "model_score": 0.8501,
-   "news_score": 0.1939,
-   "forecast": {
-    "2w": {
-     "q10": -0.0609,
-     "q50": 0.0238,
-     "q90": 0.1067,
-     "p_beat_nifty": 0.5213
-    }
-   },
-   "reasons": [
-    "Short-term dip (-11.6% this week) inside a long-term uptrend",
-    "Volume 1.6x its 6-month average",
-    "Price above rising 200-day average (uptrend, golden-cross alignment)",
-    "Volume 1.6x its 6-month average (accumulation)"
-   ],
-   "risk": {
-    "volatility_63d": 0.4464,
-    "atr_pct": 0.0471
-   },
-   "news": {
-    "n_articles": 39,
-    "headlines": [
-     {
-      "title": "Bank of Maharashtra shares tumble 12% after CM Fadnavis\u2019 drought relief package. What\u2019s the concern?",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPQUoxcW9tMFBITEI4WFJaU2lXbHlxelo2VW1zQm9FdExtQm9BUS1tNmdqd2poRXRYbElYRXlCZElmYjdxeG1kbnFaSWxGbTY5dmVFRVFpS2tEd2RCZzBxYXk5SG9ueGg2ZWNnUVAyUXpGaExjTlYyVV9YTUJ0Wi1rRFZVcFh2M2I0amFENVBGUzZIcExFb1R5UC1fdmlDTlFyQVowYnIzSE5sRlZtNGhJVXJmalpUdlhTS0Z4RFQxMGxwbkg0elV0dWM1aEZfYnJHcEFSUlBQVkFzX0h2UVo2aW5FRERQR1RjTmFZcnM5ZnMtdHJqTGtRMWIwazJlUdIBgwJBVV95cUxQVGhhTTdsNGtEcXhBZWl3NnJiV25wWjJTQ1hSNWtnemZBd3FxQUlxM2hUMzJlVk14ZzJSeU9Id2wzSmMzMGE5WThkMXpSQTFUcV9udVdjY3dOOFZuVDhKOFlTZVR0UDZqQkotUjU3ZTlyYXNpdXRkZHl6ZXJsVWVOV1pDV1N1cmRqYW1yWTRheHZuWlJpV3FwTy0xMzFaNTM5ck9UT0M0TE95azJMc0IwdHpDMDdrbXFIRW9MU0dPLTduUGszUWUtZERqTXdXSEJ5anlxUkxQbnZSa1pXTk43eWlZMVJ0dTd1bml6OE1tN2NMRXNiQWVxUS1EbnBERHBQUElZ?oc=5",
-      "published": "2026-12-16T05:47:42+00:00",
-      "sentiment": 0.649
-     },
-     {
-      "title": "Bank of Maharashtra shares plunge 11.5%, suffer biggest single-day fall in two-and-a-half years; PSU banks fall",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNQ1lLM05KNXV3WldrZE53NXhyOVVuektXNGI4djBWUk9jX3dLR3kzaXBWZ3RFajZRTEx6ckhEbjhDWnBYUWM4OGpicUtWS2lVUUFheE1kN1dzakI2MlpjdngzRGFKaGc3eklILVhpTkd2ZGp6dy1GNlp0NEFfaHhjbzRpNVpvbVhWQmpMeVhlSGVHLUxTOEhBX21DTHF1NDNDVVV2SElidjQ1UWcwMXoxN3VLUGtJQVFjYUZXRVlQdi1fMVUtVmxKM1o4NFpBdXJCRkpxemlsTngtbkhiV2ZySDF5UnR0YlY5SklBM2pNZGVxUGVBbWdOR3ZiY0RsVkli?oc=5",
-      "published": "2026-12-16T05:35:00+00:00",
-      "sentiment": -0.7
-     },
-     {
-      "title": "Biggest fall since June 2024! PSU Bank stock Bank of Maharashtra share price crashes 11% - What's spooking investors?",
-      "source": "Livemint",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQR2lnVFFmN1JMbjBzSFpqeFNWR2Vpc0RHR2luNV9ybzRYTGVGRzVRREFxRHBuRzl1ZkpOeVhhNk1IazBUR2R4LXNEWW9NYWd4TzJ2amtEdVBxYXByblpKSHRUTUlYUjNLb0liTzNvTVhJUnZXd0pJWW5rMkdvalJqT3ZZSEtWNkdGS0dmXzVXaUF4R25seDVFTVBFenNucjZjRDVMM2VrcUlTNlM1VGp5SElXREdTYUxLWXZydE5nZThDRnQ0dFA4NEJ0NWdyVGd0N1NXUHNTWW9TOUpGY2doam5nTmJ0eWhWdW5iTUozNDF3dG9BTF9lcjcxVV92cFZXb24wU0hLZXluX3dUY0HSAZMCQVVfeXFMTzd4U0c4cXl2Z2tBaVVlZVBsYkxMaVdjbGZTYTA3ZUdhcVc0N1N6Qm5nRV9yNWRaVjh2UXhCMi1KS0M1RmoyV3NzeTlQbGtsUzlGS19FU1FxUXhUdUJpUERNM3ViX180MGdtWFB4VnNPRi0zX2tERlhySU9KNjZ2MnVENUY2bzFzRnJTWlFlbG1BSjZnLU9JSk5yRklfQVMxb1B2N1Etb0xSbGU2SEZtZnZXbzUyV3JPYTltcENYZjVjQmc0dkIycUJYaHEzNG1RaEUwWC1NVGRxc1ZhRDRNamZhZEhzdTljZ0RkclVxd1d4bHVwRE1mTE9Gam05ZlpSMEZEYUpQMXh1MkhNQ0hNR3FvVzQ?oc=5",
-      "published": "2026-12-16T05:16:34+00:00",
-      "sentiment": 0.359
-     },
-     {
-      "title": "Why Are PSU Banking Stocks Falling on Tuesday? Here Are the Key Reasons; Bank of Maharashtra Down 11%",
-      "source": "Dalal Street Investment Journal",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOWJ6REN2MmJCaHpOUUZqM3BycndpLXdidm9kRld2WGJEWXFORHZmY1pYSENJQ0FDQ1U3TWVvdlJ2OWc5dEp5THg1d1Fnc2dweXZwcUNJdThuN0l0TWhlZEVubUpyeE9Zc3d3Q3QtTi1obE9DZTR2T29yRk5OY3p6ZHNOY1BlMXBELUxBSFZkRE9fVEFQaFlSYjZQVmh4enpIRXdrclVIWG0zQ0hMbGV1d1JENDhBQWMwcmFXclg5d3c2aUhmY0RIUVo3M0xUMTVxN3FaTXhSaWk5b3NKa3hDUw?oc=5",
-      "published": "2026-12-16T04:49:55+00:00",
-      "sentiment": -0.153
-     },
-     {
-      "title": "Nifty 500: Prime Focus jumps 6.8%; Bank of Maharashtra slumps 9.5% on state's farm relief package",
-      "source": "CNBC TV18",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVWFKYjhOQmJfX1VaNFJSS3ZlRjhaWlZyelhhTHpPZ1E3VVd2NnhXZlpESlVjX0ZhY05XTENQb0psanR0bkRoWlEwcjkyN2FNWkMzbTNKVWlVNEttMHFONWdmeGlfV3U0cGtuQUhhN2FOYXEyVXpLcGRJVy1NWU04aHdad0V0UDRqcGJ5V24xc1d6dFFUcTFlQjJqYjJ4dUxPZmR2TGVUSExqUlVYNWhyRkRJeG9rdVRoLUxKdG82c0pkU0tQVVdMb21tM19CY3lFN21xS3hCWWxXZTEyU19rbnBzSGY1c0Qw0gHuAUFVX3lxTE9KY1JOSHNJX0gxUTA4cDdZQjVrZVVmN2FQbjBheHZGTURBVEs2QkhlV3g1YTk1M3ZFMEtyOWR3RVc3b2RabUN5WUVYMzdOTXhwa3QtUVkzcWIzRGhqS0lDZ3JVUUNjejZzbXVYOEdVYXFxSEp6b0FBcnlGYmNWU2NEY1ZENUJLV2dkX1lzdHBtQTNNRkszRGs5eFdkT1JCWHhfMTF6THRrb3NXSzNZczRSV3NzQlNaeWEwSmxBdlZVVnRTYlJoWU5sV3VqQm1zaEZpRE9saVJRcV9XVFhVcUNmODU1NER1amVOMmFaeGc?oc=5",
-      "published": "2026-12-16T04:36:18+00:00",
-      "sentiment": 0.66
-     }
-    ],
-    "llm": null
-   },
-   "chart": [
-    79.56,
-    80.21,
-    80.8,
-    83.54,
-    82.2,
-    82.4,
-    84.11,
-    82.38,
-    84.88,
-    80.85,
-    79.16,
-    79.37,
-    80.5,
-    80.9,
-    80.8,
-    84.15,
-    82.05,
-    83.16,
-    83.0,
-    83.74,
-    83.1,
-    80.16,
-    79.79,
-    80.96,
-    79.04,
-    78.48,
-    75.32,
-    76.12,
-    80.0,
-    79.95,
-    81.0,
-    81.36,
-    78.99,
-    80.6,
-    79.61,
-    85.1,
-    86.91,
-    87.68,
-    90.2,
-    91.79,
-    91.7,
-    92.0,
-    95.99,
-    96.0,
-    97.98,
-    99.45,
-    97.56,
-    98.71,
-    94.2,
-    95.73,
-    98.9,
-    99.72,
-    99.6,
-    97.67,
-    99.99,
-    98.9,
-    100.12,
-    105.7,
-    105.44,
-    107.16,
-    103.98,
-    104.26,
-    93.4
-   ]
-  },
-  {
-   "symbol": "ADANIENT",
-   "name": "Adani Enterprises Ltd.",
-   "sector": "Metals & Mining",
-   "price": 2429.4,
-   "final_score": 0.7815,
-   "model_score": 0.8361,
-   "news_score": 0.1256,
-   "forecast": {
-    "2w": {
-     "q10": -0.0374,
-     "q50": 0.0286,
-     "q90": 0.0825,
-     "p_beat_nifty": 0.4882
-    }
-   },
-   "reasons": [
-    "RSI 26: oversold, bounce candidate"
-   ],
-   "risk": {
-    "volatility_63d": 0.3182,
-    "atr_pct": 0.0256
-   },
-   "news": {
-    "n_articles": 40,
-    "headlines": [
-     {
-      "title": "Adani Enterprises incorporates Nashik Phata Road Ltd for NH-60 flyover",
-      "source": "scanx.trade",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMlh1dkxSY1oxV01lSlV4WVVTLTh5TDQ2ZkRMZXZUUjJ0N0JyNTg3MmRTNVhKSkhheHV4dHVaY05EZ0haUnZCdEZpOU11cVhRUG1SVTQtT0Q3UjZJdy02OW00WUhqSkVxZWlyLTBhVXl0V0pzUUJzQndfWllNaElCTUM2VXVPcWVnUlpNbmk4MkhaaDRQQnpObFhDVFR6bThyQ01oRk5RbWtSbHRJZzdkRHJremk5Qmh6Ym0tUEJ0SGI?oc=5",
-      "published": "2026-12-15T23:12:00+00:00",
-      "sentiment": 0.0
-     },
-     {
-      "title": "Shares of three companies and debentures of Adani Enterprises to be listed on NSE on December 16",
-      "source": "Traders Union",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZXRjb0M0eGZOTzItYmUwdHE1T0hjbVBuR3RoVUloNlYzQnNVWW52Ny1fal9XZ2ZVZzdBalViRlh5aHpsSEg1ZnU0d1NUaDVkOXNPTVVuNUdibEFER1Z4YmFFTzVvQVdZY0wtbUpZSHF1YnZlMkhMWmVqRVVKSTVsVGs1T1R1U1dUS3hBajdxR0pJOWVVcm16bkhFQjE0ZFlJZ1E?oc=5",
-      "published": "2026-12-15T14:34:51+00:00",
-      "sentiment": 0.296
-     },
-     {
-      "title": "Top 10 Adani Shares List To Watch Out For In December 2026",
-      "source": "Samco",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX0Q3dWt1S3V1MkNyMU9rZlJoWU5uY053WXNyb2JTQi0yTTAxTnJiYmFOb2RYcEF5NFFYMzFjS0RSVjBWYmxfTFJHNUFOc2MybXl2cXR3dXJZbDdodUZiTUdXTmw4VGJSMDl6VHM1QXp0QUNCZmdJNldGLW5CWWRJVWNnSFk?oc=5",
-      "published": "2026-12-15T06:51:00+00:00",
-      "sentiment": 0.459
-     },
-     {
-      "title": "Weekly Recap: Rs 15,000 crore share sale draws bids and copper wire debut",
-      "source": "TradingView",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZnhDUGNIRTV5R0puT1JpNFdMc0tiVmJmdkFlR09jU3pYeGdpNTIxd3pFNDN2UXdNS3hZcEpFd3VHN19GZEN3a0VvSW1HbWJ2cEo1aW83VVNvVGhTWllBbTNUUHRVR2hGdTlnT080VjlmV2Z0TkhvVTdLS0JWX01Rd3lLYkhXYVZtWGUydFpOellnZHdGd1p3M0FPZHNQTUhXMWVrQU5NbU5vZzNjM0FGUElrcnpEZGxEbHhNZWota2IzeEFrakg0d2ZwclJHRDA?oc=5",
-      "published": "2026-12-14T01:00:00+00:00",
-      "sentiment": 0.296
-     },
-     {
-      "title": "Adani Enterprises NCD Issue Closes at \u20b91,787 Crore With 3.66 Times Subscription as HNIs Lead Demand in Fourth Offering",
-      "source": "Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNSnYzWFZhZGdiZkRNcE94YmVmSFlxV3NKRlVEa3N5WkVBdFRWcnZmRklIdHk2a0xKdkJId3ZvdkxQWWllX1FRZTE0ajd6UE83WjhLdFpvUTdieGVyejdOb3MwNFgwUy1PRm9hSVVSVlRPcW82QTZQM2hLVV9vOThpOC1CV1JZR3dqem03NzYtQ1p0ekd4SHFqQ2xLbUkwZi0yTDBGWFJRcTkzb1pOb1M2amZseml1cE9ROEl1TElkVnlvMzJCRWdtRjZpb1dJa2VhTUVpcGtPM0VHZ1ZLNk1xb04zUy1LdnhwSGhwcFh3?oc=5",
-      "published": "2026-12-12T05:32:13+00:00",
-      "sentiment": -0.128
-     }
-    ],
-    "llm": null
-   },
-   "chart": [
-    2928.6,
-    2920.0,
-    2923.2,
-    3020.0,
-    2975.0,
-    2997.0,
-    2993.2,
-    2900.0,
-    2916.5,
-    2831.1,
-    2972.9,
-    2903.4,
-    2816.8,
-    2864.0,
-    2849.9,
-    2743.0,
-    2596.0,
-    2634.4,
-    2630.0,
-    2695.0,
-    2722.6,
-    2700.0,
-    2692.0,
-    2657.5,
-    2594.5,
-    2550.0,
-    2477.0,
-    2508.0,
-    2490.0,
-    2479.8,
-    2607.9,
-    2579.4,
-    2615.4,
-    2593.3,
-    2709.2,
-    2733.3,
-    2745.8,
-    2706.3,
-    2714.5,
-    2741.5,
-    2688.0,
-    2659.0,
-    2745.1,
-    2684.2,
-    2703.1,
-    2709.0,
-    2677.9,
-    2668.5,
-    2660.0,
-    2640.4,
-    2639.1,
-    2618.0,
-    2610.0,
-    2601.0,
-    2612.9,
-    2613.9,
-    2566.8,
-    2514.0,
-    2512.7,
-    2475.4,
-    2466.0,
-    2444.7,
-    2429.4
-   ]
-  },
-  {
-   "symbol": "IDEA",
-   "name": "Vodafone Idea Ltd.",
-   "sector": "Telecommunication",
-   "price": 11.22,
-   "final_score": 0.7775,
-   "model_score": 0.8228,
-   "news_score": 0.1926,
-   "forecast": {
-    "2w": {
-     "q10": -0.0458,
-     "q50": 0.0302,
-     "q90": 0.0922,
-     "p_beat_nifty": 0.4833
-    }
-   },
-   "reasons": [
-    "RSI 34: oversold, bounce candidate"
-   ],
-   "risk": {
-    "volatility_63d": 0.3416,
-    "atr_pct": 0.0338
-   },
-   "news": {
-    "n_articles": 39,
-    "headlines": [
-     {
-      "title": "Vodafone Idea Share Price Gains as Bank Funding Remains in Focus",
-      "source": "Kalkine India",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORDVUQVhqN2JPcEs4a2ZrTXhqNUd4N2pCSzJUSGxWQ0RIcGVFZW5jc0o2cmt3YWVZLVU4R0p6c1U2NWNQS1NLdVNvYVEzR0JkT2NIS2k4Wnh2M2d1LVNkVnJDUEg2REhVZUNOQXFOaVlpUmp6b3AyMk9ZM3J2V19pWDJ5NVhoM3F5RWxRZkg4dFVWbWxoTmZseTVsTU5saEpLTi03ZDJ1UGdWZWdEWXJyQ1NB?oc=5",
-      "published": "2026-12-15T12:23:00+00:00",
-      "sentiment": 0.527
-     },
-     {
-      "title": "Vodafone Idea snaps 5-day losing run, jumps 5%; what's driving the stock?",
-      "source": "Business Standard",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVmxzT2VWUzEyQTVyaXJyMmZRcEkzalZnMHZEdk9CLVduX0tMeV94SzAwNHpveV9kNmFfdng3dUgxWjJuNFVDN1ZuSkNzbnhtTXdUQmNUZ1RSdGhPY2l5YU4tQ3k3WEQtc3RkdEFBc1JJb01KOThRaUR3SjlvVmlUeUU2OWd6dkFENDlzbGg2Z3dkYTRxWkN1clZWZ1RkcHpBbjlFX1N6Sl9YWUE4b1J3WmdQTm1ndDJvOWplNGRxZTBKaDBCYkFaY1pYS2x0LWVGdXlGY05pQTNpSG5PRHZIR3Fn0gHnAUFVX3lxTE0tUVFudGVqOFoybHNYbzZsTzZXb1N6RmFIanB6QzNSZkNwa2lmZ1I4NjBPT2JqZnlnZ01uWGNsMFFHZWlhbWNBMjBOUHRPY2lNalByNVB4M2lwSjNuWjhXTDlwa1JXOUtsUGhIX0sxY1FrRDFHMHZrRnhBYV9nUWgzMllESGpVZUV4aW8wNk5FZzVCSm9URHRpS0pXSEYwUkhVT211clVRNVhwamIwYmpIdmU2aEZicXlrSE4xNXFjMlF5QndPaDU0R29kMDEtNldVZVJlUWRhUHVYbDF4T19LZjVwN3FEZw?oc=5",
-      "published": "2026-12-15T07:19:48+00:00",
-      "sentiment": 0.052
-     },
-     {
-      "title": "Vodafone Idea Share Price Rises Over 3% in Early Trade After SBI Issues Loan Sanction Letter for \u20b935,000 Crore Funding Package",
-      "source": "Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQeDZQUmllNHlrMEFMVWZRRklWdDNtVUY5bTFJWjA5U0pVQWdhTUZCNnQyQm94Q0ozTGJHZWVnMERlckNubllOMnJWbXp2QTdkX2w0TklJVXNEVXFMRG9HQzJYaUEyaXRlNDNlTC01cWFDdzhYUkVDUF95YU16Z1BXb1JnaHFGaEhJSmpuWUxmang5Q3JHTGxINlkxdkVKNHlocWwtRVJhNDdZQkNzRXhyQm5Ubmh6T1pjVG4xX25ESjJZcXFUaWlNQjMwT2ZZZ09kTTZlREdYUUJFMHkyekZlNDdmZ0NzeXhtR1UtUWVLazZiSTRjZEQxcUZwX2hwZWtRZGc?oc=5",
-      "published": "2026-12-15T05:58:26+00:00",
-      "sentiment": 0.296
-     },
-     {
-      "title": "Vodafone Idea Share Price Rises 2%, Snaps 5-Day Losing Streak",
-      "source": "Univest",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeUtqOWpmNG45X2Y3SHFRcTNYVDZQNnNBVGhGaWZDX2xUVXYtd0hWNlBxSDVZRlJiVzV0aWd1dHFqMUNFWW5TRi1jSUVFUmZWY0xvYlJPWWpvOVpZaGNlNHlNaldVTkNUb2pDNXBvTThoNlR5aG5QT1J4SzFwQUFqUWJ1eUdTS1RaYm9Ta1ExUVd2UFhIdWdOTzh1cU1jaUJWbFA5MmYzcW9JdS1sX2xyVUR1cklmRk9uTG9J?oc=5",
-      "published": "2026-12-15T05:04:00+00:00",
-      "sentiment": -0.103
-     },
-     {
-      "title": "Vodafone Idea shares jump 3%, snap 5-day losing streak on SBI loan sanction report",
-      "source": "Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWmJNaW1mdVlqaVlGWnBkSU9ySzVBYmVfOTFTUGdpZ3hfSTlkdVRIQnp5UGhqY2U2OGwyWnFaZTB4Qmc0ZjVWeDlCTEVXS2lJOHNVeDc4LWF6eERNYmFtRUt5eUpzVWFyc2xMb3d0Q080Ml9fYUlJX1FpNUhCc3dDUk9DcWJ6dmptdDZfcDJ6NjhrZkZjT3RsWmxoUWk1NDlMVmlCcHoxQ29YQUgySmhrN3JydlZOMGI4VC1nbnpxRm9uNzN1Q0xVTGhXOWI0OTA5WnZ6V3dzZlhpc3g2bFHSAeMBQVVfeXFMTWplaE1YbHNFcVlXd0JydTM5dVNHVkIyWmFRcUVROGk5NHY4c0xIakdRc2hGSWsxel9nNDA4d2NDRXhOeUlJbzFOMFFpR2JRMjBDMHRnRWtfcnR3ZTA1Z2pETmhmUlJYdU5xcFdub2QteWhVZzE4MHFyTjlfbnEyd3dfRk1jOVlGYzB5NDJ3RFl1bDYzMU1Cd0hWOXNBSG9xOVVhLWRoZHdWeUZIYmNfWXI0aWxnV3pDYTQ1UE9TVjlJOFlLZzNIbVJXdHVscGpScXdvWDVkYXR2MFZvR09Kc0R0dFU?oc=5",
-      "published": "2026-12-15T04:26:29+00:00",
-      "sentiment": -0.103
-     }
-    ],
-    "llm": null
-   },
-   "chart": [
-    14.45,
-    14.26,
-    14.22,
-    13.92,
-    13.84,
-    14.27,
-    14.52,
-    14.12,
-    14.26,
-    13.47,
-    13.56,
-    12.95,
-    12.64,
-    12.74,
-    13.21,
-    13.18,
-    12.8,
-    13.0,
-    12.67,
-    12.8,
-    12.67,
-    12.52,
-    12.59,
-    12.28,
-    11.64,
-    11.53,
-    11.36,
-    11.95,
-    12.11,
-    11.86,
-    12.12,
-    11.83,
-    12.25,
-    12.26,
-    12.55,
-    12.89,
-    12.76,
-    12.67,
-    12.88,
-    12.97,
-    12.57,
-    12.53,
-    12.3,
-    12.1,
-    12.11,
-    12.15,
-    11.91,
-    11.69,
-    11.6,
-    11.55,
-    11.64,
-    11.83,
-    11.64,
-    11.9,
-    11.94,
-    12.03,
-    11.95,
-    11.82,
-    11.81,
-    11.73,
-    11.34,
-    11.5,
-    11.22
-   ]
-  }
- ],
+ "eligible_size": 0,
+ "picks": [],
  "backtest": {
   "horizon": "2w",
   "period_start": "2021-12-02",
   "period_end": "2026-12-02",
-  "n_weeks": 248,
-  "avg_pick_return": 0.006064453259613954,
-  "avg_pick_excess": 0.002487980510111442,
-  "avg_universe_return": 0.008445290414423592,
-  "avg_benchmark_return": 0.003576472749502511,
-  "pick_hit_rate": 0.5309139784946237,
-  "pick_beat_benchmark_rate": 0.5053763440860215,
-  "weeks_top5_beat_benchmark": 0.5040322580645161,
-  "mean_ic": 0.035216055820972036,
-  "ic_t_stat": 2.9921338209038364,
-  "q10_q90_coverage": 0.8156434500821237,
-  "chained_cagr_picks": 0.11914600255395102,
+  "n_weeks": 247,
+  "avg_pick_return": 0.006413837475742708,
+  "avg_pick_excess": 0.0028370087168103704,
+  "avg_universe_return": 0.008502392911006835,
+  "avg_benchmark_return": 0.0035768287589323395,
+  "pick_hit_rate": 0.5344129554655871,
+  "pick_beat_benchmark_rate": 0.5101214574898786,
+  "weeks_top5_beat_benchmark": 0.5384615384615384,
+  "mean_ic": 0.031311137720570675,
+  "ic_t_stat": 2.6414110984948724,
+  "q10_q90_coverage": 0.8207654414550967,
+  "chained_cagr_picks": 0.13949756801297442,
   "chained_cagr_benchmark": 0.0847124021729937,
   "decile_excess": {
-   "0": 0.004667254571147391,
-   "1": 0.0031203306168990667,
-   "2": 0.0035372335223895417,
-   "3": 0.002377898145197719,
-   "4": 0.0026941937499143954,
-   "5": 0.004737940308924668,
-   "6": 0.007129613419229958,
-   "7": 0.006556088019096168,
-   "8": 0.007011207141953511,
-   "9": 0.006196828083298753
+   "0": 0.00407021455031265,
+   "1": 0.00446347224987631,
+   "2": 0.0025710364929372605,
+   "3": 0.0035203317895870488,
+   "4": 0.003548340619958471,
+   "5": 0.004879611183249397,
+   "6": 0.005798452125013335,
+   "7": 0.006659484318385826,
+   "8": 0.007310947707487489,
+   "9": 0.00582199844805585
   },
   "trend_check": {
    "top5": {
     "downtrend": {
-     "n": 152,
-     "avg_excess": 0.015059937662931922,
-     "avg_return": 0.025809987883054365,
-     "share_positive": 0.625,
-     "p10_return": -0.05776609242452847
+     "n": 155,
+     "avg_excess": 0.019166947827476598,
+     "avg_return": 0.031281512443856484,
+     "share_positive": 0.6645161290322581,
+     "p10_return": -0.05556682566478057
     },
     "no_downtrend": {
-     "n": 592,
-     "avg_excess": 0.0018434386759961503,
-     "avg_return": 0.0035780469397989497,
-     "share_positive": 0.5168918918918919,
-     "p10_return": -0.07106656214509259
+     "n": 586,
+     "avg_excess": 0.003452714467246637,
+     "avg_return": 0.0047712683833387535,
+     "share_positive": 0.5221843003412969,
+     "p10_return": -0.07394624339868211
     }
    },
    "high_score": {
     "downtrend": {
-     "n": 1690,
-     "avg_excess": 0.008092312917602458,
-     "avg_return": 0.019433769511869724,
-     "share_positive": 0.6207100591715976,
-     "p10_return": -0.05905410220002879
+     "n": 1671,
+     "avg_excess": 0.009536964219095593,
+     "avg_return": 0.02070426682602353,
+     "share_positive": 0.6199880311190904,
+     "p10_return": -0.05917313932935109
     },
     "no_downtrend": {
-     "n": 9080,
-     "avg_excess": 0.006250025742381881,
-     "avg_return": 0.008491920436032554,
-     "share_positive": 0.5431718061674009,
-     "p10_return": -0.06397002311811428
+     "n": 9007,
+     "avg_excess": 0.006225065898176086,
+     "avg_return": 0.008420845172915801,
+     "share_positive": 0.5404685244809593,
+     "p10_return": -0.06434115114504577
     }
    }
   },
