@@ -1,0 +1,474 @@
+{
+ "market": "IN",
+ "generated_at": "2026-12-17T18:09:42+00:00",
+ "as_of": "2026-12-17",
+ "horizon_days": 10,
+ "eligible_size": 191,
+ "picks": [
+  {
+   "symbol": "BOSCHLTD",
+   "name": "Bosch Ltd.",
+   "sector": "Automobile and Auto Components",
+   "price": 57950.0,
+   "final_score": 0.8609,
+   "model_score": 0.9174,
+   "news_score": 0.2702,
+   "forecast": {
+    "2w": {
+     "q10": -0.0505,
+     "q50": 0.0112,
+     "q90": 0.0864,
+     "p_beat_nifty": 0.5484
+    }
+   },
+   "reasons": [
+    "MACD positive: short-term momentum turning up",
+    "Volume 1.4x its 6-month average",
+    "Caution: RSI 79 is overbought",
+    "Strong 6-month momentum (+49%, top 5% of universe)",
+    "Outperforming Nifty by +12% over 3 months"
+   ],
+   "risk": {
+    "volatility_63d": 0.3089,
+    "atr_pct": 0.0254
+   },
+   "news": {
+    "n_articles": 40,
+    "headlines": [
+     {
+      "title": "Bosch Ltd passes six resolutions including 3:1 bonus issue",
+      "source": "scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPamhsR0FDcktJUllBWkNydlg1dkJhdTZVSDQtVXc1aFE3Q1pYUVBscnZsbDVaRkZFTE94Nk9RR0VDSzlBbTV0WmYxNFVzQ0Y2THFLRnhwRVZHRFhiVjdOZ0IycHE4cDRBTDRXODRwcVhDV2JQOU9CZWtjcEk2eVJwMHN5S0JKSzhadG00cWNFZDZkZkdwS21vQ1JjUl9kU1dTWWtycVBrcENpNjRMbUt0QmdRMDhkQQ?oc=5",
+      "published": "2026-12-17T13:41:33+00:00",
+      "sentiment": 0.25
+     },
+     {
+      "title": "Bosch, SiFive partner to advance RISC-V adoption in automotive and industrial sectors",
+      "source": "ET Auto",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNSlFXRmtDakYzRVJPZWtaMUhaU0pEVlJXSmt4elpaSVEyWkJEVFJvczRpbWQ2cVBTemVndjFNTUdtbk9iYUJ5VlZ4dExkZmItY0dVYTRXenN1ODcwYklfbnpZdThXVW96VlFYdlk4UDU3M0RneEdJTVVSMWV3WjdjM3BJaFNKUm1lbC1VM1otNDhkTEFIYkFtcFJEamsxbElLV1FGbEVmQmt2SzUtYlAxejRhTTNYTjVscE9ucEFGQUV3V05oTWRibUFmLVQwNWd6UHplVW5Keng2aVFWWDUwc0R5amtEMVJOczJsS0l6OTF4YnPSAfMBQVVfeXFMTUpRV0ZrQ2pGM0VST2VrWjFIWlNKRFZSV0preHpaWklRMlpCRFRSb3M0aW1kNnFQU3plZ3YxTU1HbW5PYmFCeVZWeHRMZGZiLWNHVWE0V3pzdTg3MGJJX256WXU4V1VvelZRWHZZOFA1NzNEZ3hHSU1VUjFld1o3YzNwSWhTSlJtZWwtVTNaLTQ4ZExBSGJBbXBSRGprMWxJS1dRRmxFZkJrdks1LWJQMXo0YU0zWE41bHBPbnBBRkFFd1dOaE1kYm1BZi1UMDVnelB6ZVVuSnp4NmlRVlg1MHNEeWprRDFSTnMybEtJejkxeGJz?oc=5",
+      "published": "2026-12-16T15:00:54+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Bank of Maharashtra shares crash 12%, drags NIFTY PSU Bank index down 3%: What investors need to know",
+      "source": "Upstox",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQWVltbmVQYlNsbzFNT3dsQnQ2SDFJeVluVGZDV1J0ZTI1WjU0RGVXQ1dpakRWLURJampZY2s0aERRdnpvQ2hkcTRzQWhKd3I3ZTRadmdQN0tjVWtYQ2JBT1dOaVFFZ3ZJR0FQTTF5LThCLWZGX0F4Y000OEZ1RElBUDJTSENJNHFUaV96SnluOGxnRF9NUkQxR2RVcDdNeVhYdnpNNXNKZHF0UG1Oc0YwNzhET1h2WnM1VTloQ3k3eEdWWmVaZzY5SUFGbXp4d2puS3huRlRYeTFyVjNFU0hPSUJscUt2c1ZmamdMeA?oc=5",
+      "published": "2026-12-16T06:08:39+00:00",
+      "sentiment": -0.017
+     },
+     {
+      "title": "Buy, Sell Or Hold: Bosch, Apollo Hospitals, Kansai Nerolac, ICICI Lombard, Waaree Energies, Ola Electric \u2014 Ask Profit",
+      "source": "NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQ2VLdHp1enFBcnM3M2FnSnlVczVrenlPNG1MZXlKVVZIQzRTTFM4Rm9rcDd5cEpvcFo1ZGRLSldUM3hfS19kT3Y5aW5EMHhuSGRiYjJvcVFQLWd2WDJKMWFVQXdLWDUyNGRhaEFHOGJhNnhrb0NVNXFxLUUwWnhjV2lvMGdTVFVfemZZOEpoRnlCYkJ0V0dSNXk3V3piVV9xYUh3UEtKUTJydzlNdTVkdUxNWFNtZk1CRE1XRlJHMVNSMGx1X3ZyMFFlX0JFMkduZDRoRTRVeWlwaTB2ZmJfZTNvcXVRMFHSAe8BQVVfeXFMTVVzd0pzWW9MNG9Ua05DSGJxOE8yeWh4M3h2dnoxcTNTbEczb2RMcGFad1ZXZDc2a1pLVVJHemliTlFrLTJWemxPNW1PMDRyNnNNcEZfY29sVU1Wb0I0X1FEYVdzV2UzTkZIN3NFbVdFdGl2bDd0bkE2bUE2dGdqUDlTblM5NFF2SEZuTzZhOWFXdl9OeFhpOFZfZ1JVQ0tZUE9EaFFabEVIS04tNUNQV3l5NUdVOXNFbjdTVW9iVThiWDlubnRvOS1CTWJMSDY5NFdtcnFkcGQwRzhXRk5Ga0lkWHp0X3dpbjBpdGtNWlk?oc=5",
+      "published": "2026-12-15T16:07:39+00:00",
+      "sentiment": 0.44
+     },
+     {
+      "title": "Bosch (NSEI:BOSCHLTD) - Stock Analysis",
+      "source": "Simply Wall St",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBtaWJlTmxNdHF0UWpwMEJGdkRTTU9TbEpZN24zS3FZeGNaT3d4Y1BlamxXQjVmYjkyV1dxZ2k5aF9QRk9xci1BT2Y1TmZ1Q1lid3QzYUpZQXZzYTZHR1laNmRMUkFCTTNkRDhHOVgtRVRNekp3VUhpTQ?oc=5",
+      "published": "2026-12-15T08:00:00+00:00",
+      "sentiment": 0.0
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    47555.0,
+    47735.0,
+    47000.0,
+    47565.0,
+    48290.0,
+    47955.0,
+    47750.0,
+    48250.0,
+    47020.0,
+    45700.0,
+    47100.0,
+    45480.0,
+    44960.0,
+    45000.0,
+    44410.0,
+    43155.0,
+    43545.0,
+    44585.0,
+    44900.0,
+    45000.0,
+    45035.0,
+    45560.0,
+    45195.0,
+    44500.0,
+    44070.0,
+    44085.0,
+    44900.0,
+    45600.0,
+    47625.0,
+    47565.0,
+    47200.0,
+    48100.0,
+    49645.0,
+    50925.0,
+    52475.0,
+    50700.0,
+    49550.0,
+    50490.0,
+    50500.0,
+    49390.0,
+    48795.0,
+    49085.0,
+    49170.0,
+    49400.0,
+    49360.0,
+    48800.0,
+    49130.0,
+    48830.0,
+    49170.0,
+    53100.0,
+    53800.0,
+    53810.0,
+    53415.0,
+    53995.0,
+    56300.0,
+    56475.0,
+    56900.0,
+    56820.0,
+    56900.0,
+    57700.0,
+    58000.0,
+    58100.0,
+    57950.0
+   ]
+  },
+  {
+   "symbol": "MOTILALOFS",
+   "name": "Motilal Oswal Financial Services Ltd.",
+   "sector": "Financial Services",
+   "price": 1286.7,
+   "final_score": 0.839,
+   "model_score": 0.8894,
+   "news_score": 0.2749,
+   "forecast": {
+    "2w": {
+     "q10": -0.0699,
+     "q50": 0.0113,
+     "q90": 0.1024,
+     "p_beat_nifty": 0.5404
+    }
+   },
+   "reasons": [
+    "Strong 6-month momentum (+36%, top 8% of universe)",
+    "Outperforming Nifty by +19% over 3 months",
+    "Price above rising 200-day average (uptrend, golden-cross alignment)",
+    "Trading within 5% of its 52-week high",
+    "RSI 63: momentum without being overbought"
+   ],
+   "risk": {
+    "volatility_63d": 0.4124,
+    "atr_pct": 0.0346
+   },
+   "news": {
+    "n_articles": 40,
+    "headlines": [
+     {
+      "title": "Groww, Motilal Oswal and Angel One shares: 360 ONE Capital sees up to 23% returns in broking stocks. Right time to buy?",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPN0Q0aXduMWdKRnlZRUZfcnBtNXpZMGlnYldWYmVPcElOUS02VUl2VVlnd09nWnBzcVA2Xzk1SnFuRWFKS1hFb2VGc0ZiYnlOYlI2Xzc5X2FJMnloekNKclZwcG5IQ0VuZ1FfZl9xMXVPU2pHdS11eTRCT29aVWV5T0IwVVhlX2lUbUpjY3VvelktdFBSakFSUUhocE9KN25Ma2FKZ0FMOVBfNE5CRUJtSEZ4bUR6NTcwamFhUzEwQXVIdTF1TUtQWkxRMF9XZWRSdnpCbzJhUXlxU1FocEs5c05CaFU4TmtMeHdid21JQlJFb2pucHdrSjdiM2k1NFh0T09oZEpQWDBaTEJEclQxTmt30gGXAkFVX3lxTE5ZdnQ1R1NScEhCOWI5bWZadlg2ZlM0Y3paYjVWeVJLdUVJdEZMc2dLQWRXdDA1RjhNcUpkdGJqVUpCRHU4V0h1QUNsNjhvVDRBVXFaUjJaa25saEVlSWtUSFZOMmM0X2pJSTg1OXY5U2s2MTd1UHRWZ3c1ZUxOVjhFcDQxbmd4REpwNmFKUG1MazZVTkpWYXBLN1doZHZieXd2dWdRb2w0cFExb2VsVUh1azRzRXlTNTFZVl9ReFR0bXM3NjVXYVBnclVzYVMzaXlmYmdVUEVaQTdmczBHLTZPWVZTWmZNLWpNbjhOdkNsSE5wbVlyaDJVMjMtQmtXOWFIbWFJZllidndtTjdaU3BSSjI0YnVJZw?oc=5",
+      "published": "2026-12-17T10:52:52+00:00",
+      "sentiment": 0.527
+     },
+     {
+      "title": "Buy Hyundai Motor Ltd For Target Rs.12,275 by Motilal Oswal Financial Services Ltd",
+      "source": "Investment Guru India",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ2lvRFYtVGQtOXZaV1Z6VF9pbW9Lb3FsTGFkNU5RRHNsLTBRNDdPbUpfenZLajR0WVhMcEFJV3dwVzV6YmE4QWRGRmY3XzQ2UzJ5NW5MbnBXZDdBaTlCY2k1UkJsSDU3NDFrengzNDBoRHpXdVFUeDNoeFRiT005ZzkwLUNvQTJtd0NsMW84bXMwVWZQQ2Zab1NiZXB0MVBaT1V5OFNQSjhxRUZpOGRmOG1zNVJTNUQ2dDllcWRmTllmWDJFNmx2cE9EVQ?oc=5",
+      "published": "2026-12-17T05:12:09+00:00",
+      "sentiment": 0.296
+     },
+     {
+      "title": "Neutral BPCL Ltd For Target Rs.280 by Motilal Oswal Financial Services Ltd",
+      "source": "Investment Guru India",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMXZJTEltYWVHV0xEM0dvV2J3OVlkQXdlYk5zNEpJYzlnV1k5LUVudmg3QW95WkFDZ0N6WWRPYlc5OThfelNiallUWDVMQkRELXVEY0l6TzVOV2ctejBaallCU0g4bnowVHU5cFNCZm5Ock1GeXhfSzZiU3dZcXdKamtRWWhCa053YW9HcS1aeE9HbXJJQWFqMFBrbHhJeWtPTTVkRXVpMFF3QmMyMW02ZGIwM3Roa2FVbmtzOTdWeW0?oc=5",
+      "published": "2026-12-17T05:07:06+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Motilal Oswal Financial Services Approves Suresh Shukla\u2019s Appointment as Whole-time Director From December 19, Subject to Approvals",
+      "source": "TipRanks",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPQ3VTOXJnblBhek9uQmdxeWExaWFYOHVYUjJKdkxZd2QwZDZXQm9KSXlLaVdYaDdEaWRtZ0lYVGdZbHRNX3Bpb2t5X0NRbzhsQ3duOWx6c3dleF92d0xEZXFSSnd6UFYwWFYxd3M3ZFVUeWNZOTZRbVg4RGhoN2dWX2RvUzl0QXNpSl9ob28wX3pwdUYxNldKZjZJNVFpYTJhVFc3TVJDVWVQRTlJLXpZZk9HcDZwdFNWNGZNSENCajJpTGFBSUFxM0J4ZS1wS2o0bjUzcFdwQzE5d2FhMGlYaktSV09HU2JjYzloUTF4bXhYa0lOM0Z6dVp6cElMT3p1TXFvVVlqREZ4TVpuWHc?oc=5",
+      "published": "2026-12-16T15:31:51+00:00",
+      "sentiment": 0.402
+     },
+     {
+      "title": "Motilal Oswal Board Approves Suresh Shukla as Whole-Time Director, Subject to Approvals",
+      "source": "TipRanks",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPekxlVTRZMzR4V2ZpREJaN0Qyb1dnNExUYVl0LXVRZFlDMHJKd1FJbktuM3ZFTzd6andTQU1OQ3F3anlud1lQb01FanQ4NnFZdFNBUXRqb1FPSlBjOTYwTy1GZ3FmR1FZN0lURktjbXg5MTQzSW55cnMzdnJyMW1YTGZ4cmp3QWFKc0c2VElzRm5LQjBZdlphRk55Z29IZHpvajBHZ1Y0MnMxU19hSzd5YUFZR01TbTg0UEtSc09TVnh5QnR3U3RmTWFfZno5bGM5ZU1TWg?oc=5",
+      "published": "2026-12-16T15:31:07+00:00",
+      "sentiment": 0.402
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    976.5,
+    988.7,
+    1010.0,
+    995.0,
+    1007.0,
+    1042.5,
+    1022.0,
+    1029.0,
+    1011.6,
+    996.2,
+    994.0,
+    989.9,
+    1011.1,
+    1081.15,
+    1067.9,
+    1014.3,
+    1026.0,
+    1051.0,
+    1068.9,
+    1039.5,
+    1062.95,
+    1057.6,
+    1021.0,
+    985.0,
+    977.0,
+    925.8,
+    933.35,
+    969.0,
+    968.0,
+    986.1,
+    941.95,
+    964.4,
+    1010.0,
+    1013.0,
+    1095.0,
+    1102.0,
+    1147.3,
+    1156.5,
+    1216.8,
+    1220.0,
+    1217.0,
+    1240.25,
+    1228.95,
+    1210.4,
+    1205.65,
+    1235.0,
+    1230.1,
+    1215.25,
+    1222.15,
+    1219.2,
+    1224.9,
+    1218.8,
+    1248.0,
+    1240.7,
+    1223.9,
+    1224.9,
+    1279.5,
+    1283.0,
+    1295.4,
+    1309.5,
+    1304.8,
+    1257.1,
+    1286.7
+   ]
+  },
+  {
+   "symbol": "ADANIGREEN",
+   "name": "Adani Green Energy Ltd.",
+   "sector": "Power",
+   "price": 1112.8,
+   "final_score": 0.8324,
+   "model_score": 0.8852,
+   "news_score": 0.2424,
+   "forecast": {
+    "2w": {
+     "q10": -0.0686,
+     "q50": 0.0179,
+     "q90": 0.0848,
+     "p_beat_nifty": 0.5208
+    }
+   },
+   "reasons": [
+    "Volume 1.7x its 6-month average",
+    "RSI 24: oversold, bounce candidate",
+    "Volume 1.7x its 6-month average (accumulation)"
+   ],
+   "risk": {
+    "volatility_63d": 0.3823,
+    "atr_pct": 0.033
+   },
+   "news": {
+    "n_articles": 36,
+    "headlines": [
+     {
+      "title": "Rs 1.17 lakh crore wipeout! TCS, Adani Green, among top 10 biggest wealth eroders in 5 years",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNc1JjbVpjV25IUkhuVm1YNkxFUHNwd0QycVpiWm5TSGdFZlhNMlpWaEFHT19NNENQNGM3V1EtUUVGVGNVV3laU2IzeThMeWNWZXNOYVdzZG1XY2lmWnFlQUtiU0R6amprNHoxS2dIbFBtUG90MGs3dkFObUl1cVJrVW1Ic3FrMmdtellXN2NVZjdDQVY3VEs3VEEyUUJFT052dWxSZlJHSkYxbWVsZUVndjVtWVlPYlhzaGIyRXYzdFJCZ3pBWGpXYlJ0czUwbU5oZ3hwVWhZNHUxMUw3VEd4TzdGRHdwclpiX0hUT2hMT3ExX00tbFZpRVF1cm5oOWdSTHRUTFoxdWRVa2RO?oc=5",
+      "published": "2026-12-17T05:15:04+00:00",
+      "sentiment": 0.648
+     },
+     {
+      "title": "Adani Green Energy\u2019s Rating Outlook Turns Positive, India Ratings Retains AA",
+      "source": "Dalal Street Investment Journal",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTTJybF9RbGRHZ01PT3c2bDhHWGJsTDF3U0ZVNEtkN1l4TGVuQ3dRRW9GVGxqZUNLc3R6Z29vR0lnRFplMjh0bk01Y0VuOUdYQ3hsRWRtVDlXd0FWYVZpaUdLTFVlU0xQR0w3RUZwSDJKUml4T0ZHM0xOc1hPd1dwanhwbkVQaVRHMWFmaXlvNkd1eU45dWw2QTUwdFgyRXpvZzNCYjJ2Ry1VSjRKbXFkOVN3RXl0RE9D?oc=5",
+      "published": "2026-12-15T07:40:48+00:00",
+      "sentiment": 0.557
+     },
+     {
+      "title": "NTPC Share Price Recovers From Early Losses as India's Power Demand Rises 11% in FY27",
+      "source": "Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcUdCYUNvREVZUndFTF9JWHBTejFqQ2VHT0o3Ql9IN0xoMDdUNW05Q2JwT0ItVHUxNDFXSmhmNURfbkNYckdMeDdTT09rNUMwSHUwbzh2QzhlWTJULUdCT2dHSHZWdjNQS3QxcFBPUUNpd0lsRFBqRklTUG01WWc2N2VnWGRhY1dMY1ZaV1A5aFBzQTZCenJVU3NBWlpmbVBhRkE2LS1OMHdHS09yQkUtWUJUb2h6dEFqQkdxSnJ2QThvejdXQ2RtQw?oc=5",
+      "published": "2026-12-15T06:26:37+00:00",
+      "sentiment": -0.202
+     },
+     {
+      "title": "Rs 9.2 lakh crore wealth destroyed in 5 years: The dark side of India's stock market boom",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVTFFZU1hNHM2S3h3MXJSNTVPa09ETHZPbTlsQnJjNWxzWWEyaHkya2syZ2xudFdPWEpEbzlheXZmeXJNUVhmemRKVEdjSlNpaGxmVU5wYTBGSXFrZXhBZDNJcUkzYTN1ZWUtcDZxWGRDUDlHLTVxTWRsOTc2WFVCbFg0cGU3NFV4SlhWeG9qcUdPTkROSWZpcUk0M1F5QzlXVzV3LWVwTHNGTFNfamZlVTQyOFpoNmUxdVo5M0JKcXFkZkQxTUtEd3B0Wms4TUR4VktvSVlFNHo4NkZTWWExam11dG1OM3BEMnB4OTJMMEV2cDDSAfgBQVVfeXFMUHlUdGRfdmpxaXB0MWtQZDdkQnlOU0ZOczcxbXc3UGQzRVNmLVpNVEZQZmM2d29CanU4WUNLZzdvN3dvbTdYNWxQMnNqVEFPdmNRRXU3aUpONlFUaUZ3X29Ud2IycVJYUURueG9BSzVjU2tGaHZ3LWZBREFyN29fdUtDc0ZheUljRWhwQjd4clpCOXdwSXRZUzlGY3Rhb2lTcGFKRkdVeHIxU1RDUHFsTWthMDd3clFqZmdtc1FwWE9WM0NKUjJLOEpmN3loVTBDTDRKV1ZhNEQ1cmFTdjFUZnlxQmZIampUZ1lNc29DMlFXdVhxc0FLMFI?oc=5",
+      "published": "2026-12-15T03:55:05+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Adani Green Energy's Long-Term Issuer Outlook Revised to Positive by Crisil",
+      "source": "www.marketscreener.com",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONnRFbWxCa2Z4VXNwa0VmRzlHcnN3R0hCUENnRUdZRXl1NVhtX1dPQXpDWTBKbC1oYml3SDFhbUw0QkRsTmpOYktkZ3pXbnp3eW9weVlhbUNNaGs5Ry02T3YwcWo0OUlsbE45MjVuMkpicGJmT1p4NUh2LWdGX213UlJUNEZ1Y0FXNlNuUEpucHFCdElNLWtqeFd4QTBnanBULUFBRUhfSnM4Q2VNR1JnYzlEcUhVRV9fSDUzQ2ZULVZuaDZHN2x3?oc=5",
+      "published": "2026-12-15T03:14:13+00:00",
+      "sentiment": 0.557
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    1270.2,
+    1274.2,
+    1334.5,
+    1303.6,
+    1304.0,
+    1300.9,
+    1280.1,
+    1296.6,
+    1235.0,
+    1260.0,
+    1278.0,
+    1276.1,
+    1284.0,
+    1313.0,
+    1341.4,
+    1235.7,
+    1255.8,
+    1274.0,
+    1287.0,
+    1318.4,
+    1307.1,
+    1302.0,
+    1295.2,
+    1258.5,
+    1250.0,
+    1185.1,
+    1250.0,
+    1289.0,
+    1269.0,
+    1307.0,
+    1298.7,
+    1337.0,
+    1339.3,
+    1388.0,
+    1414.9,
+    1424.1,
+    1448.9,
+    1401.7,
+    1422.0,
+    1403.0,
+    1406.6,
+    1429.9,
+    1404.1,
+    1425.0,
+    1435.0,
+    1391.0,
+    1364.5,
+    1348.8,
+    1327.6,
+    1274.8,
+    1215.0,
+    1220.0,
+    1224.5,
+    1200.0,
+    1205.0,
+    1210.5,
+    1186.0,
+    1185.0,
+    1158.0,
+    1145.6,
+    1147.2,
+    1131.5,
+    1112.8
+   ]
+  }
+ ],
+ "backtest": {
+  "horizon": "2w",
+  "period_start": "2021-12-03",
+  "period_end": "2026-12-03",
+  "n_weeks": 248,
+  "avg_pick_return": 0.010982187248702315,
+  "avg_pick_excess": 0.007424725681310309,
+  "avg_universe_return": 0.00837813910648585,
+  "avg_benchmark_return": 0.003557461567392007,
+  "pick_hit_rate": 0.5739247311827956,
+  "pick_beat_benchmark_rate": 0.5336021505376344,
+  "weeks_top5_beat_benchmark": 0.5524193548387096,
+  "mean_ic": 0.0363752472486288,
+  "ic_t_stat": 3.157193109768145,
+  "q10_q90_coverage": 0.816425227943297,
+  "chained_cagr_picks": 0.280410575769529,
+  "chained_cagr_benchmark": 0.08524361199498998,
+  "decile_excess": {
+   "0": 0.003247577437144766,
+   "1": 0.0033920963739019552,
+   "2": 0.002702229529576462,
+   "3": 0.0028464713374655704,
+   "4": 0.003886964323570061,
+   "5": 0.004316074174878288,
+   "6": 0.005030914564118055,
+   "7": 0.006655876853159496,
+   "8": 0.006845060964332511,
+   "9": 0.008662479086460185
+  },
+  "trend_check": {
+   "top5": {
+    "downtrend": {
+     "n": 134,
+     "avg_excess": 0.01730703422853877,
+     "avg_return": 0.028003748290458094,
+     "share_positive": 0.6716417910447762,
+     "p10_return": -0.05775252964841583
+    },
+    "no_downtrend": {
+     "n": 610,
+     "avg_excess": 0.00689900805627915,
+     "avg_return": 0.008888174813397941,
+     "share_positive": 0.5639344262295082,
+     "p10_return": -0.06903176000674506
+    }
+   },
+   "high_score": {
+    "downtrend": {
+     "n": 1538,
+     "avg_excess": 0.00864247672891662,
+     "avg_return": 0.020392418815156674,
+     "share_positive": 0.6241872561768531,
+     "p10_return": -0.05915912065830678
+    },
+    "no_downtrend": {
+     "n": 9387,
+     "avg_excess": 0.007840708005720435,
+     "avg_return": 0.01007567287385344,
+     "share_positive": 0.5416000852242463,
+     "p10_return": -0.0617316172900882
+    }
+   }
+  },
+  "round_trip_cost": 0.004
+ }
+}
