@@ -1,0 +1,474 @@
+{
+ "market": "IN",
+ "generated_at": "2026-12-18T17:59:57+00:00",
+ "as_of": "2026-12-18",
+ "horizon_days": 10,
+ "eligible_size": 191,
+ "picks": [
+  {
+   "symbol": "PRESTIGE",
+   "name": "Prestige Estates Projects Ltd.",
+   "sector": "Realty",
+   "price": 1659.7,
+   "final_score": 0.857,
+   "model_score": 0.9202,
+   "news_score": 0.2091,
+   "forecast": {
+    "2w": {
+     "q10": -0.0778,
+     "q50": 0.0089,
+     "q90": 0.1057,
+     "p_beat_nifty": 0.555
+    }
+   },
+   "reasons": [
+    "Short-term dip (-5.6% this week) inside a long-term uptrend",
+    "Volume 1.6x its 6-month average",
+    "Outperforming Nifty by +6% over 3 months",
+    "Price above rising 200-day average (uptrend, golden-cross alignment)",
+    "Volume 1.6x its 6-month average (accumulation)"
+   ],
+   "risk": {
+    "volatility_63d": 0.3919,
+    "atr_pct": 0.0364
+   },
+   "news": {
+    "n_articles": 38,
+    "headlines": [
+     {
+      "title": "How InvestingPro\u2019s Fair Value called Prestige Healthcare\u2019s 47% drop By Investing.com",
+      "source": "Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWVNrRTFvdGpMTElrdU5UcmhyVGdDR2RoOFFyMTN1eVZWWTlrR09CUHJ2R3EydVJnVG5URXh6UFFCeTJ5aUE1WktqczlsaE9EODlPVGdOUEJ4dGxob3pWa0NuV2dqeDN1cE9XOGxsWXVxVXA5SzEzdjU4bldaYlRZbzRYS0pRRG9pakZWMC16cFB4NjNnMDFMTVZrUE5pc2pMWjExZXBfa1VhZGtkdGx2QzRiREk3RmdFaWVYTUN2Z2x0TWM?oc=5",
+      "published": "2026-12-17T11:27:16+00:00",
+      "sentiment": 0.382
+     },
+     {
+      "title": "Stocks to buy for short term: Nestle, Prestige, Star Health - Kotak Neo suggests 3 shares | Check targets, stop loss",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQdmpUUFJEM2JWQ2V5NGdhbGlHTGFNRG92c3dMNXlBVy11eF8zVXB0MW16ejg1dERZRmEyX1FqaTc4VDVaRl9OQkx5Nm1RcmdmOExNY3VCMnlkcEF3Nk5vMDI5OGU4SU1rSjUyLU5rc0o1Wk1VTWhnblRkUDgwTDlIQUk1ODgweFlXYU9OOERtWXhrcVppQ01vWEtfNVlEVHppOEtLNUtHd0c1aEdyZTNXN1YzYjZmMW1Cc24tVFZtZmNvYkN0YVpuUTdhMlg1ZW92T2hyNnJXVDRwa19tdHR4RUxaS1JwcU9HZWJ1aEV1RHJScGp6VVZUb2Z2U1pIcW4zbDJSWDkwTndYd9IBjwJBVV95cUxNWklxQ0RJaE1yaGZxUG9MWkU0Mmd0QlZtQ3hIMXBURmlCYU5sc2FmN01ad01pSFpBUkdRM0szQWlnekZseXJjekZoT1NkMlJ2NHpIOW1VbWxSeXQ4WWNqR1EtcHdDckRxcFdBY1dPM2dmUUloaW8xcy1vWmRlQ1Q1OWRxVnQyTlFPTGg0bXRDM253Nzg2RHg1WmVaOGJRVHRBeXUxMm9NTFBHOG1tbm92SHlYeGhaeXY5T1VRRTlFVDlZV1FWaWtEczRWYUFOUTM3TVBqTnN2OTNVRmlDT3lzbzdBYUsxZ3dwenR0TnZobnpMWjY1akRvb0s5QWRiLUdYTG1UTHk1aW1hRkN6VW53?oc=5",
+      "published": "2026-12-17T08:58:06+00:00",
+      "sentiment": -0.077
+     },
+     {
+      "title": "Prestige Estates uploads Q1FY27 earnings call transcript for investors",
+      "source": "scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTlZ5aGoxYVlnTktfT21lN0RXMDlkdk9WUldITEgxaktYNUxjSm9McEs4Q1pxeU5GNU9odkg2eTk2NzVlU0xrV1FzQU5JMUtic0NqQ3B3cm92R3BuZ3RVX1NWQlFraG5OcUh1STgwM2k3MFBCQVg3LUNSd092RndtNlBsQmZLNzhjbzZOQkRCa3JyMlVhOXJTa3Z5Q05PNTkyUzdRRTBMUXBPS28xNWQwZ3lMUGQ3RWphcG5FaFhNb29CdkhSY3U3MF9iVllLbE9w?oc=5",
+      "published": "2026-12-16T16:57:10+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "TTK Prestige Q1FY27 net profit surges 89% on cost control",
+      "source": "scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbUJJenJaRkUzS2pFdVpYZzk0eHN2VFMzZlM2LXpWTExmek1DMUJTb3FrandLUGJVNEZUTzZuNWwtZlF6UURtYV9WeHZEMG1QT1BleUxMWldlVlNKTzExMnQ2YTlxSUdhUHFISF90TUlNSy0zSG9YM0Q5Qm4zZUZqWFJ5b01nX05tWXFkZDFBRExFUkNlOUd6Zm1UTWlkb2d6ZGZHZW9udFFUaEs2Q2NsOGIzUDBwbjFna3RN?oc=5",
+      "published": "2026-12-16T16:05:17+00:00",
+      "sentiment": 0.612
+     },
+     {
+      "title": "Prestige Estates Projects Ltd. Stock News",
+      "source": "Value Research",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaTcteHI3THRxb3gtUG9tdFZrSmhrczRtQUE2bUxDVFB5dTBKbUZfR25DZ1FvWFdSV285TkJUb1BpNWktSzFKMDNSNWgxTHRwQzFnNS1WT3U4dkVVclZScW1jUEF1R2VUNWIxbkVsbEN3LW9JV1VURFBsRXFydGh4bjM3UFdXYjU4VEN1Xw?oc=5",
+      "published": "2026-12-16T15:42:26+00:00",
+      "sentiment": 0.0
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    1440.1,
+    1435.1,
+    1474.0,
+    1479.6,
+    1490.0,
+    1475.0,
+    1477.8,
+    1470.8,
+    1417.5,
+    1481.9,
+    1486.1,
+    1445.0,
+    1467.7,
+    1429.3,
+    1411.0,
+    1406.8,
+    1429.5,
+    1485.0,
+    1463.0,
+    1490.9,
+    1492.0,
+    1475.0,
+    1445.0,
+    1430.0,
+    1392.5,
+    1396.6,
+    1422.3,
+    1392.2,
+    1439.0,
+    1453.3,
+    1479.5,
+    1537.0,
+    1580.0,
+    1643.0,
+    1629.0,
+    1597.5,
+    1625.0,
+    1693.9,
+    1650.0,
+    1638.8,
+    1691.5,
+    1657.4,
+    1655.0,
+    1680.0,
+    1687.0,
+    1685.1,
+    1832.1,
+    1796.7,
+    1891.9,
+    1813.7,
+    1790.0,
+    1775.0,
+    1810.0,
+    1752.8,
+    1789.0,
+    1774.0,
+    1760.0,
+    1759.0,
+    1795.0,
+    1739.4,
+    1736.7,
+    1698.9,
+    1659.7
+   ]
+  },
+  {
+   "symbol": "MOTILALOFS",
+   "name": "Motilal Oswal Financial Services Ltd.",
+   "sector": "Financial Services",
+   "price": 1316.7,
+   "final_score": 0.8359,
+   "model_score": 0.8859,
+   "news_score": 0.2717,
+   "forecast": {
+    "2w": {
+     "q10": -0.0834,
+     "q50": 0.0049,
+     "q90": 0.1009,
+     "p_beat_nifty": 0.5739
+    }
+   },
+   "reasons": [
+    "Strong 6-month momentum (+40%, top 7% of universe)",
+    "Outperforming Nifty by +24% over 3 months",
+    "Price above rising 200-day average (uptrend, golden-cross alignment)",
+    "Trading within 5% of its 52-week high",
+    "RSI 67: momentum without being overbought"
+   ],
+   "risk": {
+    "volatility_63d": 0.4122,
+    "atr_pct": 0.0337
+   },
+   "news": {
+    "n_articles": 40,
+    "headlines": [
+     {
+      "title": "Buy BSE Ltd For Target Rs.5,100 by Motilal Oswal Financial Services Ltd",
+      "source": "Investment Guru India",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZmljRlRXbkFmU0RrUFM4SmNlbGtPZ0FkaUkteElIUXIwTXY4cEl5bEVNUmc5LVVMQ3JTSkZaT1pwLXA3ZFVlZHlDOXE5QnI4ZVpJNVZMSnBkb3hEZWhmeVFvd19vS0tUNV8wbkl3ZWZTYjJLTGlNUF9PaWE0VGhHTElmdjl3bWduTktiN0c3MmlGOTItb3RQOENHT2J0T3Fna1hFWWdCbHZaQzZkWDA2NW5BZ2dBZnpwOFBBbA?oc=5",
+      "published": "2026-12-18T06:07:15+00:00",
+      "sentiment": 0.296
+     },
+     {
+      "title": "Buy R R Kabel Ltd For Target Rs.2,280 by Motilal Oswal Financial Services Ltd",
+      "source": "Investment Guru India",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVUxwVUJLNVFlY1lwT3JHSU1lQ3EtczJIamU3MGtQNGdqeVQwYm13NnZ6a3dCVWFuNVNLcFRjRFNERFhlSVpMY1ZwMVB0VC03aHU5MElRQ1RZUjVYVXVjWUU3YXBFbkVHZlpnVWhQRTdRNjNpR1puRDhabUxQNDBCYWJSbDJKaEc2ZzIxS2VMTzl3UmJFUC1SeHRYRHFma080WHNxRDVKc3ZpNWdjdXVYaXZycV8tSzJGS0kxOXdFZWR3dUxo?oc=5",
+      "published": "2026-12-18T05:57:04+00:00",
+      "sentiment": 0.296
+     },
+     {
+      "title": "Groww, Motilal Oswal and Angel One shares: 360 ONE Capital sees up to 23% returns in broking stocks. Right time to buy?",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPN0Q0aXduMWdKRnlZRUZfcnBtNXpZMGlnYldWYmVPcElOUS02VUl2VVlnd09nWnBzcVA2Xzk1SnFuRWFKS1hFb2VGc0ZiYnlOYlI2Xzc5X2FJMnloekNKclZwcG5IQ0VuZ1FfZl9xMXVPU2pHdS11eTRCT29aVWV5T0IwVVhlX2lUbUpjY3VvelktdFBSakFSUUhocE9KN25Ma2FKZ0FMOVBfNE5CRUJtSEZ4bUR6NTcwamFhUzEwQXVIdTF1TUtQWkxRMF9XZWRSdnpCbzJhUXlxU1FocEs5c05CaFU4TmtMeHdid21JQlJFb2pucHdrSjdiM2k1NFh0T09oZEpQWDBaTEJEclQxTmt30gGXAkFVX3lxTE5ZdnQ1R1NScEhCOWI5bWZadlg2ZlM0Y3paYjVWeVJLdUVJdEZMc2dLQWRXdDA1RjhNcUpkdGJqVUpCRHU4V0h1QUNsNjhvVDRBVXFaUjJaa25saEVlSWtUSFZOMmM0X2pJSTg1OXY5U2s2MTd1UHRWZ3c1ZUxOVjhFcDQxbmd4REpwNmFKUG1MazZVTkpWYXBLN1doZHZieXd2dWdRb2w0cFExb2VsVUh1azRzRXlTNTFZVl9ReFR0bXM3NjVXYVBnclVzYVMzaXlmYmdVUEVaQTdmczBHLTZPWVZTWmZNLWpNbjhOdkNsSE5wbVlyaDJVMjMtQmtXOWFIbWFJZllidndtTjdaU3BSSjI0YnVJZw?oc=5",
+      "published": "2026-12-17T10:52:52+00:00",
+      "sentiment": 0.527
+     },
+     {
+      "title": "Jefferies raises Poonawalla Fincorp target price by 11%. 3 reasons behind bullish call",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQclhkQzZPTEx3Rl9XTDFETFNhR3dGYmU2Yng4OGc0Nkl2aENxbm1lRHJnaUVDWE5IM1ktbFRRS1BLY0l6eWVxWXlsX2k5STZNdWhQQ0FaY01qQTZUemRFUFNBamQyN2hNRTBoZlU5Qi1BRnlkSFdMbjBMaF9sR2hKSEhXX1VNa0Y4cmNteWlDSlp2RzlNMzdkX0NMZm1Oako0ZGRENVdZZEpqVHFTQVZCSUVJU1JBaXhja3F5OW10cHZzeWVwWmRzTmdxQ2o3dkxTUDNyM2JhSEZVOERDQXZ1WUpiLUUwRHI1R0M1VlRkRdIB9AFBVV95cUxPb0xmSUFxVXNTSVFPVzNuUEx2emRYaVRxUTgySi1ZZmdjTzdCV3ZRZ3Bpd0dRcGlrbjlhbzBRYWNuM3R6U3JZNFljZjdnVDFDeUN4OERBWXlNMm1Ob0x5RWpXcDJjWm5pVjhSVTBQMzJqQ1BqUDBEdXBYRlJqUHpfdU4talpWYThBTXhId1NoREx2TEUxclZHTXRsazBLUWh6TjBEOGZ5bTVIU2RXQVlyS0preEt6OW0yaWxkYXV6MHAyYWZoWU9SaGNuTTR2dFAzMkdBRklMTXRRV3F5cGxVNlNsSF9VYmVhWWFYUWZMR1FKdllo?oc=5",
+      "published": "2026-12-17T05:58:26+00:00",
+      "sentiment": 0.459
+     },
+     {
+      "title": "Buy Hyundai Motor Ltd For Target Rs.12,275 by Motilal Oswal Financial Services Ltd",
+      "source": "Investment Guru India",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ2lvRFYtVGQtOXZaV1Z6VF9pbW9Lb3FsTGFkNU5RRHNsLTBRNDdPbUpfenZLajR0WVhMcEFJV3dwVzV6YmE4QWRGRmY3XzQ2UzJ5NW5MbnBXZDdBaTlCY2k1UkJsSDU3NDFrengzNDBoRHpXdVFUeDNoeFRiT005ZzkwLUNvQTJtd0NsMW84bXMwVWZQQ2Zab1NiZXB0MVBaT1V5OFNQSjhxRUZpOGRmOG1zNVJTNUQ2dDllcWRmTllmWDJFNmx2cE9EVQ?oc=5",
+      "published": "2026-12-17T05:12:09+00:00",
+      "sentiment": 0.296
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    988.7,
+    1010.0,
+    995.0,
+    1007.0,
+    1042.5,
+    1022.0,
+    1029.0,
+    1011.6,
+    996.2,
+    994.0,
+    989.9,
+    1011.1,
+    1081.15,
+    1067.9,
+    1014.3,
+    1026.0,
+    1051.0,
+    1068.9,
+    1039.5,
+    1062.95,
+    1057.6,
+    1021.0,
+    985.0,
+    977.0,
+    925.8,
+    933.35,
+    969.0,
+    968.0,
+    986.1,
+    941.95,
+    964.4,
+    1010.0,
+    1013.0,
+    1095.0,
+    1102.0,
+    1147.3,
+    1156.5,
+    1216.8,
+    1220.0,
+    1217.0,
+    1240.25,
+    1228.95,
+    1210.4,
+    1205.65,
+    1235.0,
+    1230.1,
+    1215.25,
+    1222.15,
+    1219.2,
+    1224.9,
+    1218.8,
+    1248.0,
+    1240.7,
+    1223.9,
+    1224.9,
+    1279.5,
+    1283.0,
+    1295.4,
+    1309.5,
+    1304.8,
+    1257.1,
+    1286.7,
+    1316.7
+   ]
+  },
+  {
+   "symbol": "PREMIERENE",
+   "name": "Premier Energies Ltd.",
+   "sector": "Capital Goods",
+   "price": 730.0,
+   "final_score": 0.8224,
+   "model_score": 0.8704,
+   "news_score": 0.2601,
+   "forecast": {
+    "2w": {
+     "q10": -0.0701,
+     "q50": 0.0123,
+     "q90": 0.0995,
+     "p_beat_nifty": 0.5274
+    }
+   },
+   "reasons": [
+    "Volume 1.7x its 6-month average",
+    "RSI 27: oversold, bounce candidate",
+    "Volume 1.7x its 6-month average (accumulation)"
+   ],
+   "risk": {
+    "volatility_63d": 0.3309,
+    "atr_pct": 0.0344
+   },
+   "news": {
+    "n_articles": 39,
+    "headlines": [
+     {
+      "title": "Premier Energies, Waaree Energies shares plunge up to 10% as PM Surya Ghar portal halts new applications",
+      "source": "ET EnergyWorld",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQazloRklpZGhFTzQzRFdJYVBaMXdPTDV3ek5zLWJBTng2eklZanpobUEwLTdtMWFlSFFTZm1ubU5OMldxczBzYmxQQU01bzhiWG9sak1xVGNYdDRzQm9WTGtNcExzU0Z4bmtpbGVBbGtRUDhGdzE0RG1EOXVPT1N6eTdDNTlKYXNRbW5xcWdub1BBVERZUG1hTF9kTEtOU1VKWWxqd1RXdUVKaE04TG1UNnNYdUl2dW5hSVdtZGRrZlZ3WnNfSFJKQXZxODgwbGNPT3FFaDJnMFI1U3FmR19YTUhRaVBUbWIwWWtPa2J0SHVfN3g5RnI5bi1zNlp5b29a0gGGAkFVX3lxTE1RaTNvdUlFX1J6RHZXSGFTelJNZ0VxaTN0bWQxWHR3SDlyQW5qcHhQMEppOFNwc1A2WE56cnExaHJYWm9WMlpLcUZpa0xYWnBaMnVLc19hazBKVTdqZEZBWEhIb0hzOVJjY2pLLWJnMXVPbjZEU01sbUdoaXFacEtHQW1wOEczMTczLWF1cVJXdGx6Qlk0Z1lzeGladDAtQm84QWpvdElhT1B1dHl0N01OT1RzdUppS1VFdnNCSTB4OXlZRmx5OTRUVnRzXzBrWDk0RldvblJld0IyajJqVjJoN3UyQS1fcEhaWk4ybTMtOVk4SC1HOE9Hak9nNy1udDRUMlluZUE?oc=5",
+      "published": "2026-12-18T15:46:24+00:00",
+      "sentiment": 0.128
+     },
+     {
+      "title": "Premier Energies takes stake in Heliene as US cell JV remains on pause",
+      "source": "Renewables Now",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONlhKX0RNVDZ0SFJVOFdiMk5rQVZEYkFMOU81V0UtNlVoOFdUdWVpY2FpTExtNUdJM3V3bTlSY0JtZWFFc3NZQTFKWjYyTHViWkswNmx0T09pNjZvRHplVlllRjJGQkJwT21kTXR3RG5ISTNwRkZmQk1tREFsU1o5MzljVENWQmhZMGx2WW1OcFBiOEYwd3cyTUN6cUhvRmRaekF2cHNPQUZ1S0JjQkpV?oc=5",
+      "published": "2026-12-18T13:32:41+00:00",
+      "sentiment": 0.226
+     },
+     {
+      "title": "Why is Waaree Energies share price falling today? Solar stock crashes 8.36%, hits 52-week low after PM Surya Ghar update",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOYTM5YUFyc1NHRkEwTmIwWlNFamRMclJVdkdIV0ZiRDREVXFrR0hvNXB1RjlRcEJjSFZkWXFWcmlxR1oxZjI0U0xlNHhTR3pEeXhwOVA3MFJDTGJqTms4YmMyX0pWZ1l3UzV2bHJMcVUtYTVKMFBJUUhWZG4xY2lSVFNkVFFlM29IYUgxbTJ1ZGxVZGlWc1NXWFp3YWZlRWFVdTdld0loc1pBMERQNmlnS0tXWGZKZ3c0cUxTcWhlbGo2clFZQ3g4YkxHdlRkcjJ0TXVRT1UtVl9mVVFuUEpYQVcyb2NuQkUtWF9SS0lZTG42elVVV0U5VjhxNHZjMW5mUVRlN3pjQVlZeWxmQVdIeDBSTWNZUdIBmwJBVV95cUxNTE14eGh3NGNZRmp3cWprTlNXU1A5LTh2XzJqdjBqeXVBWlJUNzhnSGtJM1NJVkZMZEZiT3FmYWNoNjJUQlZ3OEgxQUxPOUdpZEc2aE9aTjBlWnBadk5lbDMzNk9ScXc3QWtTYjg4c01NOFpzMXN1WUg4WGx3SGxLNVpnZEctOFktUEZTekJMWXBmUzBITnV0ZFVFTjhOZWwyYjVXU0tkMmo4Ni1PTXNfNUFDMzJybDctQkQ4WGR2SWFZS3J3UWVJTUIxRkZRRHdrNDl5dEJpMV9ObC12NGtoTnNLdk5EbVlRcVpYZktXNmJGNFc3YWFzWDlSd1AwM0NndnNEN2lJTkNzZ1Q5MVdScmszUDJkQlJ6bzZr?oc=5",
+      "published": "2026-12-18T11:37:18+00:00",
+      "sentiment": 0.103
+     },
+     {
+      "title": "Solar stocks: Why India\u2019s solar factory boom could spell trouble for Premier Energies, Emmvee",
+      "source": "CNBC TV18",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZzZMVE9yZWd3cFNBd1g3ZjFlYUFqbjk5bWYySlVXQTVySnU1NjM2d19lTFBUTG1SZ0hPWklZZlpycEdSUG9hWUhPcE84RkVlaUtvb0o5MDVYc3ZhYVdDTjZZLXpETUdSd0x1ZlVqd0RtN01EM0x1a1NwQXRIT0xTd0FPaGRZclFWcUZ2UDNfVHYxXzQxNHdOSzF3VDhQNWpJTHhpZWMtM19lVkE0SHBJVzJmVnlabVVHd3RRRWtzTHpkakEwOXfSAcsBQVVfeXFMTXowNFVSY2FYVWQySXY0RDhrM3VVQWI1OHNEY2ZtMnIwaGFycFNfRWRzUGcxZGdLbkh3Q1JBNEtjMklOenVjWi16ckwtbVJRRkVmbVhUaTVvWVFUOEl6MktmTXRqNVFmOVVJRmpuc0JSV3M5MzZjNTNTRy1lc0NwdVBRX0hWRjdFOERzU3A5R3BmbWlpRk9tUnpYS1h5LU45ZWdUaDduSlNGd0p2R1ozSnNpcUxDQ0dINGpHMGJIREpKZ2pSOXE2TDdrdXM?oc=5",
+      "published": "2026-12-18T11:19:06+00:00",
+      "sentiment": -0.202
+     },
+     {
+      "title": "Why solar shares are crashing even though stock market is up",
+      "source": "The Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTnR5elhDUk1YbmJQODNBZDExRVdmVFUtMFcwRkJLYmNiQXNwbVpXbTJ2TWFVM1RsRFoyZEpFYmh0SkZHbXB3MlppMGNONHVfcDA2aHduZy16eGpIZnFZaVRxR2RqaDVtMEJfX2drTXU0Z1BCVUdyQmdYeXVfZllkNkFtaUhSQ3lTNlNPWWhQLW1mVlNvOUdJOVhOR1NqZW1EajdqTEkzcGdfOEM1UGdWWFhtV1I2YVhwdzYwMjhkc3EwYXFSZWJsUjRUVU1pRk1XdHp5ZUl4UnXSAd8BQVVfeXFMUC1MYlVsV1NPSzdJSTNHcXpZcnBaQ085eDRYQXU5QTZVN3BMUk8wMTdyQURlWFgyTGFzU0ZYa1lyVm9UcWNUUlFRQ2Y3UU8tMUlNYUVrQWl6di1JMmR6Q0pqMWZjZE5Ed1R6ejJFUW9TVmQwWElWZTA2c1d6cWl2U1M0Njg4R1FNSGhuUVhMdEoxMUg3UEstUW5Ta2lIV21pMVl2R05DTXh4VXFDYzgtV2pfZGhrM2RjYW9FTDFFcnFLenQyZVJWcE5FMHR1M3pZS0xBVmxnakNENmNGMGlWaw?oc=5",
+      "published": "2026-12-18T09:29:09+00:00",
+      "sentiment": 0.296
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    879.5,
+    901.49,
+    919.38,
+    906.69,
+    914.48,
+    897.49,
+    895.89,
+    905.49,
+    869.51,
+    869.61,
+    877.55,
+    891.45,
+    906.49,
+    909.49,
+    884.15,
+    894.84,
+    908.34,
+    905.49,
+    922.48,
+    914.48,
+    900.54,
+    898.49,
+    880.5,
+    863.31,
+    852.82,
+    840.13,
+    861.51,
+    844.72,
+    864.61,
+    875.51,
+    882.5,
+    889.5,
+    903.49,
+    882.0,
+    889.5,
+    885.5,
+    884.0,
+    895.0,
+    895.9,
+    822.5,
+    833.0,
+    832.5,
+    829.6,
+    834.5,
+    809.85,
+    815.25,
+    803.5,
+    811.5,
+    835.9,
+    831.0,
+    821.0,
+    824.0,
+    815.0,
+    820.1,
+    842.0,
+    834.0,
+    836.75,
+    815.5,
+    797.1,
+    788.65,
+    775.1,
+    786.8,
+    730.0
+   ]
+  }
+ ],
+ "backtest": {
+  "horizon": "2w",
+  "period_start": "2021-12-06",
+  "period_end": "2026-12-04",
+  "n_weeks": 248,
+  "avg_pick_return": 0.011613641115038,
+  "avg_pick_excess": 0.007936744202691337,
+  "avg_universe_return": 0.00837660639113163,
+  "avg_benchmark_return": 0.0036768969123466633,
+  "pick_hit_rate": 0.5497311827956989,
+  "pick_beat_benchmark_rate": 0.5188172043010754,
+  "weeks_top5_beat_benchmark": 0.5846774193548387,
+  "mean_ic": 0.025920303742414753,
+  "ic_t_stat": 2.242650017787885,
+  "q10_q90_coverage": 0.8177764961625482,
+  "chained_cagr_picks": 0.3893602598122523,
+  "chained_cagr_benchmark": 0.09066411946453456,
+  "decile_excess": {
+   "0": 0.0031375688299725376,
+   "1": 0.0042402270446709675,
+   "2": 0.002343523108224907,
+   "3": 0.003545914589505805,
+   "4": 0.005324883978794652,
+   "5": 0.004033779668324022,
+   "6": 0.006040887934656522,
+   "7": 0.004507845087350491,
+   "8": 0.005810522980643132,
+   "9": 0.007409679531130031
+  },
+  "trend_check": {
+   "top5": {
+    "downtrend": {
+     "n": 144,
+     "avg_excess": 0.014015102347546228,
+     "avg_return": 0.02246688449890831,
+     "share_positive": 0.5833333333333334,
+     "p10_return": -0.06042283639896319
+    },
+    "no_downtrend": {
+     "n": 600,
+     "avg_excess": 0.007977607642818555,
+     "avg_return": 0.010508532097801518,
+     "share_positive": 0.5383333333333333,
+     "p10_return": -0.06203898454625738
+    }
+   },
+   "high_score": {
+    "downtrend": {
+     "n": 1549,
+     "avg_excess": 0.00820108044643047,
+     "avg_return": 0.01795695668474149,
+     "share_positive": 0.5810200129115558,
+     "p10_return": -0.05960383492809632
+    },
+    "no_downtrend": {
+     "n": 9266,
+     "avg_excess": 0.006490875672443262,
+     "avg_return": 0.00882180554912908,
+     "share_positive": 0.5392834016835744,
+     "p10_return": -0.06320899592834078
+    }
+   }
+  },
+  "round_trip_cost": 0.004
+ }
+}
