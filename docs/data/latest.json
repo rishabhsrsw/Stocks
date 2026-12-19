@@ -1,7 +1,7 @@
 {
  "market": "IN",
- "generated_at": "2026-12-12T17:36:22+00:00",
- "as_of": "2026-12-11",
+ "generated_at": "2026-12-19T08:54:36+00:00",
+ "as_of": "2026-12-18",
  "horizon_months": {
   "3m": 3.0,
   "4m": 4.0,
@@ -9,313 +9,319 @@
  },
  "rank_horizon": "5m",
  "universe_size": 476,
- "eligible_size": 452,
+ "eligible_size": 453,
  "llm_news": false,
  "picks": [
   {
-   "symbol": "ASAHIINDIA",
-   "name": "Asahi India Glass Ltd.",
-   "sector": "Automobile and Auto Components",
-   "price": 1222.1,
-   "final_score": 0.8584,
-   "model_score": 0.9986,
-   "news_score": 0.0464,
-   "quality_score": 0.5391,
+   "symbol": "STLTECH",
+   "name": "Sterlite Technologies Ltd.",
+   "sector": "Telecommunication",
+   "price": 531.85,
+   "final_score": 0.902,
+   "model_score": 0.9853,
+   "news_score": 0.227,
+   "quality_score": 0.8015,
    "forecast": {
     "3m": {
-     "q10": -0.0946,
-     "q50": 0.1573,
-     "q90": 0.4046,
-     "p_beat_nifty": 0.612
+     "q10": -0.206,
+     "q50": 0.1031,
+     "q90": 0.7757,
+     "p_beat_nifty": 0.4955
     },
     "4m": {
-     "q10": -0.1728,
-     "q50": 0.1679,
-     "q90": 0.5369,
-     "p_beat_nifty": 0.6308
+     "q10": -0.3253,
+     "q50": 0.1218,
+     "q90": 0.9412,
+     "p_beat_nifty": 0.572
     },
     "5m": {
-     "q10": -0.1957,
-     "q50": 0.2269,
-     "q90": 0.5072,
-     "p_beat_nifty": 0.6281
+     "q10": -0.3276,
+     "q50": 0.1426,
+     "q90": 1.3467,
+     "p_beat_nifty": 0.6495
     }
    },
-   "reasons": [
-    "Strong 6-month momentum (+40%, top 8% of universe)",
-    "Outperforming Nifty by +18% over 3 months",
-    "Price above rising 200-day average (uptrend, golden-cross alignment)",
-    "Trading within 5% of its 52-week high",
-    "RSI 66: momentum without being overbought"
-   ],
+   "reasons": [],
    "risk": {
-    "volatility_63d": 0.3069,
-    "max_drawdown_6m": -0.0142,
-    "beta": 0.9159
+    "volatility_63d": 0.6043,
+    "max_drawdown_6m": -0.4769,
+    "beta": 0.7226
    },
    "fundamentals": {
-    "pe": 56.9456,
-    "pb": 7.4408,
-    "roe": 0.1388,
-    "debt_to_equity": 54.403,
-    "earnings_growth": 1.955,
-    "revenue_growth": 0.378,
-    "profit_margin": 0.0979,
-    "market_cap": 312260329472.0,
-    "yf_sector": "Consumer Cyclical"
+    "pe": 39.2229,
+    "pb": 6.0537,
+    "roe": 0.2292,
+    "debt_to_equity": 21.77,
+    "earnings_growth": 116.0,
+    "revenue_growth": 1.446,
+    "profit_margin": 0.1059,
+    "market_cap": 275149553664.0,
+    "yf_sector": "Technology"
    },
    "news": {
-    "n_articles": 3,
+    "n_articles": 32,
     "headlines": [
      {
-      "title": "Glazing Market to Reach US$ 26.76 Billion by 2033 at 6.9% CAGR;",
-      "source": "openPR.com",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUF9TZjdhaERXRjlMclljZ3JWcy1WNHB6ME9WTjBLQXFrMmRCZlB1WkxJZkFqeTdRQTB3dUdsMDE2YVh1dDhhdGRJbVptakVzT0p0UE9ld1FBcnVGVGpnWUpkSTFOVkMxeVh2VnVJUUlSWXFCSmF2N29RNmt3LU1CQzRfbGlIajFFaWw0cTBkZ29EQ29WVFBMQ09Jank?oc=5",
-      "published": "2026-11-26T08:00:00+00:00",
-      "sentiment": 0.026
+      "title": "Sterlite Technologies shares: Why multibagger stock fell 35% in last 3 months after 415% rally in 2026 YTD? Buy or sell?",
+      "source": "Livemint",
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNQU1ocjRPcm9Sc2xkUEV1eTZxSlNzTTRLQjhkX21Ibm5NeTJmS2tnQkxHYzZLbmVHaUdkTV9xdW1EZHZvRkNQQ2Z2TExoLU4yZUlab3hFUVFOR2tlS2hrejFZRlNtZ01idk5GZnV5YlVPZ1haXzJmY3IwR0RmSTkyZ0w5YUpLUnlZcGJXYThDYTF4dU5HZWp5MUxFbElhX1BIUUczWXc4c00yNFR3YndYc1ZjckVVTWNZLVc3MzFSUjBuWUJBSmgzSDg4RDlQMnlUM0Y4S2I4YWExV3M0OExJcWY0WkNUQ3J5bzhlMGlXMF9rODRBY3hCYUVZdlZLMmlnY1dZOXFaaC12NW5tcHJ0V3N2d9IBmAJBVV95cUxOLUpqWmg5RkVCaDY3ekpoOHROU3h3Q2VNeU9ZZTUySGFvTUxQRnpDVWY0MG92NzRSdWNMX1k0V1FGd19odzdJM0xNaktCMWZpM2RFbkI5T3lpZ2hoWVlCc3JmY21jSGhET0VSYzdwNWVBWHdOWUlSTlBJSi15bVJoZW9OVzU2Y3pDb0pQSno0S0RtVk1vREFWRmxkZFhyLVQzRlRqUzhGSjRLbnNwaHVHcXJsMXEwVllkMlRCeWFiTG9SSVY3LUZ2XzRjZ3BlcXVZOHphaTRDMHNzRlp2ek9ER0haalZkRmJrQVd1dXhpdDZnWVF0N0J4blhieXlCYmU3N2ZxaUcydmo2ME9vbjlhc215N2pGRy1Q?oc=5",
+      "published": "2026-12-19T07:44:47+00:00",
+      "sentiment": 0.655
      },
      {
-      "title": "Asahi India Glass Ltd. Share Price News After Daily Rise",
+      "title": "Anti-Dumping Duty on Copper Data Cables: $86 per Km on China",
       "source": "Univest",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeXNUd2hyN2VEU2w3dHU4X2FTMExSMU15VHhTUFA1aHUwNEx1Vk1udEhSWl8ydjBPYmVpUk1vY3UtWkZ2QXNfYk9keWVDRDhBcGxRZDlRVWhYNXRpTzU3ZWFuZi1vNTloLTlycE9IX2g5bGQ4NDM3SG8wX09kUzRydU5NdXM?oc=5",
-      "published": "2026-11-23T08:00:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZUtUN2hZamJvVmJEYmNIUWJQbVJYUXIwcm8yLUtraTRfRTBJN3NKRTU2X2szbUViaXlMa05SZXpvTGI0ZmdnTXZrZVA1cUp5bjNCdGh5SFVhY2NiNm5vQjFyQVd3azA0WVNnU21SSDI2TnVXb0NyczlrN3JrM0VXdU44TEUyMElST096WHZOcG5ZTzVOZHRkZ0Y1dWc?oc=5",
+      "published": "2026-12-17T05:41:00+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Sterlite Technologies vs Vindhya Telelinks Share: AI Fibre vs Value",
+      "source": "Univest",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcXFFOE9EZU1aa3Q3R2NXdkN3UVhPeExSUzNaUUZXQWxSRWtKTGVKOGx3UjhNd3pBNTgzcUJ2QmxlbjJrV1IyMmU1X21fN0ZwOXI4blVQMDRKQzJrRGY5SGpWS3loMEJGTlQ0a2kyeWRGOWJrckxfMFdMZmRFTmowVS1fbnluZDczUW1mVQ?oc=5",
+      "published": "2026-12-17T05:28:00+00:00",
+      "sentiment": 0.557
+     },
+     {
+      "title": "Sterlite Technologies Share Price - Live NSE: STLTECH Stock Price & Chart",
+      "source": "Upstox",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5cC12NHhpNWJLcDBKUk84WEpmaG80cTlwczdFWDFwQnpNVUFjZU5Qa2lTckIwNlYycU1GVDdnM1BEQ1FyeTlfcGlrOTlKTHlCWmNMN3ptWURpYWNGb0x2T3lkamxVaWdULWFabzhvdlRXUQ?oc=5",
+      "published": "2026-12-16T15:25:20+00:00",
       "sentiment": 0.296
      },
      {
-      "title": "5 Glass Stocks India 2026: Strong Future Roadmaps",
-      "source": "Univest",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XZ0RwSWNnUzljSmVkOS1zMGdCOTQzMWl6cmVqQnpUdnpEZ19CWVpDZmxIak9fWF9UZUtGR0ktemJMUFIxdEh4M1NvMnlQU1BnMHFvYS01ZTNLWE9VYndMU1NLcFJMS3FGX09GeFBwcmtDdw?oc=5",
-      "published": "2026-11-23T08:00:00+00:00",
-      "sentiment": 0.511
+      "title": "RR Kabel Share Price, Sterlite Tech and Other Cable Stocks Gain Up to 4% as India Imposes $86 per Km Anti-Dumping Duty on Chinese Imports",
+      "source": "Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNYUJBSWI2RU05ekdXM2JTSm9QYVZ0cFBkOENIc2k2WnlyZE1QU0hza29jajNYd1ZUX1VVR21HZS1Dc2ZKdUZDUXoyR3E3NmhKajRvS1BnV3lYX3dBUHlDaFhOdmZQQVVmMkJmNTdSV3RqTVlRd0hqNlU0a0NFd3BHVHlSM1JHbzY0ZmtZd1F1OUlBTmtISC1vUzBrUVZsdGhTeFQ2bk5xeENUY3VXMjBQYVlRaHF1T1lvZm5qRUV3RDVYVFpfdk9rbFRkaVJsRkhOSWxRMDlNM1FNdElWQkVya25ybjNfV2ZhdnctM19oRFZoTlZBcXVPS3dRRWV1YW51Zk1NVHV4U2VaUWNsZ1NkcG05NlBNbWc?oc=5",
+      "published": "2026-12-16T08:38:42+00:00",
+      "sentiment": 0.637
      }
     ],
     "llm": null
    },
    "chart": [
-    858.79,
-    881.79,
-    891.02,
-    885.18,
-    882.09,
-    859.54,
-    844.62,
-    860.48,
-    863.93,
-    855.79,
-    897.06,
-    837.08,
-    848.46,
-    853.3,
-    887.03,
-    871.86,
-    870.26,
-    868.92,
-    874.65,
-    889.72,
-    913.03,
-    922.11,
-    921.21,
-    915.62,
-    896.06,
-    879.39,
-    888.03,
-    892.02,
-    884.68,
-    870.66,
-    886.48,
-    876.35,
-    868.82,
-    876.95,
-    867.52,
-    874.75,
-    895.21,
-    896.16,
-    924.8,
-    912.08,
-    896.86,
-    901.05,
-    899.8,
-    889.67,
-    899.15,
-    937.28,
-    929.29,
-    960.83,
-    955.09,
-    949.6,
-    963.77,
-    960.18,
-    953.94,
-    949.2,
-    949.3,
-    950.75,
-    950.1,
-    949.25,
-    949.1,
-    960.28,
-    953.94,
-    952.69,
-    953.64,
-    966.77,
-    974.2,
-    985.8,
-    958.8,
-    951.8,
-    950.7,
-    961.05,
-    950.25,
-    965.15,
-    971.3,
-    965.4,
-    959.95,
-    933.55,
-    957.95,
-    958.85,
-    944.25,
-    945.75,
-    956.95,
-    976.25,
-    938.8,
-    945.95,
-    944.1,
-    937.05,
-    930.4,
-    925.9,
-    923.55,
-    920.3,
-    894.1,
-    913.55,
-    894.3,
-    906.55,
-    914.95,
-    919.1,
-    911.65,
-    904.95,
-    940.75,
-    991.45,
-    983.45,
-    1020.8,
-    1034.45,
-    1055.8,
-    1088.05,
-    1103.9,
-    1110.25,
-    1165.05,
-    1166.5,
-    1157.3,
-    1192.05,
-    1163.6,
-    1178.45,
-    1195.3,
-    1189.85,
-    1158.2,
-    1181.7,
-    1193.0,
-    1180.9,
-    1170.4,
-    1164.8,
-    1185.4,
-    1239.7,
-    1221.2,
-    1208.4,
-    1222.1
+    647.2,
+    654.35,
+    623.95,
+    607.3,
+    584.15,
+    613.35,
+    624.55,
+    613.3,
+    590.75,
+    562.6,
+    576.8,
+    585.15,
+    555.9,
+    528.15,
+    554.35,
+    543.05,
+    518.15,
+    533.85,
+    540.05,
+    541.35,
+    520.4,
+    503.6,
+    528.75,
+    552.95,
+    548.85,
+    564.15,
+    555.4,
+    530.05,
+    519.95,
+    530.55,
+    557.05,
+    584.9,
+    604.45,
+    634.65,
+    633.85,
+    638.9,
+    637.75,
+    620.0,
+    651.0,
+    660.8,
+    647.75,
+    642.45,
+    646.0,
+    621.2,
+    621.4,
+    627.15,
+    658.5,
+    651.35,
+    662.75,
+    695.85,
+    723.75,
+    728.45,
+    693.7,
+    714.35,
+    713.25,
+    748.9,
+    786.3,
+    824.7,
+    865.9,
+    854.75,
+    897.4,
+    852.55,
+    818.05,
+    827.45,
+    818.8,
+    813.65,
+    839.55,
+    867.1,
+    823.75,
+    837.2,
+    825.35,
+    866.6,
+    909.9,
+    955.35,
+    1001.25,
+    1016.7,
+    1016.8,
+    1011.55,
+    1015.2,
+    1014.15,
+    963.45,
+    924.65,
+    878.45,
+    865.9,
+    887.25,
+    842.9,
+    800.85,
+    826.65,
+    867.55,
+    910.9,
+    879.4,
+    867.85,
+    824.5,
+    783.3,
+    759.65,
+    797.6,
+    757.75,
+    719.9,
+    670.95,
+    704.45,
+    711.4,
+    710.75,
+    675.25,
+    641.5,
+    673.15,
+    654.55,
+    621.85,
+    590.8,
+    579.9,
+    589.4,
+    618.8,
+    643.0,
+    642.75,
+    674.65,
+    669.6,
+    636.15,
+    605.3,
+    588.9,
+    618.3,
+    615.65,
+    584.9,
+    555.7,
+    530.1,
+    522.85,
+    535.95,
+    531.85
    ]
   },
   {
    "symbol": "MINDACORP",
    "name": "Minda Corporation Ltd.",
    "sector": "Automobile and Auto Components",
-   "price": 723.8,
-   "final_score": 0.8497,
-   "model_score": 0.9496,
-   "news_score": 0.2648,
-   "quality_score": 0.6011,
+   "price": 829.4,
+   "final_score": 0.8726,
+   "model_score": 0.9811,
+   "news_score": 0.2587,
+   "quality_score": 0.6094,
    "forecast": {
     "3m": {
-     "q10": -0.1004,
-     "q50": 0.1716,
-     "q90": 0.4417,
-     "p_beat_nifty": 0.5895
+     "q10": -0.1394,
+     "q50": 0.1008,
+     "q90": 0.4016,
+     "p_beat_nifty": 0.6096
     },
     "4m": {
-     "q10": -0.1859,
-     "q50": 0.1525,
-     "q90": 0.5081,
-     "p_beat_nifty": 0.6076
+     "q10": -0.1897,
+     "q50": 0.1189,
+     "q90": 0.5011,
+     "p_beat_nifty": 0.6027
     },
     "5m": {
-     "q10": -0.2018,
-     "q50": 0.1793,
-     "q90": 0.4967,
-     "p_beat_nifty": 0.5854
+     "q10": -0.2141,
+     "q50": 0.115,
+     "q90": 0.5644,
+     "p_beat_nifty": 0.5915
     }
    },
    "reasons": [
+    "Strong 6-month momentum (+29%, top 12% of universe)",
+    "Outperforming Nifty by +13% over 3 months",
     "Price above rising 200-day average (uptrend, golden-cross alignment)",
-    "RSI 57: momentum without being overbought"
+    "Trading within 5% of its 52-week high",
+    "Volume 1.8x its 6-month average (accumulation)"
    ],
    "risk": {
-    "volatility_63d": 0.3295,
-    "max_drawdown_6m": -0.039,
-    "beta": 1.0415
+    "volatility_63d": 0.3624,
+    "max_drawdown_6m": 0.0,
+    "beta": 1.0433
    },
    "fundamentals": {
-    "pe": 30.9128,
-    "pb": 5.7183,
+    "pe": 35.3997,
+    "pb": 6.5483,
     "roe": 0.2002,
     "debt_to_equity": 54.689,
     "earnings_growth": 0.692,
     "revenue_growth": 0.426,
     "profit_margin": 0.0766,
-    "market_cap": 175709044736.0,
+    "market_cap": 201213034496.0,
     "yf_sector": "Consumer Cyclical"
    },
    "news": {
-    "n_articles": 39,
+    "n_articles": 40,
     "headlines": [
      {
-      "title": "Minda Corporation Approves Rs 127 Cr Investment In Two Plants, Joint Venture",
-      "source": "BW Auto World",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY0h4MFdkUm1NaG8wZVZZVDhPSldoZXI3dTRyUWlNNkZSdUhmeFFDRXBPVnFJX0NNVHp2TE9PRmdTUmo3SVBEdURCSTFmNFctcFpfZlBpSzBLOW1ZWDJYVURUMDROMUJPUzdSWFlXX2dRMWpidHZrWlR4dUc0VVNOTUVxRGQ2WlJaNFZveVlvWGZSMGk3MF9pV1gySHJiS2dMM0V2Qk05X3V1ZGpSTFFIeWF5UzU?oc=5",
-      "published": "2026-12-11T10:31:57+00:00",
-      "sentiment": 0.402
+      "title": "Minda Corporation - Weekly Winners! These 12 Nifty 500 stocks delivered double-digit returns of up to 22%",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPeEZCNDZqSXBCZTYxX1JrTDRBLWx0MHQ5YjVQVlM0aEtaVmJGak9oUTgzOWExYkRraXRoSFNDcE5IQlF0Qi05WmJmS0R2MnRUb3NkNkl1eXJzWUVBdFhnN29BcDdrQkhjcHcxU3ZMZm94aHYxcDllT3lVOTdpWUFrN3gxTmpXeTVZeVR4allPbDlnWWFKLTdPOUNNTTZsckU4RXZiQVJsSWNVanRhWDVtQzdseTdfclNrNm5lbVRVaDkzSTNQd3pVaTNHQm1kUGhMcmxvMHFHemdsVzQ1MmdiUWxxQldJS0dVdmxMVVpfMVFlZHFOTkl1eWExOWpyOU1QQXZB?oc=5",
+      "published": "2026-12-19T06:43:32+00:00",
+      "sentiment": 0.726
      },
      {
-      "title": "MSCI India Standard Index May Add NSE and SAIL in February 2027 Review, Triggering Estimated $1.9 Billion Inflows",
-      "source": "Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNXdsY2tORGpNLUJmRVRHdkppS3hmbUoycmVPWm9udlgyRkRHNExldDM4TVZfM0dDYkYzMk5IU21zYk5XUEhzUVFGNENZWTZzSjJVeW9OdkNia2tvWDlfczRvekJ5NjZfck5QWlRsM2g4QUdRZjhmSTZhZElud3lKLVdTR3huYmFzS0p2bzhUSHAyejdvZDlYNXk2eFA4bHl4bWY1dlNEWVlNQmhpb2Z1VXU1V050OS1UVjNRejViTi1EemlWZHAycExYcndlY2k3VjBtM0hTTUdsZkh0Qm0zOFpaemkxVlJISWc?oc=5",
-      "published": "2026-12-11T08:20:14+00:00",
+      "title": "Milestone Gears Ltd Share Price Today,, MILEGEARS Share Price NSE, BSE",
+      "source": "Business Today",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdVA1R0tQT29WdE9pNDE4NzFVSzRhMlBfNFJKcEhjQkEyeE91UDFXYmRHY3V5SzdleGNhNmx1ZUc2MWdDSUFheU4tMXJJdHQwVVhLY0RxSUoxV19aOU5HVGdhRmVmMm14NkFNR3hPNTRkdW8wSElCRHFaUTFZMGd1dHh1b3RfSVNBanQ2Sg?oc=5",
+      "published": "2026-12-18T07:50:37+00:00",
+      "sentiment": 0.527
+     },
+     {
+      "title": "Minda Corporation IEPF Share Transfer Notice December 2026",
+      "source": "Kalkine India",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeXpjRjJTTlZwSzVydS1ocGpyclJsQl90ellxc0NWbFNJNlJDNDAxNUJzTkdNWnY1aE5pYmhwbXN6MG1UcU9tVUd1T3h0bnVTdENlS1hwTHY3MlBZLUJJeUxPdm5qX0FuU2ktckwyY3o2SEpCbHlSVkMyNUFNTkRwTTVnYVRRRDNRb1pndlVPenZNSHp6NzBfUlhwU1EzTXYyOEllRFM3T2tNbzlZR1lfcFAzdzhldXR3SXZiTWJIeGNNbHlxcldYeWJsajcyelM2aF9xbw?oc=5",
+      "published": "2026-12-18T05:59:00+00:00",
+      "sentiment": 0.296
+     },
+     {
+      "title": "Uno Minda issues \u20b9100 crore unlisted commercial paper for 3-month tenor",
+      "source": "scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTXpzZXBGbXVXOUpZT09FeUxUZEpRZjM5Z0IzbW10RkhFMzRITUxENDdMdVZyVEpLeEw0YUNvNzhrRW1IMXUyV1pDZkhwX0ZISUFUMVlNR2JONDVjR19KdHVMMTY3c0JJb1M1Sk9YUUhOMTdHRlUzVXgxYTNKT3VZZmFtRElVNGRtQkdNRF96MEVGSGRseWlvVmpNN3JXZ1JrWjI1UThOYUpqMFk5cm1pZEVzaF9mQmFSeGl0SFN5QWQtcXJN?oc=5",
+      "published": "2026-12-15T14:12:34+00:00",
       "sentiment": 0.0
      },
      {
-      "title": "Minda Corporation Approves About Rs 127 Crore for Two Facilities and Joint Venture",
-      "source": "Autocar Professional",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTERDUkdZX1ZGalJ0dy00SmxvdXV6UVVYeE4tZjNJS1ZUdl9DdmowZ19DNjlPWDE2a1FqMUNDOXNCdXhCbXlsMGlKaF9HMWkxaXVUb2dqRTZMR0dqdjJFRW9QQzJabHpRb0dHVnJmeHRvNEhKUTNIbU52UGxFNVVsM0MzNDVDUVVBb1BsUUFULTF5SFdRSlBEOWVIeVFnLXByZmlzUWZFWkh1a3h2UTdKLWpFVVZlXzc3X01MN9IBxAFBVV95cUxNZDlRekNENTRDMGZldEdxZzBCSFY0aEZxRGhwMGhlb010ZTlIX0pQX0Q0OTBmc1U5TTlGN3NVMlBpanRsUjIyRkFsdlp3VTBnMS1nMzJSb1REQTZfUG9lNUxaMk5vQXN2NGhXSWFUTnVwMG56a0RIWjN3Y2dSbTFHbFRUV2h4UmcyUHA0X3ptSFV2ZmxrOTNyNWdGNks0blU1ejJETmF2M2dtUE5aMW9SQVV6NFVEM1JybDlOcUNoT0VfS0FM?oc=5",
-      "published": "2026-12-11T04:06:12+00:00",
-      "sentiment": 0.402
-     },
-     {
-      "title": "Minda Corporation Approves \u20b997 Crore Investment In Two New Plants, Expands Toyo Denso JV Funding",
-      "source": "Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbjczeEtiWUQ5Nzh6Q1F3OW0ySHlmUklwWGdfQVM0VUhOaUt3b25BVzQxdE1rMkdIMEg4TUpxbjFnQkVfZUJBZmdyTDY3SkkyWFZnZXFVdmxnNDJPR0xabDF3bGZiYjM3UzdNU3ZwbWN0ZnFBVGN1d1JMdEg5cEZ4T3lnQ0VOSkRDSzY0UWNsX1Y5SzdwSW56cnRWX1dLXzdyZ3p3ckFNOEVKTDBXWl83VTdsb0EwcERFaGNWTDlhSkR0clBSRU1welpTay0?oc=5",
-      "published": "2026-12-10T13:14:47+00:00",
-      "sentiment": 0.477
-     },
-     {
-      "title": "Minda Corp set to invest \u20b997 crore in new manufacturing facilities in MP, UP",
-      "source": "ET Auto",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZUlFUS1wZk42aXo5dnpOTEJOVjA2NnJxelJ5N2pYWV8ydHpMd09QZDNEa3l0RDk3WDh3X2xOYncwRG1jZ3RSd0ZHTUVhX3pqNG5sam5TcGFfX3pXMURPY0hiY0RrZEdLRzB0NE9vWVJNOEMxZHJXQ3kxY1VOU3FmS2VnelBKSmlNSjVxcFBCbktIcl8xRWJOTkl1b0JfS0c3M2RHT0NBNjY0ZDhyX0Z1Z1BMbEhNLWptQlpfUkRYR3BNYVNLbnNRdWdVS3JaZzNIeUVtU1FBWdIB3AFBVV95cUxOUVBzZW83Y3luSkM0V2VCbkZIMURGdElOTFZQLUZXLW1sUzh0SWFRbVhNemVEMmxlamJ0b2piV29PU2k5UVlrY0hkVGJjWld0UjE4SjhFTktFa0xuZ3dFWmVJZldPb3pRMlhVNlNnVmktekhnYzJZZWpHRHVOSGMwWFdLTTQ2RVFQa2N4RU5FamdYTU5UbEwxS1RDaGp1bmpoUm5uanBTQTA0alFXZ2hIWnFpYjczU1hLNmNCM2VaNy02Y0pldGhuMWJVNlZsQThfRjFNLTl0M1pGcVZP?oc=5",
-      "published": "2026-12-10T12:43:00+00:00",
-      "sentiment": 0.0
+      "title": "UNO Minda Share Price Near Peak Levels, Valuation Check",
+      "source": "Univest",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMTVfbkZCTGJwNWRVa2l4WUtzM0NhWHlCNHVEV2UwOUtPQWFoWjhHUTY0NEtGMTE1cVkwbjNqbzhERS1QYmNabTQyQm1NT0trU1g3X0wxSnQ5UEs4SVZ5NmdEWjZhR1BHd1JCclp3U1RycFFkQlozYkVBVlM4eWFtMzVpMnV5VHJEbXJFQg?oc=5",
+      "published": "2026-12-15T06:26:00+00:00",
+      "sentiment": 0.296
      }
     ],
     "llm": null
    },
    "chart": [
-    632.19,
-    636.48,
-    661.81,
-    656.36,
-    643.28,
     650.17,
     652.22,
     658.46,
@@ -436,63 +442,309 @@
     702.35,
     709.55,
     709.3,
-    723.8
+    723.8,
+    780.6,
+    797.55,
+    807.45,
+    801.3,
+    829.4
+   ]
+  },
+  {
+   "symbol": "VIJAYA",
+   "name": "Vijaya Diagnostic Centre Ltd.",
+   "sector": "Healthcare",
+   "price": 1573.2,
+   "final_score": 0.8671,
+   "model_score": 0.9832,
+   "news_score": 0.1478,
+   "quality_score": 0.6186,
+   "forecast": {
+    "3m": {
+     "q10": -0.1205,
+     "q50": 0.0947,
+     "q90": 0.3553,
+     "p_beat_nifty": 0.6058
+    },
+    "4m": {
+     "q10": -0.184,
+     "q50": 0.1035,
+     "q90": 0.3678,
+     "p_beat_nifty": 0.617
+    },
+    "5m": {
+     "q10": -0.1873,
+     "q50": 0.1151,
+     "q90": 0.4654,
+     "p_beat_nifty": 0.6154
+    }
+   },
+   "reasons": [
+    "Strong 6-month momentum (+21%, top 17% of universe)",
+    "Price above rising 200-day average (uptrend, golden-cross alignment)",
+    "RSI 52: momentum without being overbought"
+   ],
+   "risk": {
+    "volatility_63d": 0.3377,
+    "max_drawdown_6m": -0.0404,
+    "beta": 0.5507
+   },
+   "fundamentals": {
+    "pe": 79.443,
+    "pb": 15.2689,
+    "roe": 0.2119,
+    "debt_to_equity": 48.116,
+    "earnings_growth": 0.371,
+    "revenue_growth": 0.267,
+    "profit_margin": 0.2236,
+    "market_cap": 161617330176.0,
+    "yf_sector": "Healthcare"
+   },
+   "news": {
+    "n_articles": 40,
+    "headlines": [
+     {
+      "title": "Vijaya Sethupathi News and Updates",
+      "source": "Adgully",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5kcDMxX21zVlZfLUZ4RXpETklZeHVoR1RXUTR1eXhtWWZFeGlDRUhFcEVFMVNmemZvZ1RPeExHS21JYzlTUG5PZg?oc=5",
+      "published": "2026-12-18T09:53:39+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "National Pensioners Day Observed in Sri Vijaya Puram; Demand Raised for CGHS Wellness Centre - Nicobar Times",
+      "source": "Nicobar Times",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNV2d5c1UyLVdKeF9hSHdQWnVDdVgwcktKNkI2MFBFeXptZXRyQlhMOTZoVlloUDdyUzJfSjBFNnE1cmFIUkFWWVhiZEtTbEstVThEMi1Rcjc3VG9PdDlkQXlCVlNDeGJTeTZ2Y25qRkZWeXo3cjdQVS13RDdRSWQ5c1dNekNIMFFXdkdJZTExd2ROT2lidE5IcURIbW5DRVN3b1E2R3l2VGNIeXk5Zkl5Y0kxMHhiZzlXbXRFTjdacGtfWGlSY0RF0gHHAUFVX3lxTE1XZ3lzVTItV0p4X2FId1BadUN1WDByS0o2QjYwUEV5em1ldHJCWEw5NmhWWWhQN3JTMl9KMEU2cTVyYUhSQVZZWGJkS1NsSy1VOEQyLVFyNzdUb090OWRBeUJWU0N4YlN5NnZjbmpGRlZ5ejdyN1BVLXdEN1FJZDlzV016Q0gwUVd2R0llMTF3ZE5PaWJ0TkhxREhtbkNFU3dvUTZHeXZUY0h5eTlmSXljSTEweGJnOVdtdEVON1pwa19YaVJjREU?oc=5",
+      "published": "2026-12-17T21:57:09+00:00",
+      "sentiment": 0.34
+     },
+     {
+      "title": "Vijaya College retains KRU kabaddi championship",
+      "source": "The Hans India",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbExac1BxMmNNbmNrVlVDSlJjRUFsZk1mTXQ3bG9ZX3VuSFQ0RUd2cnNibEt0U0lLM2ZnZTlxRlhmSnhDdjJUbjd5ZE1uUl9hTlFQakl4Y3IwMkdxT0ZaazlzRWZQbUpiZ3Fsd1RYR3hRNElyS0MzbHlzdG5sY2NESGhybFRCNDVyd2FRMXB5aVZpeWlOY3JzTkdwU01XUWMxRE1nQTBReU5MSVnSAbABQVVfeXFMUFpLMmZROFl4Q3NHRFh1ZnZUR19qVHA0OWpmZkxLcERkOVVpOXRCR3pSV1h5cnh4d282cTNDYjV2VGVVSUxqbWVxQy1xZGQ2SVBpWlAtMWUyUF93Y1V3REM2RHNVRGtMZmdjNll0RE0wcEhpOHZPVkl6R2J6QnpDVlB6OXZuQmYzT2VqUFBYZHprYWJvSTFxYlhBQi1kLTFRYXloMC1uNzZZNkc1SHB0REw?oc=5",
+      "published": "2026-12-17T20:17:46+00:00",
+      "sentiment": 0.44
+     },
+     {
+      "title": "Football Championship Boosts Gems of India 2026 Campaign Across A&N Islands",
+      "source": "ANDAMAN SHEEKHA",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE95VGg4WnpKSHZiNTNnUlVqOFp1V0c2aHFzb2NSaUk1V2tTTnJvajI5MVQ1c2V5YW1CMjFHTWNhWGM3ZEx3TEJ2VXVB?oc=5",
+      "published": "2026-12-17T17:44:58+00:00",
+      "sentiment": 0.637
+     },
+     {
+      "title": "Dakshin-ANET screens environmental films at Sri Vijaya Puram",
+      "source": "ANDAMAN SHEEKHA",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA3YzY5Mkw2ZXI1Qmh1VlE1OU04Nmd1aUtWMWVkRnBBaWZBVjYzV0dxZlFyQktPZV9BS3RYWnhIZm55RFplN24tLXVn?oc=5",
+      "published": "2026-12-17T16:34:44+00:00",
+      "sentiment": 0.0
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    1303.79,
+    1362.31,
+    1323.46,
+    1292.81,
+    1310.78,
+    1365.91,
+    1309.48,
+    1350.73,
+    1368.0,
+    1395.86,
+    1363.31,
+    1345.53,
+    1337.54,
+    1324.16,
+    1375.89,
+    1387.18,
+    1386.88,
+    1380.68,
+    1387.48,
+    1410.54,
+    1339.44,
+    1332.85,
+    1329.46,
+    1311.28,
+    1316.97,
+    1312.08,
+    1348.93,
+    1357.22,
+    1370.1,
+    1358.32,
+    1342.54,
+    1352.12,
+    1383.18,
+    1387.67,
+    1367.9,
+    1349.23,
+    1390.67,
+    1426.22,
+    1508.51,
+    1484.44,
+    1472.06,
+    1504.51,
+    1495.23,
+    1487.94,
+    1496.32,
+    1502.32,
+    1480.35,
+    1481.34,
+    1470.76,
+    1470.36,
+    1450.49,
+    1516.3,
+    1496.92,
+    1479.05,
+    1503.41,
+    1491.13,
+    1495.43,
+    1500.92,
+    1496.82,
+    1496.72,
+    1499.92,
+    1441.7,
+    1438.3,
+    1506.1,
+    1558.9,
+    1556.1,
+    1516.0,
+    1570.7,
+    1526.5,
+    1513.6,
+    1501.4,
+    1475.0,
+    1437.7,
+    1428.0,
+    1422.2,
+    1466.7,
+    1462.4,
+    1431.1,
+    1436.6,
+    1452.1,
+    1406.5,
+    1402.2,
+    1387.4,
+    1381.7,
+    1368.2,
+    1353.4,
+    1390.8,
+    1389.4,
+    1395.8,
+    1442.7,
+    1442.8,
+    1464.2,
+    1445.7,
+    1457.4,
+    1447.1,
+    1424.6,
+    1437.7,
+    1468.6,
+    1478.3,
+    1423.8,
+    1415.6,
+    1410.1,
+    1487.5,
+    1467.4,
+    1533.6,
+    1510.6,
+    1572.3,
+    1572.6,
+    1627.7,
+    1587.1,
+    1552.5,
+    1573.6,
+    1548.2,
+    1564.7,
+    1598.4,
+    1632.5,
+    1634.7,
+    1639.5,
+    1598.6,
+    1581.6,
+    1611.6,
+    1632.3,
+    1585.4,
+    1560.6,
+    1565.3,
+    1573.2
    ]
   },
   {
    "symbol": "AEGISVOPAK",
    "name": "Aegis Vopak Terminals Ltd.",
    "sector": "Oil Gas & Consumable Fuels",
-   "price": 312.2,
-   "final_score": 0.8477,
-   "model_score": 0.9776,
-   "news_score": 0.1895,
-   "quality_score": 0.4948,
+   "price": 312.35,
+   "final_score": 0.8666,
+   "model_score": 0.9797,
+   "news_score": 0.4336,
+   "quality_score": 0.4885,
    "forecast": {
     "3m": {
-     "q10": -0.1515,
-     "q50": 0.1755,
-     "q90": 0.5636,
-     "p_beat_nifty": 0.6134
+     "q10": -0.151,
+     "q50": 0.1138,
+     "q90": 0.4337,
+     "p_beat_nifty": 0.5971
     },
     "4m": {
-     "q10": -0.2083,
-     "q50": 0.1729,
-     "q90": 0.5757,
-     "p_beat_nifty": 0.6357
+     "q10": -0.2187,
+     "q50": 0.1143,
+     "q90": 0.512,
+     "p_beat_nifty": 0.6062
     },
     "5m": {
-     "q10": -0.2428,
-     "q50": 0.1895,
-     "q90": 0.6421,
-     "p_beat_nifty": 0.6267
+     "q10": -0.2438,
+     "q50": 0.1276,
+     "q90": 0.6417,
+     "p_beat_nifty": 0.5715
     }
    },
    "reasons": [
-    "Strong 6-month momentum (+58%, top 4% of universe)",
+    "Strong 6-month momentum (+31%, top 11% of universe)",
     "Price above rising 200-day average (uptrend, golden-cross alignment)",
     "Trading within 5% of its 52-week high",
-    "RSI 70: momentum without being overbought"
+    "RSI 67: momentum without being overbought"
    ],
    "risk": {
-    "volatility_63d": 0.4134,
-    "max_drawdown_6m": -0.0192,
-    "beta": 1.2149
+    "volatility_63d": 0.406,
+    "max_drawdown_6m": -0.0187,
+    "beta": 1.2022
    },
    "fundamentals": {
-    "pe": 121.9141,
-    "pb": 7.7815,
+    "pe": 122.0703,
+    "pb": 7.7915,
     "roe": 0.0704,
     "debt_to_equity": 89.715,
     "earnings_growth": 0.592,
     "revenue_growth": 0.443,
     "profit_margin": 0.3066,
-    "market_cap": 345804177408.0,
+    "market_cap": 346247364608.0,
     "yf_sector": "Energy"
    },
    "news": {
-    "n_articles": 9,
+    "n_articles": 6,
     "headlines": [
+     {
+      "title": "Aegis Vopak Terminals Bonus Shares: Check Bonus History, Ratio Announcement, Record Record & Bonus Date",
+      "source": "Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYUlYSnl1MVBRaFdYU2RwOGJ3ME1KUEg2c3l5azNqbFRhMWEtaS1xNG5Nb0FvckVzUWV2cnBFb3o0bkc2TTc4ck12U203YkxhZXJXNEtKWnBmdGJURXROdkFuRGZBQXBBdzNkdFNidEVjeWdEU2hXMGxTWmxVVzFzSndSRno3Zw?oc=5",
+      "published": "2026-12-18T11:56:02+00:00",
+      "sentiment": 0.881
+     },
+     {
+      "title": "Allcargo Global Ltd Share Price Today,, AGL Share Price NSE, BSE",
+      "source": "Business Today",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BQm9IVzBlNUZFT0M4clp0RHFJZ0htSkJCV0dtcTFMZDhocXF1SjljVWZuNDVrTFJ3Rkg1eVdxeUdnZE1mN0JXNlh2VlFkd1N1RTJTMkdHNTI4MExvQjZ4N1NuR09tUEZrNXRpdzk0RHZ0VnliWXd0d01peWdOVWs?oc=5",
+      "published": "2026-12-18T05:54:00+00:00",
+      "sentiment": 0.527
+     },
+     {
+      "title": "NIFTY Oil & Gas falls 1.3%: GAIL shares drop 7%, Petronet LNG, Oil India also in focus on Dec 15",
+      "source": "Upstox",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQWVibndzSjdLaXQ5UHl2akJOMklZaHliSVVWck5jMUUtWmdEcWxNTllGSS1KaVBmNWtxSUpNVEhqNE41UTNGYnZ0UlNLLTdpUlJfclhETTEwZEllbGNTRHRKMVJoeVlxZUpYb3FseHNwTkI2UEk3SXB4VlFqZHg2X0szNWJrQm5ZLUxTWU5hREpJdkxObHdZNFowbVZ6SUxzcGpfZjI4YzNwRjNNUm4xN0VMbjZnNnRSbVc4cG0wOTdxbHl1ZVdlSGgtSGJuTVpHWTZYbUdPMm5nUjl2TWFmb3VBbDdnMHdO?oc=5",
+      "published": "2026-12-15T05:15:23+00:00",
+      "sentiment": 0.325
+     },
      {
       "title": "Aegis Vopak Terminals Dividend 2026: \u20b90.20, Record Date 10 Jul",
       "source": "INDmoney",
@@ -501,42 +753,16 @@
       "sentiment": 0.542
      },
      {
-      "title": "Aegis Vopak Terminals Faces Technical Momentum Shift Amid Mixed Market Returns",
-      "source": "MarketsMojo",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaXBMeFBkamlmZnpKQUstSGZ0WHMza2R6SERieE8zWlJ6Y0x3eDc3bXEzeVhZWkFtZ1FiUzU5bG5LTy02bWpuYjJDOE80ZXVLOHVkbnBjbzdqdzAzeVdhclZJX0hES1BZbTdwQ0ZFeUV5SkdDRGpQZDNaa3ptYlZSbmJGY01fOVdYVUlOd09fNHpNV0dvTDNaZ0FLcWJEdktfX2d0R1E0LVJfZmN3d08wYzZnMy01WjdLR0hVdDJTTHo2Y3ZUdERhZTNVcmVIbXRwRXc?oc=5",
-      "published": "2026-12-08T02:05:12+00:00",
-      "sentiment": 0.0
-     },
-     {
-      "title": "Aegis Vopak Terminals Postal Ballot Notice December 2026",
-      "source": "Kalkine India",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSXc4b0RJaS1IcU15OW5Mc2UxblhNc2xvamJnOTBLVkNnRWp1T19WX2kydzJwNnFWZWQySzBCN0xGNVF1SEcyMFRaTG5IektEbnVoaWh0dTA4RFdBQ3cwWEpaWjUyeFZwYVNDM2VqcTViQnJjT0NtS0NycTN3V0J3QUxINDVaY0Q3N1h3YVRYYjZBNXdyZkJYQ3ppanQzSDRWTzlNbFFXM0FWTDhaSU1CUlBCT0FuVGxJeXYtaG9UYnFfRTh2czJrYkExallsbFVHTmJqMkFZQQ?oc=5",
-      "published": "2026-12-03T05:41:00+00:00",
-      "sentiment": 0.0
-     },
-     {
       "title": "Aegis Vopak seeks shareholder nod for \u20b93,000 crore related party loans",
       "source": "scanx.trade",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUDZGdjV3ZGdWQ2hUaGpCWXRkb1FNb3FsUUdFcUtZVVhsY2dXQ2ptNXZEanRfZXpkMGloOWVmNmZQenRrLVNUdk9odkJxQ2cySmRXN0FRRy1pNG1JMmwyckt6YW4xUFltdVlEOFdMWDZRaFRoc1lNb2E5M2FnM0tFUEw2cWE3Z0xvTFBTWEFQMTRrNElCUFU2Si1wRUNPaHlacXhVaHV5UUVPVlE5dU9WaU55VExtTmxhYlV6Q0hqZw?oc=5",
-      "published": "2026-12-02T10:47:46+00:00",
+      "published": "2026-12-02T08:00:00+00:00",
       "sentiment": 0.402
-     },
-     {
-      "title": "Aegis Vopak Terminals - FIIs pare stakes in 18 smallcaps for 4 straight quarters, but shares soar up to 98% in 6 months. Here are the chart toppers",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPelpnSEhYNzkwSUVJWkNsdmN0MlNDTlZHcTJEaGZMbEIwQVBWWDNxUjBSZjV1aDYySnNVSDNJaUlJeWxvaXJNQ2N2V1h3enJlc0E1c1VpWm1yOGdDdGpncllfTmVqV1JxR2RyZ3I5dWFEajZ4Y0E1azJMSzczVVdrWHk2S214MGpKekxFVDFkd0RnaUVqeF9hckF5ZTJVRXdUbnotR1J4c2RWS050Tk54UHBiMFh4TVZLdHJxQ0xGNnhiVUxyOXJmaEgtaG9DTUV5aGNaNEg1UU5SNHR5TTI3R0ozeC1TSEdOZVhuWnFacDVDbGE2VXdseDhoZnlmeDBuNG1YZVVzVElYOEZpN2Vvai03ckVQZzNpWjBZai1lTzhEN1FFY3RRWkllS3dVSmRmN3dGTnNZTVFmUQ?oc=5",
-      "published": "2026-11-30T08:00:00+00:00",
-      "sentiment": 0.502
      }
     ],
     "llm": null
    },
    "chart": [
-    199.0,
-    217.69,
-    231.52,
-    236.63,
-    237.91,
     242.92,
     238.18,
     246.11,
@@ -657,658 +883,440 @@
     306.0,
     309.65,
     313.6,
-    312.2
+    312.2,
+    310.75,
+    313.4,
+    309.1,
+    311.9,
+    312.35
    ]
   },
   {
-   "symbol": "GLAXO",
-   "name": "Glaxosmithkline Pharmaceuticals Ltd.",
+   "symbol": "POLYMED",
+   "name": "Poly Medicure Ltd.",
    "sector": "Healthcare",
-   "price": 2884.8,
-   "final_score": 0.8393,
-   "model_score": 0.9139,
-   "news_score": 0.2082,
-   "quality_score": 0.7265,
+   "price": 1834.2,
+   "final_score": 0.8647,
+   "model_score": 0.9853,
+   "news_score": 0.2275,
+   "quality_score": 0.5531,
    "forecast": {
     "3m": {
-     "q10": -0.0914,
-     "q50": 0.1454,
-     "q90": 0.3355,
-     "p_beat_nifty": 0.5893
+     "q10": -0.1415,
+     "q50": 0.0903,
+     "q90": 0.3921,
+     "p_beat_nifty": 0.5941
     },
     "4m": {
-     "q10": -0.1718,
-     "q50": 0.1156,
-     "q90": 0.46,
-     "p_beat_nifty": 0.5954
+     "q10": -0.1833,
+     "q50": 0.1492,
+     "q90": 0.4949,
+     "p_beat_nifty": 0.5866
     },
     "5m": {
-     "q10": -0.1848,
-     "q50": 0.1663,
-     "q90": 0.3877,
-     "p_beat_nifty": 0.557
+     "q10": -0.2108,
+     "q50": 0.1455,
+     "q90": 0.5622,
+     "p_beat_nifty": 0.5888
     }
    },
    "reasons": [
-    "Strong 6-month momentum (+33%, top 13% of universe)",
+    "Strong 6-month momentum (+20%, top 19% of universe)",
     "Price above rising 200-day average (uptrend, golden-cross alignment)",
-    "RSI 58: momentum without being overbought"
+    "Trading within 5% of its 52-week high"
    ],
    "risk": {
-    "volatility_63d": 0.305,
-    "max_drawdown_6m": -0.0713,
-    "beta": 0.4766
+    "volatility_63d": 0.3393,
+    "max_drawdown_6m": -0.0168,
+    "beta": 0.8521
    },
    "fundamentals": {
-    "pe": 43.1415,
-    "pb": 26.0547,
-    "roe": 0.639,
-    "debt_to_equity": 2.087,
-    "earnings_growth": 0.305,
-    "revenue_growth": 0.208,
-    "profit_margin": 0.2757,
-    "market_cap": 490176348160.0,
+    "pe": 58.6548,
+    "pb": 5.7148,
+    "roe": 0.1014,
+    "debt_to_equity": 12.452,
+    "earnings_growth": 0.034,
+    "revenue_growth": 0.308,
+    "profit_margin": 0.1492,
+    "market_cap": 186505101312.0,
     "yf_sector": "Healthcare"
    },
    "news": {
-    "n_articles": 10,
+    "n_articles": 18,
     "headlines": [
      {
-      "title": "GSK Pharma Stock Faces 36.49 Million Rupee GST Demand - ad-hoc-news.de",
-      "source": "ad-hoc-news.de",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaWcwc1d3TktKTnk2bGN5dVBUU2JkSmNoQWQ4TEd3V21GVWFXSWp4MThJeGwwVmdTZURaVm1LbGVNNXpKc2pSSzNoLWFIQnRRQ05falUxblcyTEphRzczRUJCV1dJeUtpdzZ4dWt2TEV3dW1CVWQ3b0lsM3RuZ1A0WkxMUDR3dVMxX1hKUVY0Mzl0ejJ2RU56SEljbXZjRHA0N1NtNHFUZnVqZmhWSVpZZjNR?oc=5",
-      "published": "2026-12-11T01:28:38+00:00",
-      "sentiment": -0.128
+      "title": "Concurrent Gainers: 9 stocks gained for 5 days in a row",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeGoycndUendtb3drWndKWDFVYjUxTXdFaGtrbkhFM0JCZEhxbTZqSWUyTzAxTmNib1lvMlNEdEVXdjhkZHFFSll6ZGdESm8zbk1vWi1nbVh3T1QyVE41WkhfOTJmOVRFQWNrcTVQckt4UlhXb1FSUmM2OUk3VUdCV1JuRFNRYjNEVXdxSnhVQVBUbl9RWFpsUXdsSmROUmRRaVl3QnZRQmVNRzZxRGswUFJQRWVvNVBwaDRfWk1uZ05WaW5RMHFBRV9Ud2Q0X2x0Sl9HbEJEdk9KUWJJR3c?oc=5",
+      "published": "2026-12-19T07:41:15+00:00",
+      "sentiment": 0.382
      },
      {
-      "title": "PSXDIV20 - PSX Dividend 20 Index Constituents",
-      "source": "Investify",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Lc19jMWF3ZGxLMUZyU1ZJS3hHRlZCOWZyT3NnS2czUE0weGVPVWZ5MnlNSEwyekNqeGkyZENoTC1hcnFPTkZOd3pnZ0YxNS1WbXltMGs3UlpKYjBuQmNQUjJkb2Q?oc=5",
-      "published": "2026-12-10T21:49:08+00:00",
-      "sentiment": 0.25
+      "title": "Yogiraj Powertech Yearly results, Financial Summary",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY2tLNmhyWHNuOHMya3BBbTVSZm1JM2pmdUEzVjNSMGU5b1ZCYU5aQTB5TlFFQTZyVVpqZkJGamhpWDZrN19iR0hUVGZidWJ3bUJwNk1sT1R0RVhIUHZtcHVtVFR2N3ZuN19wZENsUXphams4VUk1ZndVQnFVdFBBWmMtS1M?oc=5",
+      "published": "2026-12-19T06:46:15+00:00",
+      "sentiment": 0.0
      },
      {
-      "title": "GSK share price tests $52.22 ceiling after a five-session rally",
-      "source": "JournalArta",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcFBYMENqZmlXaXkzVkMwOTVGRGxaMWp0Z3ByR1NtNjVSNU1DaUtuV3B3eC11dmVCdnQyT2t1cHRrbWdzTllidnhjdkpfSXdpLTZ2XzNyZFhEUTMtRHJFYW9zalNYTUkybGtTUXRidmI3RHAxeUNDbHN0NndZa0Y5SkRFMnlqaXNQT0x2MTlXSnNzSFcwc2xrUlZ5Y1ZkTm9mMTVr?oc=5",
-      "published": "2026-12-08T14:58:15+00:00",
-      "sentiment": 0.612
+      "title": "Poly Medicure - Weekly Winners! These 12 Nifty 500 stocks delivered double-digit returns of up to 22%",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNY1pidmdPZFpEMXd4THo4dmNfald0MGtKNHhVbUJwYk9HczRSaVd0a0drUTVweW5QaEgydk5wVWhVaFB6SzRmN2NNOUtMZGUwS2F6Vy15aldydXM2b1ZOeUEtSEVnY2JvQk9aRkR3ckdJVVBQbkkwcnBOSXFhZWJZR0FNeGlxbm9qZ05wQW1Cd0lFNks4NU9vaEkyTWJiTzBIeWpJU1V4TGxVWVlmMEtERXRIOXRPRWFYYnVWdDljaUtFb1lScUREYWtZV0toWmJsUDhVeWVnVzhja0NLMnFFc0pFR0RSbDA1Z2JpbGlGZm5SYW81QlVxSUdWS0xiQQ?oc=5",
+      "published": "2026-12-19T06:43:31+00:00",
+      "sentiment": 0.726
      },
      {
-      "title": "Glaxosmithkline Pharmaceuticals Ltd is Rated Buy",
-      "source": "MarketsMojo",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTGIwUmNOZkQ2ZlRvd0VGd1A5cHhqU0IwcF93T1o4ZGZjdmd0MGpyaDU1MHBsRVVGZTgtbmdXWDAxNGdyTlZ0YkJzRE44SE5KZW83SU9XZmZrMllsT0QtazVQWk5mSXI4WjRoRE95RmFpaG9hNjhTQ2xhX3RRUlRkXzQ1SWZVVWU5X2Y2RVdLSm9ISEhlSkkwY1RpS2N4WlBJWWl4eHFoVDFYcFBXXzZ3?oc=5",
-      "published": "2026-12-04T12:50:45+00:00",
-      "sentiment": 0.296
+      "title": "Zetwerk Manufactur Yearly results, Financial Summary",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX1ZYcV9JY1JxN2hhclc3aVNuZUF4VnBObXA0ZUVQRFBUcDQ0RXZJMDJ0a18tc3g3ZnNSMzVxY0tIenk2SlBucVRMbnFWd3kwbFgwY0xUcXNyU1ByUkFDOW9JOGhFMUJqZlJ5Tkp6ZUI3NWxDMEg4S2xVRXdfSzRjeGhGNnEwT1Bha2hBczNqbE9Ec1RoQ3pOeA?oc=5",
+      "published": "2026-12-18T22:49:03+00:00",
+      "sentiment": 0.0
      },
      {
-      "title": "PSXDIV20 - PSX Dividend 20 Index Top Gainers",
-      "source": "Investify",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE81M0lCSUZ3MWJvWnlBMTA2aHMtbmRPMFA5ejVVS2MwTUFJbGdnNXlqUWtfTU5qNXkyMmxKT0Y2bjVSMTBwN3RfaWVPaGJQQzRKcjFVY2YzN29CSS1zT2c?oc=5",
-      "published": "2026-12-04T08:00:00+00:00",
-      "sentiment": 0.421
+      "title": "IGL Spirits Yearly Results, Financial summary, IGL Spirits Yearly Earnings",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qYjB3S05ncFJyMEM2a01KM1NFUWVWeVd0VzRJVUYyVWJaVVdvSG5hRHJqRlU3YkhYV0pCVmliaDBURi1KQlpNaGVNdTF4RGdPRGpvQXdZNXNUQVFlSHhMTmhTVzNlcHg1Q0tYdm9ocmlCWUFKSDBhTXdhOUM?oc=5",
+      "published": "2026-12-18T21:55:00+00:00",
+      "sentiment": 0.0
      }
     ],
     "llm": null
    },
    "chart": [
-    2103.2,
-    2121.5,
-    2122.5,
-    2202.8,
-    2199.8,
-    2266.2,
-    2332.0,
-    2363.1,
-    2396.7,
-    2366.6,
-    2354.8,
-    2354.4,
-    2450.3,
-    2464.7,
-    2415.8,
-    2395.5,
-    2402.2,
-    2406.5,
-    2410.8,
-    2440.4,
-    2438.2,
-    2420.5,
-    2463.4,
-    2483.7,
-    2506.3,
-    2454.8,
-    2483.1,
-    2506.6,
-    2552.8,
-    2495.0,
-    2514.3,
-    2551.2,
-    2632.6,
-    2626.4,
-    2610.7,
-    2655.4,
-    2662.3,
-    2647.0,
-    2569.7,
-    2579.5,
-    2599.7,
-    2601.0,
-    2601.9,
-    2620.2,
-    2667.7,
-    2688.8,
-    2702.9,
-    2877.4,
-    3032.4,
-    2999.7,
-    2902.2,
-    2931.7,
-    2963.4,
-    3034.4,
-    3069.1,
-    3106.4,
-    3050.1,
-    2996.1,
-    2949.9,
-    2937.5,
-    2958.1,
-    2957.8,
-    2928.2,
-    2890.2,
-    2840.9,
-    2828.4,
-    2818.9,
-    2856.2,
-    2799.9,
-    2838.8,
-    2862.9,
-    2873.6,
-    2876.9,
-    2829.2,
-    2815.7,
-    2896.4,
-    2783.8,
-    2769.3,
-    2771.1,
-    2732.8,
-    2755.0,
-    2634.0,
-    2534.4,
-    2540.3,
-    2531.5,
-    2536.3,
-    2538.9,
-    2524.7,
-    2566.1,
-    2495.4,
-    2464.4,
-    2433.7,
-    2404.7,
-    2445.9,
-    2472.4,
-    2498.0,
-    2515.1,
-    2494.3,
-    2531.4,
-    2575.1,
-    2531.8,
-    2500.2,
-    2524.8,
-    2710.0,
-    2727.7,
-    2655.6,
-    2672.6,
-    2651.7,
-    2687.6,
-    2638.2,
-    2713.4,
-    2727.6,
-    2701.2,
-    2714.0,
-    2779.8,
-    2770.4,
-    2831.8,
-    2866.5,
-    2884.3,
-    2980.1,
-    2913.3,
-    2985.1,
-    2958.0,
-    2899.1,
-    2852.5,
-    2884.8
-   ]
-  },
-  {
-   "symbol": "VTL",
-   "name": "Vardhman Textiles Ltd.",
-   "sector": "Textiles",
-   "price": 526.2,
-   "final_score": 0.8352,
-   "model_score": 0.9559,
-   "news_score": 0.0888,
-   "quality_score": 0.5626,
-   "forecast": {
-    "3m": {
-     "q10": -0.0886,
-     "q50": 0.1521,
-     "q90": 0.3029,
-     "p_beat_nifty": 0.537
-    },
-    "4m": {
-     "q10": -0.1704,
-     "q50": 0.1589,
-     "q90": 0.4755,
-     "p_beat_nifty": 0.5844
-    },
-    "5m": {
-     "q10": -0.1968,
-     "q50": 0.1962,
-     "q90": 0.453,
-     "p_beat_nifty": 0.5655
-    }
-   },
-   "reasons": [
-    "RSI 50: momentum without being overbought"
-   ],
-   "risk": {
-    "volatility_63d": 0.3101,
-    "max_drawdown_6m": -0.2035,
-    "beta": 0.3799
-   },
-   "fundamentals": {
-    "pe": 14.7199,
-    "pb": 1.3536,
-    "roe": 0.0966,
-    "debt_to_equity": 16.15,
-    "earnings_growth": 0.903,
-    "revenue_growth": 0.155,
-    "profit_margin": 0.0963,
-    "market_cap": 152172609536.0,
-    "yf_sector": "Consumer Cyclical"
-   },
-   "news": {
-    "n_articles": 14,
-    "headlines": [
-     {
-      "title": "Wall Street Week Ahead: Investors seek balm in tech earnings after bruising week",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcHB2OGo3a1JabGFSMEJxTFpDZGlUMnJxVEV2QkpWdUx6VTh4U0UzVHhQU0JySVZBU2pDamFZYmw2Z3Y2bXlaXzlZNk9JNVFZdDNUdlZKbk83dXVUbGVDcmdyTG45RHE1STVmTy1UWnFYMDBjWHRHQzhKbGt2Y0ZoeG1abVBXMUl0UlpkcFMxeEhrZm5nT1FLT1pLT19QTGJ4VGJBRDAwcGY3WU5fQUF4MDQzajBOcXVUclNsVmNLWEdtNVNQR2Z4WGJGYXJiNnBubXhfRE45U29ubEwteDhISEtqMUlrOVh4bnZDLdIB8gFBVV95cUxNQUh3T0FJdkdrRXlBM3lxYTdybGZNNE8zUkpwSjIxVTRubUdWSzRIVU16YzlBUHdLYzl3SjhERjJraU9xQ3RleF9ycGYzTkhOelN5bUxuRnFxVnlOQU5ldW9yNnNiSy1DWHZWOFNWZWJtX2NDZXBKUWtFVWIzQXF1UkV1WmdTdGQwd3pQZ2VlYWJVQjQ0X1pWVmRkRmNkRHdhSEtFdzhxb0JabVlaenNYd05mdHJYdzA1eGgzaW5CZnZodXVQdUJCLUVfV2JVQ3BoZlF2WWM2cV9uRG9NV2pwWmJYcjI3cy00U0U4SEhEOEFiUQ?oc=5",
-      "published": "2026-12-12T04:02:34+00:00",
-      "sentiment": 0.0
-     },
-     {
-      "title": "5 Textile Stocks Bought by FIIs in the September 2026 Quarter",
-      "source": "Equitymaster",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNS3gtMjBIUzVwSVNrOFprbHZlOS1wbm5rN1Q2TVF6dkVoNTBzd2V4MnhpMWk1cW9QcVMwNkw1blpPVzZRSm1KeFliMGtVWjNwdkRLcEt5UldCek9DeWVHY2Y2T0xfWmZqZmdua3N0UFJyTVJVRTA1ekpNQ3JZS0VJUFhNTWNKU19oMHVzNkg2TzhDZVNzcXNfVEY1THR1SVBMNzJmNUNnRUk3MzZ5aVJNY081azhJckIzU0RyeWhFeFZiVEJOckZqcEl6WQ?oc=5",
-      "published": "2026-12-11T09:19:49+00:00",
-      "sentiment": 0.0
-     },
-     {
-      "title": "Vardhman Textiles announces dematerialisation of 14,135 equity shares",
-      "source": "Business Upturn",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSXhhYzNXd1laZFprZWQ3RDRCM2ZqTVVaaDVnN29fQmh2SkdqWFVEdkthbEtYdHYyTGl5QU1jUUZUQUhvbEtYOHlnNFJPVjdvWXlCaXRfR1BIQW13eUZfWFcxX0Z5ZjFjU3NLYW9tdUNrVDRQZHliRmY3TVo5dlhXZXU1TEVtVXd3XzNpN2tHVG10U2duMUpVQTNyU2pRemhHendlRUxXSUFPdw?oc=5",
-      "published": "2026-12-08T07:36:16+00:00",
-      "sentiment": 0.296
-     },
-     {
-      "title": "Vardhman Textiles Ltd \u2013 Share Price, Fundamentals & Ratios",
-      "source": "Multibagg AI",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80ckNMeUo0M21QSzlXVVEyTVE0WXNKTzRkZkpuUWpKTlR5N3FmVjJlMlZSN3NfazlZcHVjM09rSE9CZEhjaXgzYVJRODhBRktaWlppOElYdkRuZ1AxOHRoTHFsd000SU1nMEFCSExwcw?oc=5",
-      "published": "2026-12-08T07:33:27+00:00",
-      "sentiment": 0.296
-     },
-     {
-      "title": "Raymond shares jump 7% as auto parts arm targets Rs 300 crore in revenue; multibagger stock up 220% in 202",
-      "source": "The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPTkFjbEY5Y25zaXJxdWxocDJtRmF4Y0xlWkNDZUszZVRHcXp4YktxNW52UENFeGVDNHVyU19odFdCRnRBOG1MMmtyck9hc0RLTWdPeElqeGVydnlrUzdJYzB1bHRBMDJWNkZXaXVnRXY3RXEzd1VEQ1pzdTFnbmtvX3V2WHprY0czdnRzdElhRU5KUFRRcDdGU3hzRHhTZWMyWWlxVGtfSlFZZkFMR3JGZFUxbWJaXzR4VHR2bEZSV2VQYVJKeUJWNGxhSWNHclluclNKSVZiRG9uUHBieV9pVWV3MlZpZWFNaHZhYmZiM2ZTTGM3cGE5UGowZWNEMEJWeEltSXdMemxwZ9IBjwJBVV95cUxQUmRqRkdEd0lvbzMyRS1WeWR1NGQ2LWNuY3NEQnNMWUxoa015V2lRMXNHZnpzTUFwUjBWVzYtbmI5VGhPMkVibDVwWWdoTGw2d2JVWHhVczNYRDRhNkdPeWl5S2x1dEhjeUpad1VOVUZfcnVpU2M2RzBGdTVjZGRDQnpia0RBTzJWU3RBSmtSRFRwNmdEVWhDeVdkS1dGaEx4TzZKT1ZxT0s4SUlEampyMGVucVhnZHBVNWp6QlpubzhjRENPWGZUdGFlcjlvN1FubVhUaUt3S1ZfTVZ2MVNLTTcxT0l4VmZQYzE4QUZhc1NhQVhwb0VuSWFrVGhaRFVTSlg1LWsyUVNXd0FPcHZ3?oc=5",
-      "published": "2026-12-07T08:27:14+00:00",
-      "sentiment": 0.296
-     }
-    ],
-    "llm": null
-   },
-   "chart": [
-    609.28,
-    622.57,
-    632.44,
-    626.54,
-    620.88,
-    655.84,
-    651.92,
-    650.68,
-    633.18,
-    639.87,
-    628.97,
-    627.58,
-    630.8,
-    640.77,
-    652.12,
-    660.65,
-    656.28,
-    639.63,
-    618.7,
-    628.07,
-    630.8,
-    645.18,
-    638.14,
-    630.6,
-    630.5,
-    631.2,
-    625.74,
-    619.84,
-    621.28,
-    604.97,
-    609.43,
-    622.97,
-    607.35,
-    624.26,
-    597.04,
-    580.87,
-    583.4,
-    593.02,
-    592.97,
-    597.14,
-    601.65,
-    603.18,
-    590.99,
-    586.92,
-    585.88,
-    585.63,
-    600.16,
-    593.86,
-    591.14,
-    595.45,
-    597.83,
-    594.51,
-    596.29,
-    597.83,
-    589.6,
-    592.75,
-    572.05,
-    602.3,
-    587.45,
-    588.65,
-    598.2,
-    590.2,
-    584.4,
-    583.0,
-    575.6,
-    566.2,
-    547.0,
-    571.75,
-    561.3,
-    578.05,
-    554.15,
-    551.2,
-    561.45,
-    563.6,
-    554.0,
-    540.55,
-    529.55,
-    534.6,
-    529.25,
-    529.9,
-    549.4,
-    536.4,
-    527.35,
-    528.2,
-    528.05,
-    520.8,
-    535.25,
-    539.0,
-    531.9,
-    527.95,
-    512.0,
-    503.0,
-    501.45,
-    495.45,
-    497.35,
-    505.7,
-    497.15,
-    486.15,
-    496.8,
-    509.6,
-    529.85,
-    534.95,
-    508.8,
-    526.5,
-    521.05,
-    520.0,
-    528.6,
-    526.65,
-    527.35,
-    527.6,
-    534.0,
-    528.35,
-    523.9,
-    512.55,
-    513.55,
-    526.9,
-    528.4,
-    525.75,
-    523.7,
-    531.0,
-    524.9,
-    528.5,
-    529.25,
-    528.05,
-    537.4,
-    526.2
+    1569.98,
+    1560.11,
+    1667.98,
+    1646.63,
+    1647.53,
+    1646.83,
+    1649.22,
+    1683.95,
+    1662.7,
+    1728.76,
+    1674.37,
+    1684.35,
+    1666.29,
+    1611.0,
+    1642.54,
+    1664.89,
+    1648.22,
+    1661.0,
+    1712.09,
+    1719.18,
+    1677.07,
+    1717.38,
+    1692.43,
+    1670.98,
+    1626.97,
+    1660.6,
+    1677.27,
+    1644.33,
+    1675.07,
+    1663.79,
+    1698.52,
+    1724.37,
+    1720.98,
+    1705.01,
+    1705.81,
+    1690.34,
+    1768.78,
+    1860.09,
+    1865.58,
+    1809.1,
+    1782.55,
+    1730.06,
+    1781.05,
+    1766.68,
+    1765.98,
+    1715.89,
+    1733.65,
+    1728.16,
+    1707.7,
+    1709.1,
+    1733.0,
+    1759.6,
+    1756.4,
+    1783.8,
+    1768.7,
+    1702.5,
+    1701.1,
+    1730.1,
+    1724.0,
+    1747.7,
+    1738.5,
+    1704.6,
+    1704.6,
+    1712.7,
+    1726.0,
+    1706.2,
+    1699.0,
+    1726.6,
+    1716.0,
+    1724.4,
+    1636.7,
+    1644.7,
+    1673.8,
+    1638.1,
+    1619.6,
+    1633.8,
+    1615.0,
+    1605.2,
+    1587.1,
+    1641.2,
+    1600.0,
+    1589.3,
+    1583.8,
+    1593.8,
+    1550.7,
+    1470.1,
+    1448.9,
+    1444.0,
+    1443.5,
+    1470.0,
+    1476.0,
+    1461.9,
+    1449.5,
+    1486.9,
+    1496.2,
+    1586.8,
+    1602.2,
+    1612.3,
+    1614.3,
+    1673.4,
+    1693.1,
+    1681.2,
+    1684.3,
+    1649.6,
+    1654.5,
+    1670.6,
+    1635.7,
+    1628.4,
+    1636.8,
+    1635.9,
+    1618.8,
+    1589.6,
+    1586.9,
+    1568.7,
+    1564.8,
+    1571.4,
+    1640.2,
+    1597.4,
+    1590.4,
+    1545.4,
+    1548.9,
+    1609.9,
+    1661.6,
+    1702.3,
+    1733.5,
+    1834.2
    ]
   }
  ],
  "watchlist": [
   {
-   "symbol": "ABSLAMC",
-   "name": "Aditya Birla Sun Life AMC Ltd.",
-   "final_score": 0.8339,
-   "q50_5m": 0.1824,
+   "symbol": "ASAHIINDIA",
+   "name": "Asahi India Glass Ltd.",
+   "final_score": 0.8638,
+   "q50_5m": 0.1539,
    "red_flag": false
   },
   {
-   "symbol": "ELGIEQUIP",
-   "name": "Elgi Equipments Ltd.",
-   "final_score": 0.8319,
-   "q50_5m": 0.2044,
-   "red_flag": false
-  },
-  {
-   "symbol": "VIJAYA",
-   "name": "Vijaya Diagnostic Centre Ltd.",
-   "final_score": 0.8277,
-   "q50_5m": 0.168,
-   "red_flag": false
-  },
-  {
-   "symbol": "EMBASSY",
-   "name": "EMBASSY OFFICE PARKS REIT",
-   "final_score": 0.8274,
-   "q50_5m": 0.1788,
-   "red_flag": false
-  },
-  {
-   "symbol": "KPRMILL",
-   "name": "K.P.R. Mill Ltd.",
-   "final_score": 0.812,
-   "q50_5m": 0.173,
-   "red_flag": false
-  },
-  {
-   "symbol": "CENTRALBK",
-   "name": "Central Bank of India",
-   "final_score": 0.8118,
-   "q50_5m": 0.166,
-   "red_flag": false
-  },
-  {
-   "symbol": "POLYMED",
-   "name": "Poly Medicure Ltd.",
-   "final_score": 0.8081,
-   "q50_5m": 0.1998,
+   "symbol": "STARHEALTH",
+   "name": "Star Health and Allied Insurance Company Ltd.",
+   "final_score": 0.8503,
+   "q50_5m": 0.1082,
    "red_flag": false
   },
   {
    "symbol": "FORCEMOT",
    "name": "Force Motors Ltd.",
-   "final_score": 0.805,
-   "q50_5m": 0.1876,
+   "final_score": 0.8498,
+   "q50_5m": 0.112,
    "red_flag": false
   },
   {
    "symbol": "LTFOODS",
    "name": "LT Foods Ltd.",
-   "final_score": 0.8047,
-   "q50_5m": 0.1895,
+   "final_score": 0.8452,
+   "q50_5m": 0.1148,
+   "red_flag": false
+  },
+  {
+   "symbol": "ELGIEQUIP",
+   "name": "Elgi Equipments Ltd.",
+   "final_score": 0.8374,
+   "q50_5m": 0.1246,
+   "red_flag": false
+  },
+  {
+   "symbol": "GLAXO",
+   "name": "Glaxosmithkline Pharmaceuticals Ltd.",
+   "final_score": 0.833,
+   "q50_5m": 0.0891,
    "red_flag": false
   },
   {
    "symbol": "TBOTEK",
    "name": "TBO Tek Ltd.",
-   "final_score": 0.8046,
-   "q50_5m": 0.237,
+   "final_score": 0.8276,
+   "q50_5m": 0.1409,
+   "red_flag": false
+  },
+  {
+   "symbol": "GODREJIND",
+   "name": "Godrej Industries Ltd.",
+   "final_score": 0.8123,
+   "q50_5m": 0.1324,
    "red_flag": false
   },
   {
    "symbol": "SCHNEIDER",
    "name": "Schneider Electric Infrastructure Ltd.",
-   "final_score": 0.8045,
-   "q50_5m": 0.1853,
+   "final_score": 0.8059,
+   "q50_5m": 0.1176,
    "red_flag": false
   },
   {
-   "symbol": "CPPLUS",
-   "name": "Aditya Infotech Ltd.",
-   "final_score": 0.8002,
-   "q50_5m": 0.1853,
+   "symbol": "ANTHEM",
+   "name": "Anthem Biosciences Ltd.",
+   "final_score": 0.8056,
+   "q50_5m": 0.09,
+   "red_flag": false
+  },
+  {
+   "symbol": "PTCIL",
+   "name": "PTC Industries Ltd.",
+   "final_score": 0.8029,
+   "q50_5m": 0.0881,
+   "red_flag": false
+  },
+  {
+   "symbol": "VTL",
+   "name": "Vardhman Textiles Ltd.",
+   "final_score": 0.7949,
+   "q50_5m": 0.1189,
+   "red_flag": false
+  },
+  {
+   "symbol": "JYOTICNC",
+   "name": "Jyoti CNC Automation Ltd.",
+   "final_score": 0.79,
+   "q50_5m": 0.0901,
+   "red_flag": false
+  },
+  {
+   "symbol": "KPIL",
+   "name": "Kalpataru Projects International Ltd.",
+   "final_score": 0.7851,
+   "q50_5m": 0.0824,
    "red_flag": false
   },
   {
    "symbol": "MGL",
    "name": "Mahanagar Gas Ltd.",
-   "final_score": 0.7954,
-   "q50_5m": 0.1899,
-   "red_flag": false
-  },
-  {
-   "symbol": "EMCURE",
-   "name": "Emcure Pharmaceuticals Ltd.",
-   "final_score": 0.7947,
-   "q50_5m": 0.1578,
-   "red_flag": false
-  },
-  {
-   "symbol": "LINDEINDIA",
-   "name": "Linde India Ltd.",
-   "final_score": 0.7939,
-   "q50_5m": 0.194,
+   "final_score": 0.7819,
+   "q50_5m": 0.0922,
    "red_flag": false
   }
  ],
  "backtest": {
   "horizon": "5m",
-  "period_start": "2021-07-16",
-  "period_end": "2026-07-10",
+  "period_start": "2021-07-26",
+  "period_end": "2026-07-17",
   "n_weeks": 247,
-  "avg_pick_return": 0.19448699484350537,
-  "avg_pick_excess": 0.1626311378392049,
-  "avg_universe_return": 0.09232853703461624,
-  "avg_benchmark_return": 0.03185585700430048,
-  "pick_hit_rate": 0.6526315789473683,
-  "pick_beat_benchmark_rate": 0.6040485829959513,
-  "weeks_top5_beat_benchmark": 0.7489878542510121,
-  "mean_ic": 0.06512375497942459,
-  "ic_t_stat": 2.308780947498507,
-  "q10_q90_coverage": 0.8566444826105625,
-  "chained_cagr_picks": 0.5022468134251781,
-  "chained_cagr_benchmark": 0.08778320410416529,
+  "avg_pick_return": 0.1874863491173034,
+  "avg_pick_excess": 0.15557416398650575,
+  "avg_universe_return": 0.09217247826450793,
+  "avg_benchmark_return": 0.03191218513079769,
+  "pick_hit_rate": 0.6582995951417004,
+  "pick_beat_benchmark_rate": 0.608906882591093,
+  "weeks_top5_beat_benchmark": 0.7935222672064778,
+  "mean_ic": 0.058285631323900175,
+  "ic_t_stat": 2.0792357729833997,
+  "q10_q90_coverage": 0.8522963502711044,
+  "chained_cagr_picks": 0.4122971509297928,
+  "chained_cagr_benchmark": 0.08845356804453264,
   "decile_excess": {
-   "0": 0.03180610619109203,
-   "1": 0.043947512503951666,
-   "2": 0.04323572511328852,
-   "3": 0.05232501645354224,
-   "4": 0.05056543496676621,
-   "5": 0.05608557235437998,
-   "6": 0.05723565428837524,
-   "7": 0.07114228583055698,
-   "8": 0.0777186551815225,
-   "9": 0.10662356688494984
+   "0": 0.034006448956968305,
+   "1": 0.04110598937978771,
+   "2": 0.0491330048362356,
+   "3": 0.051961698182261054,
+   "4": 0.05188438259220734,
+   "5": 0.05145911383939374,
+   "6": 0.06023287005627646,
+   "7": 0.0668814224422163,
+   "8": 0.07237941236230688,
+   "9": 0.10775660131801205
   },
   "verdict_stats": {
    "strong_hold": {
-    "avg_return": 0.11520368042883786,
-    "avg_excess": 0.09918140677397518,
-    "share_positive": 0.58118212568987,
-    "share": 0.12058823529411765
+    "avg_return": 0.11584410857514083,
+    "avg_excess": 0.09944583506058308,
+    "share_positive": 0.5806080961640445,
+    "share": 0.12123615010394119
    },
    "hold": {
-    "avg_return": 0.10082122612498906,
-    "avg_excess": 0.06740845563209451,
-    "share_positive": 0.5948780245934153,
-    "share": 0.4329755259768141
+    "avg_return": 0.09893453536398024,
+    "avg_excess": 0.06513653088648017,
+    "share_positive": 0.592851131244121,
+    "share": 0.4328882792910568
    },
    "review": {
-    "avg_return": 0.0707268554074803,
-    "avg_excess": 0.041112027629094355,
-    "share_positive": 0.5733027334383778,
-    "share": 0.31337483898668955
+    "avg_return": 0.07232277622759764,
+    "avg_excess": 0.04379323170950396,
+    "share_positive": 0.5736082192715978,
+    "share": 0.3139345491952594
    },
    "exit": {
-    "avg_return": 0.07195269515184809,
-    "avg_excess": 0.037970323000209895,
-    "share_positive": 0.5567925137141013,
-    "share": 0.1330613997423787
+    "avg_return": 0.07137661189747578,
+    "avg_excess": 0.0356150552113352,
+    "share_positive": 0.5603833346869163,
+    "share": 0.13194102140974262
    }
   },
   "trend_check": {
    "top5": {
     "downtrend": {
-     "n": 60,
-     "avg_excess": 0.16063983634120907,
-     "avg_return": 0.2256256031500077,
-     "share_positive": 0.75,
-     "p10_return": -0.10527427144881363
+     "n": 62,
+     "avg_excess": 0.08881925436000566,
+     "avg_return": 0.1469841246886038,
+     "share_positive": 0.6935483870967742,
+     "p10_return": -0.1398524228300333
     },
     "no_downtrend": {
-     "n": 1175,
-     "avg_excess": 0.1641284534580927,
-     "avg_return": 0.19429257038726988,
-     "share_positive": 0.6434042553191489,
-     "p10_return": -0.18771546401491784
+     "n": 1173,
+     "avg_excess": 0.15645951373533887,
+     "avg_return": 0.18698408890683252,
+     "share_positive": 0.6547314578005116,
+     "p10_return": -0.18103952534984466
     }
    },
    "high_score": {
     "downtrend": {
-     "n": 1672,
-     "avg_excess": 0.046654323053884734,
-     "avg_return": 0.08033742299848659,
-     "share_positive": 0.6094497607655502,
-     "p10_return": -0.1642618408140002
+     "n": 1773,
+     "avg_excess": 0.04286975644515103,
+     "avg_return": 0.07582334868412735,
+     "share_positive": 0.6006768189509306,
+     "p10_return": -0.1734415028347684
     },
     "no_downtrend": {
-     "n": 22629,
-     "avg_excess": 0.08993061065193657,
-     "avg_return": 0.11893901749377096,
-     "share_positive": 0.5992752662512705,
-     "p10_return": -0.1960377989637209
+     "n": 22463,
+     "avg_excess": 0.08734490894588516,
+     "avg_return": 0.1160015416342038,
+     "share_positive": 0.5947558206829008,
+     "p10_return": -0.1984824751969788
     }
    }
   },
   "weekly": [
    {
-    "date": "2021-07-16",
-    "pick_ret": -0.0874,
-    "bench_ret": 0.0434
-   },
-   {
     "date": "2021-07-26",
-    "pick_ret": 0.0159,
+    "pick_ret": -0.0107,
     "bench_ret": 0.0797
    },
    {
     "date": "2021-08-02",
-    "pick_ret": 0.1027,
+    "pick_ret": 0.1436,
     "bench_ret": 0.1096
    },
    {
@@ -1323,17 +1331,17 @@
    },
    {
     "date": "2021-08-24",
-    "pick_ret": 0.2995,
+    "pick_ret": 0.3649,
     "bench_ret": 0.0315
    },
    {
     "date": "2021-08-31",
-    "pick_ret": 0.2621,
+    "pick_ret": 0.2273,
     "bench_ret": 0.026
    },
    {
     "date": "2021-09-07",
-    "pick_ret": 0.25,
+    "pick_ret": 0.2557,
     "bench_ret": -0.0055
    },
    {
@@ -1343,7 +1351,7 @@
    },
    {
     "date": "2021-09-22",
-    "pick_ret": 0.2254,
+    "pick_ret": 0.0986,
     "bench_ret": -0.0259
    },
    {
@@ -1353,52 +1361,52 @@
    },
    {
     "date": "2021-10-06",
-    "pick_ret": -0.1596,
+    "pick_ret": -0.0558,
     "bench_ret": -0.0737
    },
    {
     "date": "2021-10-13",
-    "pick_ret": -0.1515,
+    "pick_ret": -0.0407,
     "bench_ret": -0.0653
    },
    {
     "date": "2021-10-21",
-    "pick_ret": -0.1769,
+    "pick_ret": -0.0275,
     "bench_ret": -0.0526
    },
    {
     "date": "2021-10-28",
-    "pick_ret": 0.0173,
+    "pick_ret": 0.03,
     "bench_ret": -0.022
    },
    {
     "date": "2021-11-04",
-    "pick_ret": 0.1187,
+    "pick_ret": 0.2569,
     "bench_ret": -0.0155
    },
    {
     "date": "2021-11-12",
-    "pick_ret": -0.0025,
+    "pick_ret": 0.1372,
     "bench_ret": -0.0513
    },
    {
     "date": "2021-11-22",
-    "pick_ret": -0.0847,
+    "pick_ret": -0.104,
     "bench_ret": -0.0266
    },
    {
     "date": "2021-11-29",
-    "pick_ret": -0.0011,
+    "pick_ret": 0.0619,
     "bench_ret": 0.0009
    },
    {
     "date": "2021-12-06",
-    "pick_ret": -0.0283,
+    "pick_ret": -0.0221,
     "bench_ret": -0.0397
    },
    {
     "date": "2021-12-13",
-    "pick_ret": -0.1864,
+    "pick_ret": -0.1727,
     "bench_ret": -0.0638
    },
    {
@@ -1408,22 +1416,22 @@
    },
    {
     "date": "2021-12-27",
-    "pick_ret": -0.1439,
+    "pick_ret": -0.1353,
     "bench_ret": -0.0294
    },
    {
     "date": "2022-01-03",
-    "pick_ret": -0.1981,
+    "pick_ret": -0.156,
     "bench_ret": -0.0686
    },
    {
     "date": "2022-01-10",
-    "pick_ret": -0.2437,
+    "pick_ret": -0.2123,
     "bench_ret": -0.1262
    },
    {
     "date": "2022-01-17",
-    "pick_ret": -0.2885,
+    "pick_ret": -0.1652,
     "bench_ret": -0.1458
    },
    {
@@ -1433,12 +1441,12 @@
    },
    {
     "date": "2022-02-01",
-    "pick_ret": -0.1965,
+    "pick_ret": -0.1626,
     "bench_ret": -0.1005
    },
    {
     "date": "2022-02-08",
-    "pick_ret": -0.1127,
+    "pick_ret": -0.2166,
     "bench_ret": -0.07
    },
    {
@@ -1453,7 +1461,7 @@
    },
    {
     "date": "2022-03-02",
-    "pick_ret": -0.0111,
+    "pick_ret": 0.0113,
     "bench_ret": 0.0445
    },
    {
@@ -1468,347 +1476,347 @@
    },
    {
     "date": "2022-03-24",
-    "pick_ret": -0.0009,
+    "pick_ret": -0.0637,
     "bench_ret": 0.0174
    },
    {
     "date": "2022-03-31",
-    "pick_ret": 0.0414,
+    "pick_ret": 0.0793,
     "bench_ret": 0.0043
    },
    {
     "date": "2022-04-07",
-    "pick_ret": -0.0008,
+    "pick_ret": -0.0368,
     "bench_ret": 0.011
    },
    {
     "date": "2022-04-18",
-    "pick_ret": -0.0024,
+    "pick_ret": 0.0497,
     "bench_ret": 0.0208
    },
    {
     "date": "2022-04-25",
-    "pick_ret": -0.0238,
+    "pick_ret": 0.0846,
     "bench_ret": 0.022
    },
    {
     "date": "2022-05-02",
-    "pick_ret": 0.0358,
+    "pick_ret": 0.0348,
     "bench_ret": 0.0015
    },
    {
     "date": "2022-05-10",
-    "pick_ret": 0.0056,
+    "pick_ret": 0.0612,
     "bench_ret": 0.0616
    },
    {
     "date": "2022-05-17",
-    "pick_ret": -0.0271,
+    "pick_ret": -0.015,
     "bench_ret": 0.0647
    },
    {
     "date": "2022-05-24",
-    "pick_ret": 0.2453,
+    "pick_ret": 0.2343,
     "bench_ret": 0.0996
    },
    {
     "date": "2022-05-31",
-    "pick_ret": 0.1183,
+    "pick_ret": 0.21,
     "bench_ret": 0.0941
    },
    {
     "date": "2022-06-07",
-    "pick_ret": 0.188,
+    "pick_ret": 0.1916,
     "bench_ret": 0.106
    },
    {
     "date": "2022-06-14",
-    "pick_ret": -0.0341,
+    "pick_ret": 0.0275,
     "bench_ret": 0.1702
    },
    {
     "date": "2022-06-21",
-    "pick_ret": 0.2607,
+    "pick_ret": 0.1834,
     "bench_ret": 0.1681
    },
    {
     "date": "2022-06-28",
-    "pick_ret": 0.3988,
+    "pick_ret": 0.3143,
     "bench_ret": 0.1835
    },
    {
     "date": "2022-07-05",
-    "pick_ret": 0.3744,
+    "pick_ret": 0.4463,
     "bench_ret": 0.1739
    },
    {
     "date": "2022-07-12",
-    "pick_ret": 0.1339,
+    "pick_ret": 0.1106,
     "bench_ret": 0.162
    },
    {
     "date": "2022-07-19",
-    "pick_ret": 0.0602,
+    "pick_ret": 0.1177,
     "bench_ret": 0.1137
    },
    {
     "date": "2022-07-26",
-    "pick_ret": 0.0846,
+    "pick_ret": 0.1832,
     "bench_ret": 0.0994
    },
    {
     "date": "2022-08-02",
-    "pick_ret": 0.0618,
+    "pick_ret": 0.0488,
     "bench_ret": 0.0402
    },
    {
     "date": "2022-08-10",
-    "pick_ret": 0.0902,
+    "pick_ret": 0.0418,
     "bench_ret": 0.0206
    },
    {
     "date": "2022-08-18",
-    "pick_ret": 0.1021,
+    "pick_ret": 0.1475,
     "bench_ret": 0.0116
    },
    {
     "date": "2022-08-25",
-    "pick_ret": 0.1486,
+    "pick_ret": 0.0926,
     "bench_ret": 0.0211
    },
    {
     "date": "2022-09-02",
-    "pick_ret": 0.2048,
+    "pick_ret": 0.2976,
     "bench_ret": 0.004
    },
    {
     "date": "2022-09-09",
-    "pick_ret": -0.1611,
+    "pick_ret": 0.1236,
     "bench_ret": 0.0034
    },
    {
     "date": "2022-09-16",
-    "pick_ret": 0.1091,
+    "pick_ret": 0.3245,
     "bench_ret": 0.0288
    },
    {
     "date": "2022-09-23",
-    "pick_ret": -0.0192,
+    "pick_ret": 0.1104,
     "bench_ret": 0.0106
    },
    {
     "date": "2022-09-30",
-    "pick_ret": 0.1798,
+    "pick_ret": 0.2155,
     "bench_ret": 0.0133
    },
    {
     "date": "2022-10-10",
-    "pick_ret": 0.0215,
+    "pick_ret": -0.0818,
     "bench_ret": 0.01
    },
    {
     "date": "2022-10-17",
-    "pick_ret": 0.1535,
+    "pick_ret": -0.0619,
     "bench_ret": -0.0122
    },
    {
     "date": "2022-10-24",
-    "pick_ret": 0.0946,
+    "pick_ret": 0.1002,
     "bench_ret": -0.0443
    },
    {
     "date": "2022-11-01",
-    "pick_ret": 0.2216,
+    "pick_ret": 0.1635,
     "bench_ret": -0.0412
    },
    {
     "date": "2022-11-09",
-    "pick_ret": 0.234,
+    "pick_ret": 0.1944,
     "bench_ret": -0.019
    },
    {
     "date": "2022-11-16",
-    "pick_ret": 0.0388,
+    "pick_ret": 0.1172,
     "bench_ret": -0.0427
    },
    {
     "date": "2022-11-23",
-    "pick_ret": 0.036,
+    "pick_ret": 0.1351,
     "bench_ret": -0.0193
    },
    {
     "date": "2022-11-30",
-    "pick_ret": 0.2374,
+    "pick_ret": 0.2471,
     "bench_ret": -0.0367
    },
    {
     "date": "2022-12-07",
-    "pick_ret": 0.1975,
+    "pick_ret": 0.2077,
     "bench_ret": -0.0132
    },
    {
     "date": "2022-12-14",
-    "pick_ret": 0.1288,
+    "pick_ret": 0.1319,
     "bench_ret": -0.0245
    },
    {
     "date": "2022-12-21",
-    "pick_ret": -0.0549,
+    "pick_ret": 0.1508,
     "bench_ret": 0.0165
    },
    {
     "date": "2022-12-28",
-    "pick_ret": 0.1544,
+    "pick_ret": 0.2057,
     "bench_ret": 0.0227
    },
    {
     "date": "2023-01-04",
-    "pick_ret": 0.1514,
+    "pick_ret": 0.1432,
     "bench_ret": 0.0288
    },
    {
     "date": "2023-01-11",
-    "pick_ret": 0.0781,
+    "pick_ret": 0.4446,
     "bench_ret": 0.052
    },
    {
     "date": "2023-01-18",
-    "pick_ret": 0.299,
+    "pick_ret": 0.3292,
     "bench_ret": 0.0275
    },
    {
     "date": "2023-01-25",
-    "pick_ret": 0.3491,
+    "pick_ret": 0.1494,
     "bench_ret": 0.08
    },
    {
     "date": "2023-02-02",
-    "pick_ret": 0.2121,
+    "pick_ret": 0.5175,
     "bench_ret": 0.0991
    },
    {
     "date": "2023-02-09",
-    "pick_ret": 0.1567,
+    "pick_ret": 0.4479,
     "bench_ret": 0.1016
    },
    {
     "date": "2023-02-16",
-    "pick_ret": 0.4318,
+    "pick_ret": 0.1665,
     "bench_ret": 0.0907
    },
    {
     "date": "2023-02-23",
-    "pick_ret": 0.203,
+    "pick_ret": 0.3133,
     "bench_ret": 0.1281
    },
    {
     "date": "2023-03-02",
-    "pick_ret": 0.3941,
+    "pick_ret": 0.1603,
     "bench_ret": 0.1314
    },
    {
     "date": "2023-03-10",
-    "pick_ret": 0.2183,
+    "pick_ret": 0.2729,
     "bench_ret": 0.1161
    },
    {
     "date": "2023-03-17",
-    "pick_ret": 0.4744,
+    "pick_ret": 0.1363,
     "bench_ret": 0.1343
    },
    {
     "date": "2023-03-24",
-    "pick_ret": 0.6312,
+    "pick_ret": 0.5326,
     "bench_ret": 0.1415
    },
    {
     "date": "2023-04-03",
-    "pick_ret": 0.3222,
+    "pick_ret": 0.3178,
     "bench_ret": 0.1251
    },
    {
     "date": "2023-04-12",
-    "pick_ret": 0.7443,
+    "pick_ret": 0.4697,
     "bench_ret": 0.1224
    },
    {
     "date": "2023-04-20",
-    "pick_ret": 0.4979,
+    "pick_ret": 0.4967,
     "bench_ret": 0.1292
    },
    {
     "date": "2023-04-27",
-    "pick_ret": 0.6293,
+    "pick_ret": 0.2881,
     "bench_ret": 0.1006
    },
    {
     "date": "2023-05-05",
-    "pick_ret": 0.5301,
+    "pick_ret": 0.5365,
     "bench_ret": 0.0817
    },
    {
     "date": "2023-05-12",
-    "pick_ret": 0.3558,
+    "pick_ret": 0.3106,
     "bench_ret": 0.0808
    },
    {
     "date": "2023-05-19",
-    "pick_ret": 0.0643,
+    "pick_ret": 0.1156,
     "bench_ret": 0.0781
    },
    {
     "date": "2023-05-26",
-    "pick_ret": 0.0318,
+    "pick_ret": 0.1306,
     "bench_ret": 0.0296
    },
    {
     "date": "2023-06-02",
-    "pick_ret": 0.132,
+    "pick_ret": 0.0967,
     "bench_ret": 0.0376
    },
    {
     "date": "2023-06-09",
-    "pick_ret": 0.2596,
+    "pick_ret": 0.0723,
     "bench_ret": 0.0464
    },
    {
     "date": "2023-06-16",
-    "pick_ret": 0.8053,
+    "pick_ret": 0.831,
     "bench_ret": 0.0461
    },
    {
     "date": "2023-06-23",
-    "pick_ret": 0.6409,
+    "pick_ret": 0.8006,
     "bench_ret": 0.0656
    },
    {
     "date": "2023-07-03",
-    "pick_ret": 0.6152,
+    "pick_ret": 0.66,
     "bench_ret": 0.0793
    },
    {
     "date": "2023-07-10",
-    "pick_ret": 0.6261,
+    "pick_ret": 0.6958,
     "bench_ret": 0.0801
    },
    {
     "date": "2023-07-17",
-    "pick_ret": 0.6887,
+    "pick_ret": 0.7393,
     "bench_ret": 0.0884
    },
    {
     "date": "2023-07-24",
-    "pick_ret": 0.3934,
+    "pick_ret": 0.626,
     "bench_ret": 0.1008
    },
    {
     "date": "2023-07-31",
-    "pick_ret": 0.3163,
+    "pick_ret": 0.6792,
     "bench_ret": 0.0893
    },
    {
     "date": "2023-08-07",
-    "pick_ret": 0.3725,
+    "pick_ret": 0.3629,
     "bench_ret": 0.1031
    },
    {
@@ -1818,12 +1826,12 @@
    },
    {
     "date": "2023-08-22",
-    "pick_ret": 0.6937,
+    "pick_ret": 0.6565,
     "bench_ret": 0.1009
    },
    {
     "date": "2023-08-29",
-    "pick_ret": 0.6349,
+    "pick_ret": 0.3208,
     "bench_ret": 0.1298
    },
    {
@@ -1833,22 +1841,22 @@
    },
    {
     "date": "2023-09-12",
-    "pick_ret": 0.2407,
+    "pick_ret": 0.3109,
     "bench_ret": 0.1024
    },
    {
     "date": "2023-09-20",
-    "pick_ret": 0.2995,
+    "pick_ret": 0.3403,
     "bench_ret": 0.1161
    },
    {
     "date": "2023-09-27",
-    "pick_ret": 0.358,
+    "pick_ret": 0.491,
     "bench_ret": 0.133
    },
    {
     "date": "2023-10-05",
-    "pick_ret": 0.3838,
+    "pick_ret": 0.4788,
     "bench_ret": 0.1426
    },
    {
@@ -1858,37 +1866,37 @@
    },
    {
     "date": "2023-10-19",
-    "pick_ret": 0.3378,
+    "pick_ret": 0.2669,
     "bench_ret": 0.1213
    },
    {
     "date": "2023-10-27",
-    "pick_ret": 0.5952,
+    "pick_ret": 0.4375,
     "bench_ret": 0.1778
    },
    {
     "date": "2023-11-03",
-    "pick_ret": 0.4155,
+    "pick_ret": 0.4353,
     "bench_ret": 0.1832
    },
    {
     "date": "2023-11-10",
-    "pick_ret": 0.3912,
+    "pick_ret": 0.4818,
     "bench_ret": 0.1401
    },
    {
     "date": "2023-11-20",
-    "pick_ret": 0.3193,
+    "pick_ret": 0.3189,
     "bench_ret": 0.1384
    },
    {
     "date": "2023-11-28",
-    "pick_ret": 0.364,
+    "pick_ret": 0.2931,
     "bench_ret": 0.1284
    },
    {
     "date": "2023-12-05",
-    "pick_ret": 0.2295,
+    "pick_ret": 0.3335,
     "bench_ret": 0.0599
    },
    {
@@ -1898,12 +1906,12 @@
    },
    {
     "date": "2023-12-19",
-    "pick_ret": 0.2611,
+    "pick_ret": 0.3782,
     "bench_ret": 0.0669
    },
    {
     "date": "2023-12-27",
-    "pick_ret": 0.2857,
+    "pick_ret": 0.3851,
     "bench_ret": 0.0106
    },
    {
@@ -1913,22 +1921,22 @@
    },
    {
     "date": "2024-01-10",
-    "pick_ret": 0.663,
+    "pick_ret": 0.484,
     "bench_ret": 0.0878
    },
    {
     "date": "2024-01-17",
-    "pick_ret": 0.5884,
+    "pick_ret": 0.4353,
     "bench_ret": 0.1065
    },
    {
     "date": "2024-01-25",
-    "pick_ret": 0.3787,
+    "pick_ret": 0.5002,
     "bench_ret": 0.1374
    },
    {
     "date": "2024-02-02",
-    "pick_ret": 0.5744,
+    "pick_ret": 0.4583,
     "bench_ret": 0.1131
    },
    {
@@ -1943,77 +1951,77 @@
    },
    {
     "date": "2024-02-23",
-    "pick_ret": 0.5427,
+    "pick_ret": 0.5848,
     "bench_ret": 0.126
    },
    {
     "date": "2024-03-01",
-    "pick_ret": 0.4925,
+    "pick_ret": 0.5054,
     "bench_ret": 0.0796
    },
    {
     "date": "2024-03-11",
-    "pick_ret": 0.3309,
+    "pick_ret": 0.3497,
     "bench_ret": 0.0989
    },
    {
     "date": "2024-03-18",
-    "pick_ret": 0.3321,
+    "pick_ret": 0.4112,
     "bench_ret": 0.1255
    },
    {
     "date": "2024-03-26",
-    "pick_ret": 0.5019,
+    "pick_ret": 0.3457,
     "bench_ret": 0.1468
    },
    {
     "date": "2024-04-03",
-    "pick_ret": 0.4988,
+    "pick_ret": 0.1318,
     "bench_ret": 0.1078
    },
    {
     "date": "2024-04-10",
-    "pick_ret": 0.2564,
+    "pick_ret": 0.1675,
     "bench_ret": 0.1144
    },
    {
     "date": "2024-04-19",
-    "pick_ret": 0.5852,
+    "pick_ret": 0.3786,
     "bench_ret": 0.1645
    },
    {
     "date": "2024-04-26",
-    "pick_ret": 0.4076,
+    "pick_ret": 0.1817,
     "bench_ret": 0.1677
    },
    {
     "date": "2024-05-06",
-    "pick_ret": 0.3438,
+    "pick_ret": 0.1463,
     "bench_ret": 0.1048
    },
    {
     "date": "2024-05-13",
-    "pick_ret": 0.3198,
+    "pick_ret": 0.1744,
     "bench_ret": 0.1368
    },
    {
     "date": "2024-05-21",
-    "pick_ret": 0.1617,
+    "pick_ret": 0.3141,
     "bench_ret": 0.1
    },
    {
     "date": "2024-05-28",
-    "pick_ret": 0.4201,
+    "pick_ret": 0.0812,
     "bench_ret": 0.0634
    },
    {
     "date": "2024-06-04",
-    "pick_ret": 0.4583,
+    "pick_ret": 0.669,
     "bench_ret": 0.0965
    },
    {
     "date": "2024-06-11",
-    "pick_ret": 0.3991,
+    "pick_ret": 0.3345,
     "bench_ret": 0.0377
    },
    {
@@ -2023,27 +2031,27 @@
    },
    {
     "date": "2024-06-26",
-    "pick_ret": 0.1783,
+    "pick_ret": 0.074,
     "bench_ret": 0.017
    },
    {
     "date": "2024-07-03",
-    "pick_ret": -0.0434,
+    "pick_ret": 0.2364,
     "bench_ret": 0.0075
    },
    {
     "date": "2024-07-10",
-    "pick_ret": 0.247,
+    "pick_ret": 0.2653,
     "bench_ret": 0.013
    },
    {
     "date": "2024-07-18",
-    "pick_ret": 0.2354,
+    "pick_ret": 0.2487,
     "bench_ret": -0.0243
    },
    {
     "date": "2024-07-25",
-    "pick_ret": 0.2548,
+    "pick_ret": 0.2779,
     "bench_ret": -0.0269
    },
    {
@@ -2053,87 +2061,87 @@
    },
    {
     "date": "2024-08-08",
-    "pick_ret": 0.3125,
+    "pick_ret": 0.3755,
     "bench_ret": -0.0245
    },
    {
     "date": "2024-08-16",
-    "pick_ret": 0.0758,
+    "pick_ret": 0.1856,
     "bench_ret": -0.0501
    },
    {
     "date": "2024-08-23",
-    "pick_ret": -0.0353,
+    "pick_ret": 0.0697,
     "bench_ret": -0.0652
    },
    {
     "date": "2024-08-30",
-    "pick_ret": -0.0922,
+    "pick_ret": -0.0657,
     "bench_ret": -0.0787
    },
    {
     "date": "2024-09-06",
-    "pick_ret": -0.1195,
+    "pick_ret": -0.0672,
     "bench_ret": -0.0465
    },
    {
     "date": "2024-09-13",
-    "pick_ret": -0.2338,
+    "pick_ret": -0.1969,
     "bench_ret": -0.0912
    },
    {
     "date": "2024-09-20",
-    "pick_ret": -0.165,
+    "pick_ret": -0.0103,
     "bench_ret": -0.1108
    },
    {
     "date": "2024-09-27",
-    "pick_ret": -0.2773,
+    "pick_ret": -0.261,
     "bench_ret": -0.1388
    },
    {
     "date": "2024-10-07",
-    "pick_ret": -0.0796,
+    "pick_ret": -0.0776,
     "bench_ret": -0.0908
    },
    {
     "date": "2024-10-14",
-    "pick_ret": -0.2424,
+    "pick_ret": -0.1075,
     "bench_ret": -0.1087
    },
    {
     "date": "2024-10-21",
-    "pick_ret": -0.2118,
+    "pick_ret": -0.1178,
     "bench_ret": -0.0577
    },
    {
     "date": "2024-10-28",
-    "pick_ret": -0.1166,
+    "pick_ret": -0.1557,
     "bench_ret": -0.0337
    },
    {
     "date": "2024-11-04",
-    "pick_ret": -0.1879,
+    "pick_ret": -0.1921,
     "bench_ret": -0.0764
    },
    {
     "date": "2024-11-11",
-    "pick_ret": -0.0369,
+    "pick_ret": 0.0061,
     "bench_ret": -0.0292
    },
    {
     "date": "2024-11-19",
-    "pick_ret": 0.0857,
+    "pick_ret": -0.0992,
     "bench_ret": 0.031
    },
    {
     "date": "2024-11-27",
-    "pick_ret": -0.0257,
+    "pick_ret": -0.0499,
     "bench_ret": 0.003
    },
    {
     "date": "2024-12-04",
-    "pick_ret": -0.0142,
+    "pick_ret": -0.1017,
     "bench_ret": -0.0188
    },
    {
@@ -2143,137 +2151,137 @@
    },
    {
     "date": "2024-12-18",
-    "pick_ret": -0.0162,
+    "pick_ret": -0.0633,
     "bench_ret": 0.027
    },
    {
     "date": "2024-12-26",
-    "pick_ret": -0.0937,
+    "pick_ret": -0.0145,
     "bench_ret": 0.0421
    },
    {
     "date": "2025-01-02",
-    "pick_ret": -0.0348,
+    "pick_ret": -0.0579,
     "bench_ret": 0.0337
    },
    {
     "date": "2025-01-09",
-    "pick_ret": -0.0438,
+    "pick_ret": -0.062,
     "bench_ret": 0.0507
    },
    {
     "date": "2025-01-16",
-    "pick_ret": 0.0243,
+    "pick_ret": 0.0127,
     "bench_ret": 0.0772
    },
    {
     "date": "2025-01-23",
-    "pick_ret": 0.1178,
+    "pick_ret": -0.0323,
     "bench_ret": 0.1048
    },
    {
     "date": "2025-01-30",
-    "pick_ret": 0.1142,
+    "pick_ret": 0.0735,
     "bench_ret": 0.0951
    },
    {
     "date": "2025-02-05",
-    "pick_ret": 0.0036,
+    "pick_ret": 0.1144,
     "bench_ret": 0.0613
    },
    {
     "date": "2025-02-12",
-    "pick_ret": 0.1292,
+    "pick_ret": 0.0649,
     "bench_ret": 0.0835
    },
    {
     "date": "2025-02-19",
-    "pick_ret": 0.2074,
+    "pick_ret": 0.314,
     "bench_ret": 0.083
    },
    {
     "date": "2025-02-27",
-    "pick_ret": 0.2235,
+    "pick_ret": 0.302,
     "bench_ret": 0.0896
    },
    {
     "date": "2025-03-06",
-    "pick_ret": 0.1523,
+    "pick_ret": 0.1306,
     "bench_ret": 0.0807
    },
    {
     "date": "2025-03-13",
-    "pick_ret": 0.2103,
+    "pick_ret": 0.0653,
     "bench_ret": 0.1107
    },
    {
     "date": "2025-03-21",
-    "pick_ret": 0.0336,
+    "pick_ret": 0.0946,
     "bench_ret": 0.0693
    },
    {
     "date": "2025-03-28",
-    "pick_ret": 0.0248,
+    "pick_ret": 0.0996,
     "bench_ret": 0.0451
    },
    {
     "date": "2025-04-07",
-    "pick_ret": 0.4665,
+    "pick_ret": 0.2421,
     "bench_ret": 0.1221
    },
    {
     "date": "2025-04-16",
-    "pick_ret": 0.3673,
+    "pick_ret": 0.3605,
     "bench_ret": 0.0769
    },
    {
     "date": "2025-04-24",
-    "pick_ret": 0.3217,
+    "pick_ret": 0.2624,
     "bench_ret": 0.0381
    },
    {
     "date": "2025-05-02",
-    "pick_ret": 0.3,
+    "pick_ret": 0.3919,
     "bench_ret": 0.0109
    },
    {
     "date": "2025-05-09",
-    "pick_ret": 0.2506,
+    "pick_ret": 0.4389,
     "bench_ret": 0.0432
    },
    {
     "date": "2025-05-16",
-    "pick_ret": 0.0361,
+    "pick_ret": 0.0753,
     "bench_ret": 0.0121
    },
    {
     "date": "2025-05-23",
-    "pick_ret": 0.0445,
+    "pick_ret": 0.0448,
     "bench_ret": 0.0418
    },
    {
     "date": "2025-05-30",
-    "pick_ret": 0.2722,
+    "pick_ret": 0.0781,
     "bench_ret": 0.0455
    },
    {
     "date": "2025-06-06",
-    "pick_ret": 0.0027,
+    "pick_ret": 0.269,
     "bench_ret": 0.0196
    },
    {
     "date": "2025-06-13",
-    "pick_ret": 0.5152,
+    "pick_ret": 0.0273,
     "bench_ret": 0.0482
    },
    {
     "date": "2025-06-20",
-    "pick_ret": 0.5023,
+    "pick_ret": 0.5245,
     "bench_ret": 0.0381
    },
    {
     "date": "2025-06-27",
-    "pick_ret": 0.4792,
+    "pick_ret": 0.6071,
     "bench_ret": 0.022
    },
    {
@@ -2283,47 +2291,47 @@
    },
    {
     "date": "2025-07-11",
-    "pick_ret": 0.5703,
+    "pick_ret": 0.4986,
     "bench_ret": 0.0357
    },
    {
     "date": "2025-07-18",
-    "pick_ret": 0.5452,
+    "pick_ret": 0.145,
     "bench_ret": 0.04
    },
    {
     "date": "2025-07-25",
-    "pick_ret": 0.174,
+    "pick_ret": 0.1479,
     "bench_ret": 0.0445
    },
    {
     "date": "2025-08-01",
-    "pick_ret": 0.1503,
+    "pick_ret": 0.1155,
     "bench_ret": 0.0686
    },
    {
     "date": "2025-08-08",
-    "pick_ret": 0.4317,
+    "pick_ret": 0.2731,
     "bench_ret": 0.0586
    },
    {
     "date": "2025-08-18",
-    "pick_ret": 0.3603,
+    "pick_ret": 0.265,
     "bench_ret": 0.0285
    },
    {
     "date": "2025-08-25",
-    "pick_ret": 0.0987,
+    "pick_ret": 0.1347,
     "bench_ret": 0.0083
    },
    {
     "date": "2025-09-02",
-    "pick_ret": 0.1894,
+    "pick_ret": -0.139,
     "bench_ret": 0.0467
    },
    {
     "date": "2025-09-09",
-    "pick_ret": 0.1325,
+    "pick_ret": -0.1404,
     "bench_ret": 0.0429
    },
    {
@@ -2333,132 +2341,132 @@
    },
    {
     "date": "2025-09-23",
-    "pick_ret": 0.171,
+    "pick_ret": -0.0291,
     "bench_ret": 0.0101
    },
    {
     "date": "2025-09-30",
-    "pick_ret": -0.0376,
+    "pick_ret": -0.0292,
     "bench_ret": -0.0053
    },
    {
     "date": "2025-10-08",
-    "pick_ret": 0.3996,
+    "pick_ret": 0.1411,
     "bench_ret": -0.0471
    },
    {
     "date": "2025-10-15",
-    "pick_ret": 0.2524,
+    "pick_ret": 0.2539,
     "bench_ret": -0.061
    },
    {
     "date": "2025-10-23",
-    "pick_ret": 0.2465,
+    "pick_ret": 0.0464,
     "bench_ret": -0.0998
    },
    {
     "date": "2025-10-30",
-    "pick_ret": 0.0482,
+    "pick_ret": 0.01,
     "bench_ret": -0.1124
    },
    {
     "date": "2025-11-07",
-    "pick_ret": 0.1721,
+    "pick_ret": 0.1456,
     "bench_ret": -0.0647
    },
    {
     "date": "2025-11-14",
-    "pick_ret": 0.0804,
+    "pick_ret": -0.0083,
     "bench_ret": -0.0515
    },
    {
     "date": "2025-11-21",
-    "pick_ret": 0.2368,
+    "pick_ret": 0.1252,
     "bench_ret": -0.0795
    },
    {
     "date": "2025-11-28",
-    "pick_ret": 0.34,
+    "pick_ret": 0.3624,
     "bench_ret": -0.0714
    },
    {
     "date": "2025-12-05",
-    "pick_ret": 0.2513,
+    "pick_ret": 0.3573,
     "bench_ret": -0.1059
    },
    {
     "date": "2025-12-12",
-    "pick_ret": 0.2941,
+    "pick_ret": 0.2657,
     "bench_ret": -0.0917
    },
    {
     "date": "2025-12-19",
-    "pick_ret": 0.2809,
+    "pick_ret": 0.2243,
     "bench_ret": -0.0793
    },
    {
     "date": "2025-12-29",
-    "pick_ret": 0.1808,
+    "pick_ret": 0.1009,
     "bench_ret": -0.0974
    },
    {
     "date": "2026-01-05",
-    "pick_ret": 0.3546,
+    "pick_ret": 0.3072,
     "bench_ret": -0.1177
    },
    {
     "date": "2026-01-12",
-    "pick_ret": 0.4165,
+    "pick_ret": 0.3805,
     "bench_ret": -0.0629
    },
    {
     "date": "2026-01-19",
-    "pick_ret": 0.3777,
+    "pick_ret": 0.4285,
     "bench_ret": -0.0598
    },
    {
     "date": "2026-01-27",
-    "pick_ret": 0.5686,
+    "pick_ret": 0.3252,
     "bench_ret": -0.0359
    },
    {
     "date": "2026-02-03",
-    "pick_ret": -0.0368,
+    "pick_ret": -0.0303,
     "bench_ret": -0.0591
    },
    {
     "date": "2026-02-10",
-    "pick_ret": 0.0874,
+    "pick_ret": 0.2455,
     "bench_ret": -0.0617
    },
    {
     "date": "2026-02-17",
-    "pick_ret": 0.2802,
+    "pick_ret": -0.0094,
     "bench_ret": -0.0761
    },
    {
     "date": "2026-02-24",
-    "pick_ret": 0.0989,
+    "pick_ret": 0.1065,
     "bench_ret": -0.0409
    },
    {
     "date": "2026-03-04",
-    "pick_ret": 0.1641,
+    "pick_ret": 0.0168,
     "bench_ret": 0.0037
    },
    {
     "date": "2026-03-11",
-    "pick_ret": 0.4026,
+    "pick_ret": 0.2132,
     "bench_ret": 0.0209
    },
    {
     "date": "2026-03-18",
-    "pick_ret": 0.2522,
+    "pick_ret": 0.335,
     "bench_ret": 0.0199
    },
    {
     "date": "2026-03-25",
-    "pick_ret": 0.4841,
+    "pick_ret": 0.2759,
     "bench_ret": 0.0373
    },
    {
@@ -2468,68 +2476,73 @@
    },
    {
     "date": "2026-04-13",
-    "pick_ret": 0.095,
+    "pick_ret": 0.1224,
     "bench_ret": -0.0186
    },
    {
     "date": "2026-04-21",
-    "pick_ret": 0.18,
+    "pick_ret": 0.0482,
     "bench_ret": -0.0473
    },
    {
     "date": "2026-04-28",
-    "pick_ret": 0.0797,
+    "pick_ret": 0.1381,
     "bench_ret": -0.0507
    },
    {
     "date": "2026-05-06",
-    "pick_ret": 0.0097,
+    "pick_ret": 0.0509,
     "bench_ret": -0.0639
    },
    {
     "date": "2026-05-13",
-    "pick_ret": 0.1237,
+    "pick_ret": 0.0765,
     "bench_ret": -0.0295
    },
    {
     "date": "2026-05-20",
-    "pick_ret": -0.0415,
+    "pick_ret": -0.0129,
     "bench_ret": -0.0358
    },
    {
     "date": "2026-05-27",
-    "pick_ret": 0.0032,
+    "pick_ret": -0.0676,
     "bench_ret": -0.0505
    },
    {
     "date": "2026-06-04",
-    "pick_ret": 0.0693,
+    "pick_ret": 0.1876,
     "bench_ret": 0.0232
    },
    {
     "date": "2026-06-11",
-    "pick_ret": 0.1196,
+    "pick_ret": 0.0972,
     "bench_ret": 0.0923
    },
    {
     "date": "2026-06-18",
-    "pick_ret": -0.0667,
+    "pick_ret": 0.0186,
     "bench_ret": 0.0557
    },
    {
     "date": "2026-06-25",
-    "pick_ret": 0.007,
+    "pick_ret": 0.2176,
     "bench_ret": 0.0645
    },
    {
     "date": "2026-07-03",
-    "pick_ret": 0.0233,
+    "pick_ret": 0.0561,
     "bench_ret": 0.0588
    },
    {
     "date": "2026-07-10",
-    "pick_ret": -0.1402,
+    "pick_ret": -0.1174,
     "bench_ret": 0.0708
+   },
+   {
+    "date": "2026-07-17",
+    "pick_ret": -0.1156,
+    "bench_ret": 0.0573
    }
   ]
  },
@@ -2538,10 +2551,10 @@
    "week": "2026-10-16",
    "symbol": "BAJAJHLDNG",
    "entry": 11198.0,
-   "latest": 12175.0,
-   "return": 0.0872,
-   "nifty_return": 0.1199,
-   "days_held": 37,
+   "latest": 11838.0,
+   "return": 0.0572,
+   "nifty_return": 0.1116,
+   "days_held": 42,
    "complete": false,
    "predicted_q50": 0.1703
   },
@@ -2549,10 +2562,10 @@
    "week": "2026-10-16",
    "symbol": "OBEROIRLTY",
    "entry": 1700.9,
-   "latest": 1888.0,
-   "return": 0.11,
-   "nifty_return": 0.1199,
-   "days_held": 37,
+   "latest": 1840.3,
+   "return": 0.082,
+   "nifty_return": 0.1116,
+   "days_held": 42,
    "complete": false,
    "predicted_q50": 0.1733
   },
@@ -2560,10 +2573,10 @@
    "week": "2026-10-16",
    "symbol": "IRCTC",
    "entry": 466.65,
-   "latest": 441.4,
-   "return": -0.0541,
-   "nifty_return": 0.1199,
-   "days_held": 37,
+   "latest": 437.85,
+   "return": -0.0617,
+   "nifty_return": 0.1116,
+   "days_held": 42,
    "complete": false,
    "predicted_q50": 0.165
   },
@@ -2571,10 +2584,10 @@
    "week": "2026-10-16",
    "symbol": "TATACOMM",
    "entry": 1742.8,
-   "latest": 1734.4,
-   "return": -0.0048,
-   "nifty_return": 0.1199,
-   "days_held": 37,
+   "latest": 1790.8,
+   "return": 0.0275,
+   "nifty_return": 0.1116,
+   "days_held": 42,
    "complete": false,
    "predicted_q50": 0.1805
   },
@@ -2582,10 +2595,10 @@
    "week": "2026-10-16",
    "symbol": "CHOLAFIN",
    "entry": 1574.4,
-   "latest": 1782.7,
-   "return": 0.1323,
-   "nifty_return": 0.1199,
-   "days_held": 37,
+   "latest": 1760.6,
+   "return": 0.1183,
+   "nifty_return": 0.1116,
+   "days_held": 42,
    "complete": false,
    "predicted_q50": 0.1557
   },
@@ -2593,10 +2606,10 @@
    "week": "2026-10-23",
    "symbol": "YESBANK",
    "entry": 15.8,
-   "latest": 18.06,
-   "return": 0.143,
-   "nifty_return": 0.147,
-   "days_held": 33,
+   "latest": 18.58,
+   "return": 0.1759,
+   "nifty_return": 0.1384,
+   "days_held": 38,
    "complete": false,
    "predicted_q50": 0.2678
   },
@@ -2604,10 +2617,10 @@
    "week": "2026-10-23",
    "symbol": "CHOLAFIN",
    "entry": 1463.8,
-   "latest": 1782.7,
-   "return": 0.2179,
-   "nifty_return": 0.147,
-   "days_held": 33,
+   "latest": 1760.6,
+   "return": 0.2028,
+   "nifty_return": 0.1384,
+   "days_held": 38,
    "complete": false,
    "predicted_q50": 0.2219
   },
@@ -2615,10 +2628,10 @@
    "week": "2026-10-23",
    "symbol": "ADANIENSOL",
    "entry": 1220.0,
-   "latest": 1324.0,
-   "return": 0.0852,
-   "nifty_return": 0.147,
-   "days_held": 33,
+   "latest": 1315.0,
+   "return": 0.0779,
+   "nifty_return": 0.1384,
+   "days_held": 38,
    "complete": false,
    "predicted_q50": 0.2257
   },
@@ -2626,10 +2639,10 @@
    "week": "2026-10-23",
    "symbol": "SUZLON",
    "entry": 37.4,
-   "latest": 34.0,
-   "return": -0.0909,
-   "nifty_return": 0.147,
-   "days_held": 33,
+   "latest": 33.46,
+   "return": -0.1053,
+   "nifty_return": 0.1384,
+   "days_held": 38,
    "complete": false,
    "predicted_q50": 0.1994
   },
@@ -2637,10 +2650,10 @@
    "week": "2026-10-23",
    "symbol": "LODHA",
    "entry": 963.0,
-   "latest": 1205.7,
-   "return": 0.252,
-   "nifty_return": 0.147,
-   "days_held": 33,
+   "latest": 1230.0,
+   "return": 0.2773,
+   "nifty_return": 0.1384,
+   "days_held": 38,
    "complete": false,
    "predicted_q50": 0.2215
   },
@@ -2648,10 +2661,10 @@
    "week": "2026-10-30",
    "symbol": "YESBANK",
    "entry": 15.15,
-   "latest": 18.06,
-   "return": 0.1921,
-   "nifty_return": 0.1244,
-   "days_held": 28,
+   "latest": 18.58,
+   "return": 0.2264,
+   "nifty_return": 0.1161,
+   "days_held": 33,
    "complete": false,
    "predicted_q50": 0.1778
   },
@@ -2659,10 +2672,10 @@
    "week": "2026-10-30",
    "symbol": "IRCTC",
    "entry": 436.2,
-   "latest": 441.4,
-   "return": 0.0119,
-   "nifty_return": 0.1244,
-   "days_held": 28,
+   "latest": 437.85,
+   "return": 0.0038,
+   "nifty_return": 0.1161,
+   "days_held": 33,
    "complete": false,
    "predicted_q50": 0.1726
   },
@@ -2670,10 +2683,10 @@
    "week": "2026-10-30",
    "symbol": "CHOLAFIN",
    "entry": 1586.0,
-   "latest": 1782.7,
-   "return": 0.124,
-   "nifty_return": 0.1244,
-   "days_held": 28,
+   "latest": 1760.6,
+   "return": 0.1101,
+   "nifty_return": 0.1161,
+   "days_held": 33,
    "complete": false,
    "predicted_q50": 0.1596
   },
@@ -2681,10 +2694,10 @@
    "week": "2026-10-30",
    "symbol": "MAZDOCK",
    "entry": 1700.39,
-   "latest": 1918.0,
-   "return": 0.128,
-   "nifty_return": 0.1244,
-   "days_held": 28,
+   "latest": 1850.0,
+   "return": 0.088,
+   "nifty_return": 0.1161,
+   "days_held": 33,
    "complete": false,
    "predicted_q50": 0.1845
   },
@@ -2692,10 +2705,10 @@
    "week": "2026-10-30",
    "symbol": "BDL",
    "entry": 974.0,
-   "latest": 1142.8,
-   "return": 0.1733,
-   "nifty_return": 0.1244,
-   "days_held": 28,
+   "latest": 1114.4,
+   "return": 0.1441,
+   "nifty_return": 0.1161,
+   "days_held": 33,
    "complete": false,
    "predicted_q50": 0.1526
   },
@@ -2703,10 +2716,10 @@
    "week": "2026-11-06",
    "symbol": "MAHABANK",
    "entry": 86.91,
-   "latest": 107.16,
-   "return": 0.233,
-   "nifty_return": 0.0356,
-   "days_held": 23,
+   "latest": 94.0,
+   "return": 0.0816,
+   "nifty_return": 0.0279,
+   "days_held": 28,
    "complete": false,
    "predicted_q50": 0.0507
   },
@@ -2714,10 +2727,10 @@
    "week": "2026-11-06",
    "symbol": "MRF",
    "entry": 125292.06,
-   "latest": 129535.0,
-   "return": 0.0339,
-   "nifty_return": 0.0356,
-   "days_held": 23,
+   "latest": 131825.0,
+   "return": 0.0521,
+   "nifty_return": 0.0279,
+   "days_held": 28,
    "complete": false,
    "predicted_q50": 0.0388
   },
@@ -2725,10 +2738,10 @@
    "week": "2026-11-06",
    "symbol": "BOSCHLTD",
    "entry": 50700.0,
-   "latest": 56900.0,
-   "return": 0.1223,
-   "nifty_return": 0.0356,
-   "days_held": 23,
+   "latest": 59100.0,
+   "return": 0.1657,
+   "nifty_return": 0.0279,
+   "days_held": 28,
    "complete": false,
    "predicted_q50": 0.0458
   },
@@ -2736,10 +2749,10 @@
    "week": "2026-11-06",
    "symbol": "RADICO",
    "entry": 4515.2,
-   "latest": 4650.4,
-   "return": 0.0299,
-   "nifty_return": 0.0356,
-   "days_held": 23,
+   "latest": 4270.0,
+   "return": -0.0543,
+   "nifty_return": 0.0279,
+   "days_held": 28,
    "complete": false,
    "predicted_q50": 0.0812
   },
@@ -2747,10 +2760,10 @@
    "week": "2026-11-06",
    "symbol": "PHOENIXLTD",
    "entry": 2154.9,
-   "latest": 2295.8,
-   "return": 0.0654,
-   "nifty_return": 0.0356,
-   "days_held": 23,
+   "latest": 2201.4,
+   "return": 0.0216,
+   "nifty_return": 0.0279,
+   "days_held": 28,
    "complete": false,
    "predicted_q50": 0.0514
   },
@@ -2758,10 +2771,10 @@
    "week": "2026-11-11",
    "symbol": "MAHABANK",
    "entry": 90.2,
-   "latest": 107.16,
-   "return": 0.188,
-   "nifty_return": 0.0264,
-   "days_held": 21,
+   "latest": 94.0,
+   "return": 0.0421,
+   "nifty_return": 0.0187,
+   "days_held": 26,
    "complete": false,
    "predicted_q50": 0.063
   },
@@ -2769,10 +2782,10 @@
    "week": "2026-11-11",
    "symbol": "RADICO",
    "entry": 4440.3,
-   "latest": 4650.4,
-   "return": 0.0473,
-   "nifty_return": 0.0264,
-   "days_held": 21,
+   "latest": 4270.0,
+   "return": -0.0384,
+   "nifty_return": 0.0187,
+   "days_held": 26,
    "complete": false,
    "predicted_q50": 0.0889
   },
@@ -2780,10 +2793,10 @@
    "week": "2026-11-11",
    "symbol": "IREDA",
    "entry": 120.2,
-   "latest": 118.03,
-   "return": -0.0181,
-   "nifty_return": 0.0264,
-   "days_held": 21,
+   "latest": 113.43,
+   "return": -0.0563,
+   "nifty_return": 0.0187,
+   "days_held": 26,
    "complete": false,
    "predicted_q50": 0.0387
   },
@@ -2791,10 +2804,10 @@
    "week": "2026-11-11",
    "symbol": "BOSCHLTD",
    "entry": 50490.0,
-   "latest": 56900.0,
-   "return": 0.127,
-   "nifty_return": 0.0264,
-   "days_held": 21,
+   "latest": 59100.0,
+   "return": 0.1705,
+   "nifty_return": 0.0187,
+   "days_held": 26,
    "complete": false,
    "predicted_q50": 0.0538
   },
@@ -2802,10 +2815,10 @@
    "week": "2026-11-11",
    "symbol": "MRF",
    "entry": 127122.02,
-   "latest": 129535.0,
-   "return": 0.019,
-   "nifty_return": 0.0264,
-   "days_held": 21,
+   "latest": 131825.0,
+   "return": 0.037,
+   "nifty_return": 0.0187,
+   "days_held": 26,
    "complete": false,
    "predicted_q50": 0.0446
   },
@@ -2813,10 +2826,10 @@
    "week": "2026-11-13",
    "symbol": "MAHABANK",
    "entry": 91.7,
-   "latest": 107.16,
-   "return": 0.1686,
-   "nifty_return": 0.0309,
-   "days_held": 19,
+   "latest": 94.0,
+   "return": 0.0251,
+   "nifty_return": 0.0232,
+   "days_held": 24,
    "complete": false,
    "predicted_q50": 0.0573
   },
@@ -2824,10 +2837,10 @@
    "week": "2026-11-13",
    "symbol": "BOSCHLTD",
    "entry": 49390.0,
-   "latest": 56900.0,
-   "return": 0.1521,
-   "nifty_return": 0.0309,
-   "days_held": 19,
+   "latest": 59100.0,
+   "return": 0.1966,
+   "nifty_return": 0.0232,
+   "days_held": 24,
    "complete": false,
    "predicted_q50": 0.0469
   },
@@ -2835,10 +2848,10 @@
    "week": "2026-11-13",
    "symbol": "LODHA",
    "entry": 1220.0,
-   "latest": 1205.7,
-   "return": -0.0117,
-   "nifty_return": 0.0309,
-   "days_held": 19,
+   "latest": 1230.0,
+   "return": 0.0082,
+   "nifty_return": 0.0232,
+   "days_held": 24,
    "complete": false,
    "predicted_q50": 0.0669
   },
@@ -2846,10 +2859,10 @@
    "week": "2026-11-13",
    "symbol": "MOTHERSON",
    "entry": 164.8,
-   "latest": 169.25,
-   "return": 0.027,
-   "nifty_return": 0.0309,
-   "days_held": 19,
+   "latest": 166.17,
+   "return": 0.0083,
+   "nifty_return": 0.0232,
+   "days_held": 24,
    "complete": false,
    "predicted_q50": 0.0449
   },
@@ -2857,10 +2870,10 @@
    "week": "2026-11-13",
    "symbol": "ABCAPITAL",
    "entry": 408.0,
-   "latest": 414.0,
-   "return": 0.0147,
-   "nifty_return": 0.0309,
-   "days_held": 19,
+   "latest": 409.35,
+   "return": 0.0033,
+   "nifty_return": 0.0232,
+   "days_held": 24,
    "complete": false,
    "predicted_q50": 0.0349
   },
@@ -2868,10 +2881,10 @@
    "week": "2026-11-20",
    "symbol": "LODHA",
    "entry": 1218.7,
-   "latest": 1205.7,
-   "return": -0.0107,
-   "nifty_return": 0.0047,
-   "days_held": 14,
+   "latest": 1230.0,
+   "return": 0.0093,
+   "nifty_return": -0.0028,
+   "days_held": 19,
    "complete": false,
    "predicted_q50": 0.0752
   },
@@ -2879,10 +2892,10 @@
    "week": "2026-11-20",
    "symbol": "MRF",
    "entry": 130885.0,
-   "latest": 129535.0,
-   "return": -0.0103,
-   "nifty_return": 0.0047,
-   "days_held": 14,
+   "latest": 131825.0,
+   "return": 0.0072,
+   "nifty_return": -0.0028,
+   "days_held": 19,
    "complete": false,
    "predicted_q50": 0.0374
   },
@@ -2890,10 +2903,10 @@
    "week": "2026-11-20",
    "symbol": "MAHABANK",
    "entry": 99.45,
-   "latest": 107.16,
-   "return": 0.0775,
-   "nifty_return": 0.0047,
-   "days_held": 14,
+   "latest": 94.0,
+   "return": -0.0548,
+   "nifty_return": -0.0028,
+   "days_held": 19,
    "complete": false,
    "predicted_q50": 0.0171
   },
@@ -2901,10 +2914,10 @@
    "week": "2026-11-20",
    "symbol": "OBEROIRLTY",
    "entry": 1843.0,
-   "latest": 1888.0,
-   "return": 0.0244,
-   "nifty_return": 0.0047,
-   "days_held": 14,
+   "latest": 1840.3,
+   "return": -0.0015,
+   "nifty_return": -0.0028,
+   "days_held": 19,
    "complete": false,
    "predicted_q50": 0.04
   },
@@ -2912,10 +2925,10 @@
    "week": "2026-11-20",
    "symbol": "BAJAJHLDNG",
    "entry": 11669.0,
-   "latest": 12175.0,
-   "return": 0.0434,
-   "nifty_return": 0.0047,
-   "days_held": 14,
+   "latest": 11838.0,
+   "return": 0.0145,
+   "nifty_return": -0.0028,
+   "days_held": 19,
    "complete": false,
    "predicted_q50": 0.0369
   },
@@ -2923,10 +2936,10 @@
    "week": "2026-11-27",
    "symbol": "MAHABANK",
    "entry": 95.73,
-   "latest": 107.16,
-   "return": 0.1194,
-   "nifty_return": 0.0123,
-   "days_held": 10,
+   "latest": 94.0,
+   "return": -0.0181,
+   "nifty_return": 0.0047,
+   "days_held": 15,
    "complete": false,
    "predicted_q50": 0.0616
   },
@@ -2934,10 +2947,10 @@
    "week": "2026-11-27",
    "symbol": "APLAPOLLO",
    "entry": 1509.5,
-   "latest": 1597.1,
-   "return": 0.058,
-   "nifty_return": 0.0123,
-   "days_held": 10,
+   "latest": 1650.7,
+   "return": 0.0935,
+   "nifty_return": 0.0047,
+   "days_held": 15,
    "complete": false,
    "predicted_q50": 0.0497
   },
@@ -2945,10 +2958,10 @@
    "week": "2026-11-27",
    "symbol": "MOTILALOFS",
    "entry": 1222.15,
-   "latest": 1295.4,
-   "return": 0.0599,
-   "nifty_return": 0.0123,
-   "days_held": 10,
+   "latest": 1316.7,
+   "return": 0.0774,
+   "nifty_return": 0.0047,
+   "days_held": 15,
    "complete": false,
    "predicted_q50": 0.0543
   },
@@ -2956,10 +2969,10 @@
    "week": "2026-11-27",
    "symbol": "BOSCHLTD",
    "entry": 49170.0,
-   "latest": 56900.0,
-   "return": 0.1572,
-   "nifty_return": 0.0123,
-   "days_held": 10,
+   "latest": 59100.0,
+   "return": 0.202,
+   "nifty_return": 0.0047,
+   "days_held": 15,
    "complete": false,
    "predicted_q50": 0.0549
   },
@@ -2967,10 +2980,10 @@
    "week": "2026-11-27",
    "symbol": "PRESTIGE",
    "entry": 1796.7,
-   "latest": 1759.0,
-   "return": -0.021,
-   "nifty_return": 0.0123,
-   "days_held": 10,
+   "latest": 1659.7,
+   "return": -0.0763,
+   "nifty_return": 0.0047,
+   "days_held": 15,
    "complete": false,
    "predicted_q50": 0.0582
   },
@@ -2978,10 +2991,10 @@
    "week": "2026-12-04",
    "symbol": "VIJAYA",
    "entry": 1632.5,
-   "latest": 1611.6,
-   "return": -0.0128,
-   "nifty_return": 0.0087,
-   "days_held": 5,
+   "latest": 1573.2,
+   "return": -0.0363,
+   "nifty_return": 0.0012,
+   "days_held": 10,
    "complete": false,
    "predicted_q50": 0.2212
   },
@@ -2989,10 +3002,10 @@
    "week": "2026-12-04",
    "symbol": "MINDACORP",
    "entry": 707.3,
-   "latest": 723.8,
-   "return": 0.0233,
-   "nifty_return": 0.0087,
-   "days_held": 5,
+   "latest": 829.4,
+   "return": 0.1726,
+   "nifty_return": 0.0012,
+   "days_held": 10,
    "complete": false,
    "predicted_q50": 0.204
   },
@@ -3000,10 +3013,10 @@
    "week": "2026-12-04",
    "symbol": "ASAHIINDIA",
    "entry": 1164.8,
-   "latest": 1222.1,
-   "return": 0.0492,
-   "nifty_return": 0.0087,
-   "days_held": 5,
+   "latest": 1167.2,
+   "return": 0.0021,
+   "nifty_return": 0.0012,
+   "days_held": 10,
    "complete": false,
    "predicted_q50": 0.2035
   },
@@ -3011,10 +3024,10 @@
    "week": "2026-12-04",
    "symbol": "AEGISVOPAK",
    "entry": 301.3,
-   "latest": 312.2,
-   "return": 0.0362,
-   "nifty_return": 0.0087,
-   "days_held": 5,
+   "latest": 312.35,
+   "return": 0.0367,
+   "nifty_return": 0.0012,
+   "days_held": 10,
    "complete": false,
    "predicted_q50": 0.2233
   },
@@ -3022,10 +3035,10 @@
    "week": "2026-12-04",
    "symbol": "TBOTEK",
    "entry": 1501.4,
-   "latest": 1519.8,
-   "return": 0.0123,
-   "nifty_return": 0.0087,
-   "days_held": 5,
+   "latest": 1507.1,
+   "return": 0.0038,
+   "nifty_return": 0.0012,
+   "days_held": 10,
    "complete": false,
    "predicted_q50": 0.2161
   },
@@ -3033,10 +3046,10 @@
    "week": "2026-12-11",
    "symbol": "ASAHIINDIA",
    "entry": 1222.1,
-   "latest": 1222.1,
-   "return": 0.0,
-   "nifty_return": 0.0,
-   "days_held": 0,
+   "latest": 1167.2,
+   "return": -0.0449,
+   "nifty_return": -0.0075,
+   "days_held": 5,
    "complete": false,
    "predicted_q50": 0.2269
   },
@@ -3044,10 +3057,10 @@
    "week": "2026-12-11",
    "symbol": "MINDACORP",
    "entry": 723.8,
-   "latest": 723.8,
-   "return": 0.0,
-   "nifty_return": 0.0,
-   "days_held": 0,
+   "latest": 829.4,
+   "return": 0.1459,
+   "nifty_return": -0.0075,
+   "days_held": 5,
    "complete": false,
    "predicted_q50": 0.1793
   },
@@ -3055,10 +3068,10 @@
    "week": "2026-12-11",
    "symbol": "AEGISVOPAK",
    "entry": 312.2,
-   "latest": 312.2,
-   "return": 0.0,
-   "nifty_return": 0.0,
-   "days_held": 0,
+   "latest": 312.35,
+   "return": 0.0005,
+   "nifty_return": -0.0075,
+   "days_held": 5,
    "complete": false,
    "predicted_q50": 0.1895
   },
@@ -3066,10 +3079,10 @@
    "week": "2026-12-11",
    "symbol": "GLAXO",
    "entry": 2884.8,
-   "latest": 2884.8,
-   "return": 0.0,
-   "nifty_return": 0.0,
-   "days_held": 0,
+   "latest": 2799.5,
+   "return": -0.0296,
+   "nifty_return": -0.0075,
+   "days_held": 5,
    "complete": false,
    "predicted_q50": 0.1663
   },
@@ -3077,12 +3090,67 @@
    "week": "2026-12-11",
    "symbol": "VTL",
    "entry": 526.2,
-   "latest": 526.2,
+   "latest": 523.95,
+   "return": -0.0043,
+   "nifty_return": -0.0075,
+   "days_held": 5,
+   "complete": false,
+   "predicted_q50": 0.1962
+  },
+  {
+   "week": "2026-12-18",
+   "symbol": "STLTECH",
+   "entry": 531.85,
+   "latest": 531.85,
    "return": 0.0,
    "nifty_return": 0.0,
    "days_held": 0,
    "complete": false,
-   "predicted_q50": 0.1962
+   "predicted_q50": 0.1426
+  },
+  {
+   "week": "2026-12-18",
+   "symbol": "MINDACORP",
+   "entry": 829.4,
+   "latest": 829.4,
+   "return": 0.0,
+   "nifty_return": 0.0,
+   "days_held": 0,
+   "complete": false,
+   "predicted_q50": 0.115
+  },
+  {
+   "week": "2026-12-18",
+   "symbol": "VIJAYA",
+   "entry": 1573.2,
+   "latest": 1573.2,
+   "return": 0.0,
+   "nifty_return": 0.0,
+   "days_held": 0,
+   "complete": false,
+   "predicted_q50": 0.1151
+  },
+  {
+   "week": "2026-12-18",
+   "symbol": "AEGISVOPAK",
+   "entry": 312.35,
+   "latest": 312.35,
+   "return": 0.0,
+   "nifty_return": 0.0,
+   "days_held": 0,
+   "complete": false,
+   "predicted_q50": 0.1276
+  },
+  {
+   "week": "2026-12-18",
+   "symbol": "POLYMED",
+   "entry": 1834.2,
+   "latest": 1834.2,
+   "return": 0.0,
+   "nifty_return": 0.0,
+   "days_held": 0,
+   "complete": false,
+   "predicted_q50": 0.1455
   }
  ]
 }
