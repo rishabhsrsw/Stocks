@@ -1,0 +1,207 @@
+{
+ "market": "US",
+ "generated_at": "2026-12-23T03:04:18+00:00",
+ "as_of": "2026-12-22",
+ "horizon_days": 10,
+ "eligible_size": 1,
+ "picks": [
+  {
+   "symbol": "HUBB",
+   "name": "Hubbell Incorporated",
+   "sector": "Industrials",
+   "price": 432.31,
+   "final_score": 0.375,
+   "model_score": 0.3434,
+   "news_score": 0.0034,
+   "forecast": {
+    "2w": {
+     "q10": -0.114,
+     "q50": 0.0085,
+     "q90": 0.1009,
+     "p_beat_nifty": 0.5338
+    }
+   },
+   "reasons": [
+    "Up +4.9% over the last week",
+    "MACD positive: short-term momentum turning up",
+    "Strong 6-month momentum (-16%, top 0% of universe)",
+    "RSI 50: momentum without being overbought"
+   ],
+   "risk": {
+    "volatility_63d": 0.3694,
+    "atr_pct": 0.029
+   },
+   "news": {
+    "n_articles": 26,
+    "headlines": [
+     {
+      "title": "HUBB Sep 2027 440.000 call (HUBB270917C00440000) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MRDIzZ3E4cFFNQXY0ZU9TT2haZFBkQk81cS0ta0RNOWNUMFE0YXVCMFA1YzhVNDR0dTVzQS1jSHB4R2wzZ3hnQXRLMGluUm5PNUYzNnNzSGZ4Y1F6SXBPZV9LbDh2QQ?oc=5",
+      "published": "2026-12-22T06:25:16+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "HUBB Jan 2027 400.000 call (HUBB270115C00400000) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Lc1FNWkZ5U2hmZnhRaG9UakpCcmUtSTdmc0Q4N3lfQnRFa09VZl90UFNqdmYxMV95ZEhLTW5hTFlmS25rR19HU0YwT0c1QzlNalVaUFdwU3d1Y0NSM0RuNmhVOWdjdw?oc=5",
+      "published": "2026-12-21T16:50:01+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "HUBB Sep 2027 460.000 call (HUBB270917C00460000) interactive stock chart",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YaVEtbGhfRkVyTG1KQUdfdzBTVEN5Z1FLbEdQOThTRl9ydVFyTi1kN25XM1VMeUlmMjFoVFRId1VqUW5wMnM1cnRUZ0dScElMWFlCRXJnelAweE8tRlBaaVZ4Yk4ydjhvek5HVUVB?oc=5",
+      "published": "2026-12-21T08:27:45+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "HUBB Sep 2027 380.000 put (HUBB270917P00380000) Interactive Stock Chart - Yahoo Finance",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Jc0tUdGNJMjBuTmttdDlZbGpZNWlmcUs2dzNNdHNVYWJpWjRSbUxhUnpjbUVVajQxVVJsbVNrdGhVVE5pRm5oOUc2WGdZWjJNakFiVGEwQ3kzYW9pczZrQk5ZN3pZbFZ3NGJES0FR?oc=5",
+      "published": "2026-12-21T07:46:15+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "HUBB Mar 2027 450.000 call (HUBB270319C00450000) Interactive Stock Chart - Yahoo Finance",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51TnViczFxU3pBaVhrUERTMlVRRkI0U0hiS1pDa2hrdnlSNjNFZkhXalZ0RDduYlFfSVluVE1WUUJaT0ZzS1FqRExnYlMxRXFvWWJJMV9weFZPczg4TTAxQVpGYUlkY1VRWXZKVS1n?oc=5",
+      "published": "2026-12-21T07:36:07+00:00",
+      "sentiment": 0.0
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    464.25,
+    464.99,
+    464.09,
+    457.48,
+    452.01,
+    465.34,
+    473.85,
+    478.97,
+    483.71,
+    473.74,
+    473.74,
+    472.45,
+    472.39,
+    476.26,
+    471.71,
+    463.08,
+    459.49,
+    463.29,
+    457.71,
+    459.15,
+    444.24,
+    446.53,
+    457.79,
+    432.76,
+    435.8,
+    436.7,
+    420.96,
+    432.22,
+    447.7,
+    436.73,
+    417.32,
+    427.95,
+    440.02,
+    436.26,
+    441.93,
+    436.45,
+    435.45,
+    422.94,
+    423.33,
+    424.98,
+    417.27,
+    402.25,
+    433.2,
+    420.62,
+    427.24,
+    432.49,
+    438.21,
+    449.47,
+    448.74,
+    454.92,
+    442.85,
+    437.33,
+    433.18,
+    442.48,
+    418.48,
+    429.44,
+    423.76,
+    411.92,
+    420.43,
+    428.01,
+    435.4,
+    440.11,
+    432.31
+   ]
+  }
+ ],
+ "backtest": {
+  "horizon": "2w",
+  "period_start": "2021-12-14",
+  "period_end": "2026-12-08",
+  "n_weeks": 250,
+  "avg_pick_return": 0.008155328690236465,
+  "avg_pick_excess": 0.004263212281424577,
+  "avg_universe_return": 0.005093696390106214,
+  "avg_benchmark_return": 0.0038921164088118877,
+  "pick_hit_rate": 0.5186666666666666,
+  "pick_beat_benchmark_rate": 0.4933333333333333,
+  "weeks_top5_beat_benchmark": 0.512,
+  "mean_ic": 0.012444781322351857,
+  "ic_t_stat": 0.6243722997986257,
+  "q10_q90_coverage": 0.8097700198544011,
+  "chained_cagr_picks": 0.21936756187160622,
+  "chained_cagr_benchmark": 0.0946396349488059,
+  "decile_excess": {
+   "0": 0.001286717570042154,
+   "1": 0.00022202588172453005,
+   "2": 0.0009898586862812845,
+   "3": 0.0006875863083646213,
+   "4": 0.0009325949086255125,
+   "5": 0.00012227524913515264,
+   "6": 0.0009789325025934387,
+   "7": 0.0013212799465403937,
+   "8": 0.001331924241460055,
+   "9": 0.004057344297744448
+  },
+  "trend_check": {
+   "top5": {
+    "downtrend": {
+     "n": 258,
+     "avg_excess": -0.000733554236076099,
+     "avg_return": 0.007710113853602272,
+     "share_positive": 0.5193798449612403,
+     "p10_return": -0.11107753148331412
+    },
+    "no_downtrend": {
+     "n": 492,
+     "avg_excess": 0.006905284899830668,
+     "avg_return": 0.008410612012578422,
+     "share_positive": 0.532520325203252,
+     "p10_return": -0.11127520537951097
+    }
+   },
+   "high_score": {
+    "downtrend": {
+     "n": 8563,
+     "avg_excess": 0.005164044422989488,
+     "avg_return": 0.013476552425368875,
+     "share_positive": 0.5776013079528203,
+     "p10_return": -0.0835649431176195
+    },
+    "no_downtrend": {
+     "n": 18637,
+     "avg_excess": 0.0013900217907540134,
+     "avg_return": 0.003543450878738336,
+     "share_positive": 0.5146214519504212,
+     "p10_return": -0.07568277731982542
+    }
+   }
+  },
+  "round_trip_cost": 0.002
+ }
+}
