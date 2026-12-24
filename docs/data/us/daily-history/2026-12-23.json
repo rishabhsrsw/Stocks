@@ -1,0 +1,471 @@
+{
+ "market": "US",
+ "generated_at": "2026-12-24T03:04:15+00:00",
+ "as_of": "2026-12-23",
+ "horizon_days": 10,
+ "eligible_size": 410,
+ "picks": [
+  {
+   "symbol": "BBY",
+   "name": "Best Buy",
+   "sector": "Consumer Discretionary",
+   "price": 92.47,
+   "final_score": 0.8699,
+   "model_score": 0.9365,
+   "news_score": 0.2071,
+   "forecast": {
+    "2w": {
+     "q10": -0.0749,
+     "q50": 0.0039,
+     "q90": 0.0898,
+     "p_beat_nifty": 0.5483
+    }
+   },
+   "reasons": [
+    "Strong 6-month momentum (+23%, top 16% of universe)",
+    "Outperforming S&P 500 by +7% over 3 months",
+    "Price above rising 200-day average (uptrend, golden-cross alignment)"
+   ],
+   "risk": {
+    "volatility_63d": 0.4068,
+    "atr_pct": 0.0362
+   },
+   "news": {
+    "n_articles": 38,
+    "headlines": [
+     {
+      "title": "BBY Jan 2027 106.000 call (BBY270129C00106000) stock price, news, quote and history",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE52cHkzYkVnVzR1ejBZTFlGQ3JOOUEwdVlfSi15bzFDd0FCNDhoZHA0eE5GZHNxWW1QUmE2VkR2Z0dxSlFzNEtKMjFIeGJfRWFFX1VKdW92ZFF0VmZzNVlBT1JuSXg?oc=5",
+      "published": "2026-12-23T21:26:27+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Best Buy (BBY) Stock May Be 32% Below Fair Value",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcVpCRFBOV2MtLXdiWE9hb0ZjcHpKU3ZBamxCTWw0bmlOZFgtTEcycjU1Z3VzX2dnVkZBUXhrZ195S0FuTkFtV2g4QUsyb2ZEZXRZc2JHMlFLYzhmUTJkNVY3X09IMG85T0dzam1fMVRUTjJIdndDUjBkc0FkcFZia1V4a2JTdE1RMjF0U2o3UkM?oc=5",
+      "published": "2026-12-23T21:12:32+00:00",
+      "sentiment": 0.878
+     },
+     {
+      "title": "Best Buy Pays a 4.15% Dividend and Expects to Earn Nearly Twice What It Pays Out",
+      "source": "24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSlpSTG84TFNCSmhWano2Qm5naUJOejRaTmFJVWhfd1VEcVJ1TW1paW1MUndZLUFCSHBoMzFTRjhod2UwcTZJRFlWVzc0OVlBSkl2cFZUUUZjMkhrOHpSamdYUVhJMWE4Y0xSRTZmRGY2OU5aYlI0Tnd3bGhuUnFwbG50XzF0VGVRaG9fdTlhOVNLRXZPRk5mUnJubXBvSFhqNWVjNzYtOFhMUk9ZdUthdVkwNmxTNzloWGdQbjhEUzY?oc=5",
+      "published": "2026-12-23T14:47:00+00:00",
+      "sentiment": 0.813
+     },
+     {
+      "title": "BBY Feb 2027 135.000 call (BBY270219C00135000) stock price, news, quote and history",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VcXUtQ29qVWFDOE5leDJOMmtHUDR1VG9jdUVndWtmRTFBbzVvUUwtWjc3MWRGLU02MmY1Y0hpNFRCMFYtM0prQm9FSFp3OGpyRTFBdVQ4YkFaa3dYUGpZMjh6V2E?oc=5",
+      "published": "2026-12-23T12:58:38+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "BBY Feb 2027 135.000 call (BBY270219C00135000) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8yN05aTENNMThIZjI1LUs5dUVBckhHbWlqaUMzVU1DYjBvTHNUOHBaVkJQM25SaTE0N3ZFQ3d1cDVyTDJrdjd4YWM0eEg1U0VoVjZZVG9XTlhqbW9VN3l6cV9xeGg?oc=5",
+      "published": "2026-12-23T12:28:02+00:00",
+      "sentiment": 0.0
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    89.59,
+    88.99,
+    87.85,
+    87.34,
+    86.81,
+    87.07,
+    86.5,
+    83.99,
+    83.73,
+    87.5,
+    86.12,
+    86.1,
+    87.06,
+    88.19,
+    93.21,
+    91.69,
+    90.2,
+    92.93,
+    93.16,
+    98.81,
+    98.85,
+    96.95,
+    97.5,
+    95.97,
+    99.37,
+    94.68,
+    95.16,
+    92.91,
+    100.33,
+    98.39,
+    98.61,
+    105.2,
+    103.04,
+    104.09,
+    102.36,
+    103.01,
+    102.3,
+    97.4,
+    99.29,
+    98.26,
+    96.95,
+    96.01,
+    98.61,
+    101.53,
+    103.12,
+    101.7,
+    102.53,
+    102.76,
+    103.37,
+    104.53,
+    101.63,
+    100.71,
+    99.89,
+    98.22,
+    96.55,
+    93.27,
+    90.98,
+    93.37,
+    93.44,
+    95.92,
+    91.88,
+    92.53,
+    92.47
+   ]
+  },
+  {
+   "symbol": "TGT",
+   "name": "Target Corporation",
+   "sector": "Consumer Staples",
+   "price": 160.39,
+   "final_score": 0.8668,
+   "model_score": 0.9399,
+   "news_score": 0.149,
+   "forecast": {
+    "2w": {
+     "q10": -0.0822,
+     "q50": -0.0,
+     "q90": 0.0832,
+     "p_beat_nifty": 0.5533
+    }
+   },
+   "reasons": [
+    "Outperforming S&P 500 by +8% over 3 months",
+    "Price above rising 200-day average (uptrend, golden-cross alignment)"
+   ],
+   "risk": {
+    "volatility_63d": 0.3341,
+    "atr_pct": 0.0308
+   },
+   "news": {
+    "n_articles": 39,
+    "headlines": [
+     {
+      "title": "Target Stock Looks Poised For A Short-Term Bounce",
+      "source": "Forbes",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMkduUEE0YTR5cnk2NTdoVmVmYzVKVFo1bWhVMWw2Z3pNcl9WbTBmM0NEbHEzTF9hNDc3NnlpVmRya1ByS1FId3dqQlpIYVVjckVrbHl5amVPUm9HZVFkT2tXNjN3UHBYQnVKTG1ZLUNwTDVKNmRlaFpUTHVDT1BEZ0NaQkdXWmlfWVF4WkdwLXo4NkVuZEJuQXNPSG9iQ1VlSktNbWlzTnhzSU1B?oc=5",
+      "published": "2026-12-23T18:48:36+00:00",
+      "sentiment": 0.25
+     },
+     {
+      "title": "NVDA Stock Sees Price Target Cut, But Analyst Says Recent Valuation Compression Creates \u2018Compelling Opportunity\u2019",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcEVqRXpOQ2NSeklfaGJTQ2xWVVdId2pxQjhzYVRieDBLWFRScTZqQ2RRc3llWlRRazgzRlQtRmRhMF9hN3RHU2FLNnBPQnhHbkd1WEFIMzZSLXR2UDB6OEpMd1FmUHFGaW45c3NIM3ZZT09xU0RkYlNETjAyRjNUT3RDUzAxcndyT1lIaVpQNXhTbkVCdUhXXw?oc=5",
+      "published": "2026-12-23T17:52:17+00:00",
+      "sentiment": 0.273
+     },
+     {
+      "title": "Alibaba vs. Target: Which Shopping Stock Is a Better Buy for 2027?",
+      "source": "The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc2V0VEZWV3hUcEFzeFJFSW1mN1FTekdIMEpJTU54ZU5HSko2TXlDeTQ4QXFZVWFSMUtvaTNZWWxNSGhtSGVWLXBzMHF6TDVIaUNiWkVSSjZtb0xYbmNyT3ZSZE4wS2NKbFVKR2JEdHVGUkJFYjZPWHB0MW9ZS01yQVJLTFcyWXhheGNxSno1UVFyX01XTGtsR0d4ckdvRUU5MXU0Ql93ZUJiZHhnTnZHS2QyLXBTenc?oc=5",
+      "published": "2026-12-23T17:14:21+00:00",
+      "sentiment": 0.625
+     },
+     {
+      "title": "Target Stock Just Fell 4.6% With No News. Is the Big Run Over?",
+      "source": "24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN3VLMGpObkpYN3FHZ2M3dEEyNTlWRF9wV1JHamNHZkVmSTFmWXZWSlE4bjQxYWp0Zy1pWWRnSW93bTlRVFFVTnZGNDdSXzVScnQwWWRYbmxVVzVXTVBkdFFpMWV3NXdwLWtqSmg3UzgtMlF3UFFtMC1rc3NpRkhjV1h4WVkwdzZHakwzYzFEQmQ1TVFzdy1kc3RnRlVDSy0wT0Q4TGx3?oc=5",
+      "published": "2026-12-22T18:32:00+00:00",
+      "sentiment": -0.296
+     },
+     {
+      "title": "AMD Stock Draws Higher Target From Mizuho On AI Server Strength While LRCX, SMCI See Sharp Price Cuts",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQak9zYmVYN0JFWmRkQUItNnp5LU9xamNBTFRuMWNYVm1QVTV2dGN2ZkJ1ZFEtVURKQXViV1hxbzRSNE53YTlwN01QMTNCbFZzb1hHbDVKWXVJLXhRT3hkTkMyRU5MLTR2eU8tM2tta2NYZEVDQ1pVUm9tX1NYQlJRMHEzZ3p1bEZRUTJxclN3N3BuWXBMZTRWS1d3?oc=5",
+      "published": "2026-12-22T16:20:30+00:00",
+      "sentiment": 0.25
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    156.35,
+    157.32,
+    155.34,
+    155.59,
+    155.6,
+    154.91,
+    151.92,
+    153.25,
+    149.86,
+    153.68,
+    152.57,
+    152.55,
+    150.93,
+    154.22,
+    155.53,
+    153.18,
+    152.22,
+    152.92,
+    151.31,
+    157.0,
+    151.69,
+    147.49,
+    146.98,
+    147.92,
+    150.76,
+    153.3,
+    157.27,
+    153.32,
+    161.96,
+    156.85,
+    157.3,
+    164.74,
+    161.78,
+    162.7,
+    160.9,
+    161.45,
+    160.32,
+    159.53,
+    165.93,
+    167.46,
+    165.83,
+    168.19,
+    176.06,
+    172.22,
+    171.97,
+    170.99,
+    171.28,
+    176.26,
+    175.95,
+    176.84,
+    178.7,
+    173.68,
+    171.77,
+    164.99,
+    164.3,
+    162.87,
+    158.61,
+    162.37,
+    163.19,
+    166.83,
+    159.19,
+    160.64,
+    160.39
+   ]
+  },
+  {
+   "symbol": "CRL",
+   "name": "Charles River Laboratories",
+   "sector": "Health Care",
+   "price": 352.73,
+   "final_score": 0.8423,
+   "model_score": 0.9218,
+   "news_score": 0.0482,
+   "forecast": {
+    "2w": {
+     "q10": -0.0965,
+     "q50": -0.001,
+     "q90": 0.1194,
+     "p_beat_nifty": 0.545
+    }
+   },
+   "reasons": [
+    "Up +4.1% over the last week",
+    "MACD positive: short-term momentum turning up",
+    "Strong 6-month momentum (+66%, top 1% of universe)",
+    "Outperforming S&P 500 by +24% over 3 months",
+    "Price above rising 200-day average (uptrend, golden-cross alignment)"
+   ],
+   "risk": {
+    "volatility_63d": 0.5136,
+    "atr_pct": 0.034
+   },
+   "news": {
+    "n_articles": 40,
+    "headlines": [
+     {
+      "title": "CRL Dec 2027 300.000 put (CRL271217P00300000) Interactive Stock Chart - Yahoo Finance",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83WV9SX2pwcU9rRURWYzh4ZzIzSENmd0pmbVhPT2EzOG8wckxDUFktazIxdkw2LTFaR3BMUnRmZUIzU2p5ZW5jUFdsakhTeDJrMENWYm5VcnlyM2tjSS1CY184THd6WkZ1MTNFYw?oc=5",
+      "published": "2026-12-23T14:12:52+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "CRL Dec 2027 300.000 put (CRL271217P00300000) Stock Forum & Discussion - Yahoo Finance",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE15a2MyTlJCeEh0N3ozbk5wZUJ0OHo0UTl3U2V3bmFpNnl5aV9SN1YzLTlBd0s1TXYxLWxzSlh6NFZiZF92bS1QbXVYRlNVRUMzVF9MVDVoMEpBSm1yQ1htSGhoMU00RHJtbGhybGxtWDNodw?oc=5",
+      "published": "2026-12-23T14:08:33+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "CRL Jan 2027 240.000 put (CRL270115P00240000) stock price, news, quote and history",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KMjVUcXZzRGtCVV9CNTJCUU42YndPbnhLbXlfaVlib19KLTZFbEV3WW5HSDh4Tng2Q1gwZFprQVo0and6Q2tqSW1yMXRCOVl6QjRYQ0dBTDhFZlBMSTc0aHJXRVU?oc=5",
+      "published": "2026-12-23T12:36:35+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "CRL Dec 2027 240.000 call (CRL271217C00240000) Stock Price, News, Quote & History",
+      "source": "Yahoo! Finance Canada",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ocmdGb1ZYcHo4ZEwxRHlEMkk4MDJqZjNsYVZqVmpmMGR3RFdpY2VuMUIzSlQ1c05DYjFzZS1KQU12eFdENDBhODVIVjVLZE5xdWhCSnlRV0RtVnloelo2ay01dEo?oc=5",
+      "published": "2026-12-23T12:35:54+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "CRL May 2027 470.000 call (CRL270521C00470000) stock price, news, quote and history",
+      "source": "Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9FUHE2TnRGMWxfLXRkV3kyOEpaQjFFc2U5cjNibUJTeG9TQVQ3RXJYVFBuZGZtVEJUTkRNTWlIVUF1MEJfR2Z6VTVweVNLQVhOZjFISHRiaTlFb1huQ1dWOEZLRXI?oc=5",
+      "published": "2026-12-23T12:01:24+00:00",
+      "sentiment": 0.0
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    292.84,
+    294.59,
+    295.96,
+    295.01,
+    286.83,
+    290.19,
+    310.77,
+    304.96,
+    300.3,
+    298.0,
+    301.79,
+    301.86,
+    299.02,
+    302.0,
+    306.24,
+    300.15,
+    300.02,
+    315.45,
+    344.87,
+    339.66,
+    345.37,
+    357.27,
+    358.84,
+    373.98,
+    376.1,
+    359.41,
+    338.54,
+    351.87,
+    326.29,
+    313.02,
+    337.52,
+    353.34,
+    345.8,
+    342.69,
+    340.81,
+    337.97,
+    335.52,
+    332.16,
+    333.25,
+    327.93,
+    314.32,
+    338.26,
+    336.13,
+    332.08,
+    337.39,
+    346.64,
+    344.8,
+    362.55,
+    359.54,
+    363.49,
+    344.0,
+    341.69,
+    341.34,
+    327.65,
+    326.71,
+    321.46,
+    321.22,
+    338.76,
+    341.09,
+    345.66,
+    350.07,
+    348.38,
+    352.73
+   ]
+  }
+ ],
+ "backtest": {
+  "horizon": "2w",
+  "period_start": "2021-12-15",
+  "period_end": "2026-12-09",
+  "n_weeks": 251,
+  "avg_pick_return": 0.006675961800616846,
+  "avg_pick_excess": 0.0028049556785130097,
+  "avg_universe_return": 0.00503741521815903,
+  "avg_benchmark_return": 0.003871006122103836,
+  "pick_hit_rate": 0.5405046480743693,
+  "pick_beat_benchmark_rate": 0.47410358565737054,
+  "weeks_top5_beat_benchmark": 0.5139442231075697,
+  "mean_ic": 0.003458913907956606,
+  "ic_t_stat": 0.1775839213389793,
+  "q10_q90_coverage": 0.8375163926989599,
+  "chained_cagr_picks": 0.2024062258502759,
+  "chained_cagr_benchmark": 0.09393493630501148,
+  "decile_excess": {
+   "0": 0.002120042092194041,
+   "1": 0.0018300518805813078,
+   "2": 0.0006600908199812334,
+   "3": 0.0006860914724010191,
+   "4": 0.0006850407451181703,
+   "5": 0.0008160588348063929,
+   "6": 0.0010623707052892267,
+   "7": 0.0006911783448674465,
+   "8": 0.002012512109097585,
+   "9": 0.001216567946870726
+  },
+  "trend_check": {
+   "top5": {
+    "downtrend": {
+     "n": 253,
+     "avg_excess": -0.00487147655372632,
+     "avg_return": 0.0012484992332963735,
+     "share_positive": 0.48616600790513836,
+     "p10_return": -0.11962443774938557
+    },
+    "no_downtrend": {
+     "n": 500,
+     "avg_excess": -0.0001390093622477737,
+     "avg_return": 0.002594018109407122,
+     "share_positive": 0.54,
+     "p10_return": -0.11926616965703093
+    }
+   },
+   "high_score": {
+    "downtrend": {
+     "n": 9408,
+     "avg_excess": 0.004451108340231203,
+     "avg_return": 0.01054081529014416,
+     "share_positive": 0.5690901360544217,
+     "p10_return": -0.08539011278293179
+    },
+    "no_downtrend": {
+     "n": 18060,
+     "avg_excess": 0.0005068715155611035,
+     "avg_return": 0.003303498450457375,
+     "share_positive": 0.5234772978959026,
+     "p10_return": -0.08160282991731105
+    }
+   }
+  },
+  "round_trip_cost": 0.002
+ }
+}
