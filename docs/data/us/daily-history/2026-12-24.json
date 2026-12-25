@@ -1,0 +1,474 @@
+{
+ "market": "US",
+ "generated_at": "2026-12-25T02:54:47+00:00",
+ "as_of": "2026-12-24",
+ "horizon_days": 10,
+ "eligible_size": 467,
+ "picks": [
+  {
+   "symbol": "SN",
+   "name": "SharkNinja",
+   "sector": "Consumer Discretionary",
+   "price": 245.93,
+   "final_score": 0.8902,
+   "model_score": 0.9753,
+   "news_score": 0.0999,
+   "forecast": {
+    "2w": {
+     "q10": -0.1099,
+     "q50": -0.0177,
+     "q90": 0.1077,
+     "p_beat_nifty": 0.5684
+    }
+   },
+   "reasons": [
+    "Volume 1.5x its 6-month average",
+    "Holding near its 20-day average in an uptrend",
+    "Strong 6-month momentum (+69%, top 1% of universe)",
+    "Outperforming S&P 500 by +42% over 3 months",
+    "Price above rising 200-day average (uptrend, golden-cross alignment)"
+   ],
+   "risk": {
+    "volatility_63d": 0.4088,
+    "atr_pct": 0.0393
+   },
+   "news": {
+    "n_articles": 40,
+    "headlines": [
+     {
+      "title": "SharkNinja (SN) Could Be 5% Below Fair Value As Index Exit Raises Questions",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSV9ZS2Rqek5Kakw1alJ2WjY5a1d5dHdKdjM3WlJya3cyaTR6aWRnNU5ra1dNT19DWmxMd3Z4eDg3Wi0xRnpULUw5Q29iQ1NteDVPR0pBOC1Eb1JfRGN5LWpjODVmak1mR2ZsSzl2UkI1dEFoRWhvcnV4eDdqNGpEZ3VBX1l2cDVuOTh2WTUyVkNyWmFGU1FR?oc=5",
+      "published": "2026-12-24T07:12:00+00:00",
+      "sentiment": 0.572
+     },
+     {
+      "title": "FDA Face Mask Safety Review Might Change The Case For Investing In SharkNinja (SN)",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTkFlZHhNbWppM1hjSjZuTUU1b1RRQ2xWRlM4VE1DRmhyM19pbkY2cFc5ckd4QndBenMxM0t0OHdBUlh1SThBcGdYREp1OXJfUUM3X3pFZ01zcGtEZlRGSW5IT3EyOHJQaWh3Q0hPcTJ3TzNQdW1ENFZfZlRibXliZV9VMVJ5Z3I5YVp5eGI4QmlYZw?oc=5",
+      "published": "2026-12-24T04:21:00+00:00",
+      "sentiment": 0.421
+     },
+     {
+      "title": "Why Did SharkNinja Stock Fall?",
+      "source": "Trefis",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMXhEY0dNRlFFODFQeEJMdHpWVnNSSXhVTlB6WGp3aDhKLTBIc2lUMVJxNjYyUkppc2R1bHdGaUNYbHBvMVQtOVFyUVNtOGt0ck1FbHFuS05SZXBwekktclFDTkV3UDJPYTFRYVd4VWJmWXlPZ1UxYXVJanRsU04wVG5qMDQ2dVNOd3ZRLXJrSFZlUQ?oc=5",
+      "published": "2026-12-23T22:52:02+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "SharkNinja Stock Rebounds From FDA Probe Into CryoGlow Masks",
+      "source": "Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOUdUT3pWVE5ENlkxT2hXbmE4VDNUTUNEekg3SDctc3ZSM0FlSFZuM01hdVE1blA0akg5RXBBVGp5R2drc3NxeFdSRVVKNS1wbzRVb3haSjJKWEdiMVJyYllWcHN1b1FMS3N5Mjd5eTFBUTZWQzVHamczdDZLRTdlT3hYM2pCUmlLV1Rrd2taQkpCQVRSc3dMeQ?oc=5",
+      "published": "2026-12-23T21:38:00+00:00",
+      "sentiment": -0.459
+     },
+     {
+      "title": "SharkNinja Stock Just Had Its Worst Day Since September on FDA Notice",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMm11LXd6T3JQa095dG1FNTlWQjg0Z2FUblNiVU5BYVdZMjl0T0lMY19LUTZFTHNJSFIwX0FuZWVMSXBRQ3hHTFhpMGV3MTlmeE01QWdEbVowWHMwcVR5WXZWZnJ3U2djcEdMZEdWMmN0WHl0SXFfdndmZWtoR21vcEg5b3NVTjgtd2R2NUFpWWZoZVpOTVphRlB6RG8?oc=5",
+      "published": "2026-12-23T19:32:32+00:00",
+      "sentiment": -0.625
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    181.99,
+    182.44,
+    180.12,
+    179.78,
+    182.57,
+    182.69,
+    184.72,
+    185.19,
+    184.87,
+    184.98,
+    189.98,
+    188.8,
+    186.32,
+    193.68,
+    186.51,
+    188.94,
+    198.72,
+    197.58,
+    199.16,
+    196.38,
+    198.63,
+    197.53,
+    198.17,
+    209.12,
+    208.0,
+    213.22,
+    210.59,
+    219.25,
+    217.13,
+    222.95,
+    229.51,
+    226.5,
+    226.93,
+    220.14,
+    226.39,
+    223.29,
+    220.12,
+    230.09,
+    216.8,
+    212.64,
+    225.37,
+    228.93,
+    232.5,
+    236.98,
+    235.7,
+    240.42,
+    256.05,
+    257.99,
+    262.71,
+    264.23,
+    254.95,
+    248.93,
+    246.83,
+    241.23,
+    239.26,
+    243.33,
+    242.65,
+    248.44,
+    253.02,
+    253.36,
+    235.76,
+    244.66,
+    245.93
+   ]
+  },
+  {
+   "symbol": "ANET",
+   "name": "Arista Networks",
+   "sector": "Information Technology",
+   "price": 234.54,
+   "final_score": 0.8663,
+   "model_score": 0.9252,
+   "news_score": 0.2613,
+   "forecast": {
+    "2w": {
+     "q10": -0.1243,
+     "q50": -0.02,
+     "q90": 0.1181,
+     "p_beat_nifty": 0.5369
+    }
+   },
+   "reasons": [
+    "Up +6.8% over the last week",
+    "MACD positive: short-term momentum turning up",
+    "Strong 6-month momentum (+49%, top 3% of universe)",
+    "Outperforming S&P 500 by +18% over 3 months",
+    "Price above rising 200-day average (uptrend, golden-cross alignment)"
+   ],
+   "risk": {
+    "volatility_63d": 0.7024,
+    "atr_pct": 0.0431
+   },
+   "news": {
+    "n_articles": 33,
+    "headlines": [
+     {
+      "title": "Connect To Profit From Arista Stock With A Bullish Spread Trade",
+      "source": "Investor's Business Daily",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObUZfZzNoRTdwNm00YVBKdS1RRk9RVk51eGh3cDloSjVwSFFqSUpWMWZKMEg0T1M0SWoweXJaekVFTF96RjVEMldweG5CR0kyMXh2TDhRMnJnUmx4cWVzZ09fVXg2NG1IRDdGNnBOa3RRcTlzc3dxeEJFTEZDZDllbE1HbURxZVFYbm1qOE14UVFnYklLZFlnTDhPSklCTUJ4cjFqeVRKNFpLQQ?oc=5",
+      "published": "2026-12-24T15:23:00+00:00",
+      "sentiment": 0.612
+     },
+     {
+      "title": "Arista Networks Stock meets 52-Week High in Premarket, Trades 34% Above 200-Day Average",
+      "source": "Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaGFES3dzaEZZWkI5eUhiM2lMZzROZnM4M2hEWEhyMFZMU2NGOXFGbnpPU28yS1NhOXo4bmFaWFBDbElQZUxqQUVlLS0wdE1sS1hJWlJRcUxpRE05MWpmLVlkc3VlUnJUOGdBZUt2endXSXgxLVBFVWozQ1VHbXJWeEFiMUl5VV9HTm1xSnpGb1JjcFdJb0RvWGpWXzZXUHVUaHh1cWZRLTRBRDlFem9wczU4VTVFa2JrYnVPSTZUSXc3OW52TkFFNVM5YUkwRjl5ZkplbDJBLTBreEJKc05B?oc=5",
+      "published": "2026-12-24T13:46:31+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "Arista Networks vs. IBM: Which Stock Is a Better Buy for 2027?",
+      "source": "The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcnJpRVdYUFlOMWlrNjdPRDJaSmlSUUhUUU9YeVV1Ykw3TUxURzhTRkl0R1ZsUjlkWGgyeDZCVE9yNnZkRld4RGg4TzR0dWFZUGZXXzdQekphaG1Jbnd5aXF2Vm1saFhlcGpOZG9ITnpGb0lkOU9XU0pUUGM5V0I2QXZ5bjd6elNjN0FuTGx4NnRTNzdldHZzdkFxWV9HREN6d2d4bThIbEI1UnBIajdmMUFn?oc=5",
+      "published": "2026-12-23T22:50:01+00:00",
+      "sentiment": 0.625
+     },
+     {
+      "title": "Why Is Arista Networks Stock Gaining Wednesday?",
+      "source": "Benzinga",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdjlyeldUTzk4RnYwcEU3WVZIbW9obHk1TmhlYm5Fd1lOaF92N3ZRUVZmZFN6Wm95bV9TZnRrZGFUelZyR0ZoM29LSTRCcEhjQTBPcjA1Qi1MZmJsYnZ6aHRNNTVQSWIxakZxSEJhRWw4aEdUT1piOUxGbjRqVUNFSldOZXRKdFBOa0NjVHhjQ3dIX0pRR3RrLUgyMWFFTEtP?oc=5",
+      "published": "2026-12-23T17:55:31+00:00",
+      "sentiment": 0.421
+     },
+     {
+      "title": "Arista Networks Inc. stock outperforms competitors despite losses on the day",
+      "source": "MarketWatch",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQT2NZUjJIQ0kwRXdUWkVnczk4aENKSVdHZ2w0a29IUXBlUzdLYjdTbURaOE5aZm9GN2dwMlpjTkZMOG03SnhSdWtUR0E1Z01YRjhleXFDYl9XTWx6UF9lTHJ3bzJZM0RZMEFEODNTOVFOZThLdWg0bjRRQ2pQZGRrYlpRNmFlaE5KZnA0OS1ocmx0ZVFLalJuZ2dORllOd1NfM05BdFlRQTByMHdHTC1ZRkNHUERqeFlxejQ4SjBGaE83ZjcxOXpKMThuY2ZYeTBW?oc=5",
+      "published": "2026-12-22T21:32:00+00:00",
+      "sentiment": 0.276
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    204.92,
+    202.86,
+    203.59,
+    204.49,
+    207.35,
+    206.9,
+    215.36,
+    215.83,
+    210.97,
+    216.74,
+    210.88,
+    204.52,
+    195.42,
+    185.58,
+    176.98,
+    182.95,
+    181.19,
+    184.33,
+    171.07,
+    172.37,
+    177.24,
+    187.0,
+    186.72,
+    184.22,
+    168.86,
+    164.14,
+    169.91,
+    178.48,
+    159.16,
+    170.8,
+    186.17,
+    185.02,
+    196.68,
+    206.63,
+    197.29,
+    187.02,
+    186.42,
+    193.94,
+    189.59,
+    167.62,
+    178.31,
+    168.56,
+    163.99,
+    174.73,
+    182.13,
+    195.71,
+    198.88,
+    201.15,
+    196.05,
+    191.2,
+    193.62,
+    195.0,
+    188.07,
+    189.56,
+    189.23,
+    190.48,
+    204.11,
+    219.67,
+    226.2,
+    230.67,
+    226.3,
+    231.83,
+    234.54
+   ]
+  },
+  {
+   "symbol": "TGT",
+   "name": "Target Corporation",
+   "sector": "Consumer Staples",
+   "price": 157.95,
+   "final_score": 0.8588,
+   "model_score": 0.9299,
+   "news_score": 0.1489,
+   "forecast": {
+    "2w": {
+     "q10": -0.1048,
+     "q50": -0.0233,
+     "q90": 0.0948,
+     "p_beat_nifty": 0.5535
+    }
+   },
+   "reasons": [
+    "Short-term dip (-3.2% this week) inside a long-term uptrend",
+    "Outperforming S&P 500 by +5% over 3 months",
+    "Price above rising 200-day average (uptrend, golden-cross alignment)"
+   ],
+   "risk": {
+    "volatility_63d": 0.3352,
+    "atr_pct": 0.0307
+   },
+   "news": {
+    "n_articles": 40,
+    "headlines": [
+     {
+      "title": "Target (TGT) Stock Looks Reasonable After a 69% Run Up",
+      "source": "Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOazViQlFBdnhLS3lyM2ZSMi14WldQN09kdjVJQ3lPX0g2cElJaGw4MUhpMkFBT0hQNW9UQ1VEZUFsVWx3NGN6RU1GN3prczFfczZZS0JfOTB4UVd1TlhvVFNndEJQaHRTR21ycHM4XzhQclVYdXJZd1h4Snhsd3JjaHpzdlRHZS1HbnltczJ3N3R1NnByVERqdENBV0ExcFE?oc=5",
+      "published": "2026-12-25T02:06:00+00:00",
+      "sentiment": 0.0
+     },
+     {
+      "title": "4 Reasons Nvidia\u2019s Biggest Fan on Wall Street Cut His Stock Target",
+      "source": "Barron's",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5EdnBVVEs0bVZzODFfZm5MNy1wQldVTjJBVGtOR3Q4TnlldWdEUFNlZVJ2QVR1QkV3SklpWHNHNkg2cm0yYlVfNXVkelhqOGU3QU9aczBaUjBKbWgwQjhlTXgtTUcwS0o2empsWnJ0dzRVdEFMUzN0UzRVZw?oc=5",
+      "published": "2026-12-24T15:07:00+00:00",
+      "sentiment": 0.052
+     },
+     {
+      "title": "Wall Street Keeps Cutting Nvidia's Price Target. So Why Are Analysts Still Recommending the Stock?",
+      "source": "The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcXpROEtLTmxyR0h2N3JDYVJlVTRHN09OcVIwM3h4TmVJOTYxdnlLUWRDS3d5WDRtS2w3MlNVVE4wV3BTZ3NDekhybjdPR01ZWlBQejFLTUExUkVONlRsMmxGWFBYNkpmVUxZNEFYVG1kczNleEFCaVBLLVBEaTdpcU80QkNJNHQ5bkY2WEJ4VG5NZnptU1ZOUGVycG9SdlBzQlU0aUhaVXRKTTFPdEotU3ZOYTdTS3RkSk01V1FQZlhlNkRLaXBkQWdsZzY1Z1lqNE5Rb3VR?oc=5",
+      "published": "2026-12-24T14:28:02+00:00",
+      "sentiment": -0.128
+     },
+     {
+      "title": "Costco vs. Target: Which Retail Stock Is the Better Bet for 2027?",
+      "source": "Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMXFpWGhjZ2V2T21YRm1FZFN3cTNaTG9Tb2tZQWtuWVRaR0RzQkFBU18wWHA4NFdIVXJIbF9OZ3dlZl9oZFpPUWQ3dWZ2Zy1mM2thejAwR1dGZXAxWkJRZ0lRQk5nWDlINTBRd0t4ZlZnTWZNTXJQek1tRUZTQUF0RklYSmw5MjExN1dj?oc=5",
+      "published": "2026-12-24T11:14:00+00:00",
+      "sentiment": 0.44
+     },
+     {
+      "title": "Target Stock Is Up 64% This Year \u2014 Store Makeover Pays Off, But $1.3B Tariff Windfall Clouds 2027",
+      "source": "Stocktwits",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPYTA1aDdtSHV6WG9QSEhwRFB1VEdBaGRTRUZVUkh5bWFnd0dHUTlmaDlPZGZCRHlONjdtMTd0bFZkLTZxcmtJazI0cXVqVHNWMmVGcUFrVUZLYjJtS3VJUGR4bmtfTjNIeEpGWnRxN05CSUZINUxoUUlpT2VUanZhVmp3V0wxSlZ6elN4Uy00dktLUmc3VTNoS21zWGhKcHVuOExPdHBIWFZxQ3phd2xGeUpWN3BTRnF0bXhOY0V1enNYbUZ3dnljdm8zSFpxMzlVeWpLRWNaaGdYRWtMN3BJ?oc=5",
+      "published": "2026-12-24T09:37:00+00:00",
+      "sentiment": 0.0
+     }
+    ],
+    "llm": null
+   },
+   "chart": [
+    157.32,
+    155.34,
+    155.59,
+    155.6,
+    154.91,
+    151.92,
+    153.25,
+    149.86,
+    153.68,
+    152.57,
+    152.55,
+    150.93,
+    154.22,
+    155.53,
+    153.18,
+    152.22,
+    152.92,
+    151.31,
+    157.0,
+    151.69,
+    147.49,
+    146.98,
+    147.92,
+    150.76,
+    153.3,
+    157.27,
+    153.32,
+    161.96,
+    156.85,
+    157.3,
+    164.74,
+    161.78,
+    162.7,
+    160.9,
+    161.45,
+    160.32,
+    159.53,
+    165.93,
+    167.46,
+    165.83,
+    168.19,
+    176.06,
+    172.22,
+    171.97,
+    170.99,
+    171.28,
+    176.26,
+    175.95,
+    176.84,
+    178.7,
+    173.68,
+    171.77,
+    164.99,
+    164.3,
+    162.87,
+    158.61,
+    162.37,
+    163.19,
+    166.83,
+    159.19,
+    160.64,
+    160.39,
+    157.95
+   ]
+  }
+ ],
+ "backtest": {
+  "horizon": "2w",
+  "period_start": "2021-12-16",
+  "period_end": "2026-12-10",
+  "n_weeks": 251,
+  "avg_pick_return": 0.0030513255467767794,
+  "avg_pick_excess": -0.0009524437221145645,
+  "avg_universe_return": 0.0050861691979729685,
+  "avg_benchmark_return": 0.004003769268891342,
+  "pick_hit_rate": 0.5046480743691899,
+  "pick_beat_benchmark_rate": 0.45683930942895085,
+  "weeks_top5_beat_benchmark": 0.44621513944223107,
+  "mean_ic": 0.002352313150046906,
+  "ic_t_stat": 0.11927758608745344,
+  "q10_q90_coverage": 0.8352185598628127,
+  "chained_cagr_picks": -0.05753298279027452,
+  "chained_cagr_benchmark": 0.09741275115195625,
+  "decile_excess": {
+   "0": 0.0014165418035304038,
+   "1": 0.000564427183945801,
+   "2": 0.0013797434315575086,
+   "3": 0.001572671326612439,
+   "4": 0.001183761521970991,
+   "5": 0.0012273719717416007,
+   "6": 0.0005253049881891559,
+   "7": 0.0008742473112778859,
+   "8": 0.0007946843068190358,
+   "9": 0.001318842120542361
+  },
+  "trend_check": {
+   "top5": {
+    "downtrend": {
+     "n": 275,
+     "avg_excess": 0.00931079962018189,
+     "avg_return": 0.013310733155715312,
+     "share_positive": 0.5490909090909091,
+     "p10_return": -0.13226992233768284
+    },
+    "no_downtrend": {
+     "n": 478,
+     "avg_excess": -0.001985639827293587,
+     "avg_return": 0.0020203361919605787,
+     "share_positive": 0.5062761506276151,
+     "p10_return": -0.11542455047846074
+    }
+   },
+   "high_score": {
+    "downtrend": {
+     "n": 8975,
+     "avg_excess": 0.004337155928693498,
+     "avg_return": 0.009793769232000149,
+     "share_positive": 0.553983286908078,
+     "p10_return": -0.08229341621967054
+    },
+    "no_downtrend": {
+     "n": 18657,
+     "avg_excess": -0.00018932642318696184,
+     "avg_return": 0.0030012603313124176,
+     "share_positive": 0.5181433242214718,
+     "p10_return": -0.0734762725055826
+    }
+   }
+  },
+  "round_trip_cost": 0.002
+ }
+}
